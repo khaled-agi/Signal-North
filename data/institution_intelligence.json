@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T07:54:45+00:00",
+  "generated_at": "2026-11-29T16:54:40+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 98,
     "reviewed_incidents": 6,
-    "unverified_report_groups": 3095,
+    "unverified_report_groups": 3372,
     "osfi_institution_rows": 345,
     "fintrac_index_notices": 90,
     "bank_disclosure_records": 15,
@@ -87,7 +87,7 @@
       "counts": {
         "enforcement": 3,
         "incidents": 1,
-        "headlines": 16
+        "headlines": 17
       },
       "evidence": [
         {
@@ -127,6 +127,35 @@
             }
           ],
           "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
+          "id": "report-496dbbbc6d5fec6cc7d9",
+          "date": "2026-11-02T08:00:00+00:00",
+          "title": "TD Bank Forced To Repay Over $16 Million In Fraudulent Funds Wrongfully Retained - Legal 500",
+          "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTjZndEFvYmw0bkV6cEFlMk5iSXRFQnlVam1MNHNhWEowMlBkSEttNC0zSXY0UGpFWnhNS0ZBRGZteG5XbmxTM3pSMWprWkQwSTZsbkMwSU1EYUlwUWpVa1ZDTGVUQ3dmNmlIU3hKVkMyX0ktYnUzN004RzdweGJqZWd0X2JHU2dCWXA5akkzbmVKaVdLU0NTOEtVWTJJQzZtVUpaNDUyVTFQT01DNHRWQ1lvdUFJOWlZU1ZKdDJ3dXBiQkNSTE0xM0doTXZFQ1M3V19tY1FyRk5uaXR3Smc?oc=5",
+          "source": "Legal 500",
+          "category": "Reported fraud",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "TD Bank Forced To Repay Over $16 Million In Fraudulent Funds Wrongfully Retained - Legal 500",
+              "publisher": "Legal 500",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTjZndEFvYmw0bkV6cEFlMk5iSXRFQnlVam1MNHNhWEowMlBkSEttNC0zSXY0UGpFWnhNS0ZBRGZteG5XbmxTM3pSMWprWkQwSTZsbkMwSU1EYUlwUWpVa1ZDTGVUQ3dmNmlIU3hKVkMyX0ktYnUzN004RzdweGJqZWd0X2JHU2dCWXA5akkzbmVKaVdLU0NTOEtVWTJJQzZtVUpaNDUyVTFQT01DNHRWQ1lvdUFJOWlZU1ZKdDJ3dXBiQkNSTE0xM0doTXZFQ1M3V19tY1FyRk5uaXR3Smc?oc=5",
+              "published_at": "2026-11-02T08:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [
+            "$16 Million"
+          ],
           "location": null,
           "evidence": "unverified_headline",
           "role": "mentioned_in_headline_only"
@@ -765,7 +794,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 20
+      "evidence_count_shown": 21
     },
     {
       "id": "rbc",
@@ -777,7 +806,7 @@
       "counts": {
         "enforcement": 2,
         "incidents": 1,
-        "headlines": 34
+        "headlines": 36
       },
       "evidence": [
         {
@@ -809,14 +838,42 @@
         },
         {
           "kind": "headline",
+          "id": "report-42c7f8b29fdf071319c5",
+          "date": "2026-11-24T21:58:33+00:00",
+          "title": "RBC now sends ‘scam intercept messages’ for e-Transfers - MobileSyrup",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDRiNy02ZHFWZEdWdk1WYWh6N05CS1ExNko1akk3bUdESV9KWEZkN2dWaUZVam5fS1oyNkM4MWg4UmVPQ1AzLUd2ZC15eXdHUFN3Z1Q3cEhDRmJYd0gwU0N3MU04dTNraG9PTGJqYUtwRmd5X3hwTk5zVWpTTWdqbQ?oc=5",
+          "source": "MobileSyrup",
+          "category": "Scam and victim reports",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "RBC now sends ‘scam intercept messages’ for e-Transfers - MobileSyrup",
+              "publisher": "MobileSyrup",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDRiNy02ZHFWZEdWdk1WYWh6N05CS1ExNko1akk3bUdESV9KWEZkN2dWaUZVam5fS1oyNkM4MWg4UmVPQ1AzLUd2ZC15eXdHUFN3Z1Q3cEhDRmJYd0gwU0N3MU04dTNraG9PTGJqYUtwRmd5X3hwTk5zVWpTTWdqbQ?oc=5",
+              "published_at": "2026-11-24T21:58:33+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
           "id": "report-94f0bc9f1d26fd903c7a",
-          "date": "2026-11-05T13:58:09+00:00",
+          "date": "2026-11-05T08:00:00+00:00",
           "title": "Ex-RBC worker admits fraud after opening at least 43 accounts - Human Resources Director",
           "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTGkzLU5waG5mMmJpV2lKUWcycUZUX2o4NjFNYlJZNGJJTjdaeC1WZmFOTkRqa0NwREplMjVnVVExbEtDOEJBYVNfb2E4ZDBaVFFhQm1BcEhTS0VvODdJdFdDNV80OEVOSnhXRS1PMkVMSk5UZVhRa0YtOTBrN2liZFJ1OUR3ZEs3OVloWDFpVEZBOHBXQmFZVkZ5UGVnM1hVbFRhUDdIcmUzVVRFV21rZnNVZHN0bmkxcklFbGtUanNCZw?oc=5",
           "source": "Human Resources Director",
           "category": "Reported fraud",
           "source_count": 1,
           "source_channels": [
+            "historical",
             "recent"
           ],
           "variation_count": 1,
@@ -825,8 +882,8 @@
               "title": "Ex-RBC worker admits fraud after opening at least 43 accounts - Human Resources Director",
               "publisher": "Human Resources Director",
               "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTGkzLU5waG5mMmJpV2lKUWcycUZUX2o4NjFNYlJZNGJJTjdaeC1WZmFOTkRqa0NwREplMjVnVVExbEtDOEJBYVNfb2E4ZDBaVFFhQm1BcEhTS0VvODdJdFdDNV80OEVOSnhXRS1PMkVMSk5UZVhRa0YtOTBrN2liZFJ1OUR3ZEs3OVloWDFpVEZBOHBXQmFZVkZ5UGVnM1hVbFRhUDdIcmUzVVRFV21rZnNVZHN0bmkxcklFbGtUanNCZw?oc=5",
-              "published_at": "2026-11-05T13:58:09+00:00",
-              "discovery_channel": "recent"
+              "published_at": "2026-11-05T08:00:00+00:00",
+              "discovery_channel": "historical"
             }
           ],
           "amount_text": [],
@@ -871,6 +928,7 @@
           "category": "Reported fraud",
           "source_count": 1,
           "source_channels": [
+            "historical",
             "recent"
           ],
           "variation_count": 1,
@@ -880,7 +938,7 @@
               "publisher": "PYMNTS.com",
               "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUlIzMTNkUzAwZXo1blc1R29WZlJvSW9tUGt3QUtVbnB3YjNZODk0dzd2VGdtaHAzazY3dE44djk4ZGNrNHF6MzFZMzVVWU4xY1p2bklpd3BmRlpaUHNZM0xUa3Jvcmxnc0ZQY2gxcFNYZEt3c0pyM1VXWWd2bG1VblEzeHNOYTc2QzZwcHFaZ0I5ZVpNMGRKNkY0RHdSUmtIYlE?oc=5",
               "published_at": "2026-10-28T07:00:00+00:00",
-              "discovery_channel": "recent"
+              "discovery_channel": "historical"
             }
           ],
           "amount_text": [],
@@ -911,6 +969,35 @@
             }
           ],
           "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
+          "id": "report-b956ce190eac0f420f17",
+          "date": "2026-10-03T07:00:00+00:00",
+          "title": "89-year-old B.C. senior loses $1.7M to bank investigator scam — and says RBC and CIBC should have stopped it - Money.ca",
+          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TOUx3aXJ3UE9BYTF6Zlhid3BDR1dyX29aU2YwSEhoOFpHUkxBVE1tNXhpaEJXLU9JVnRnbHVjQ0F5b0doY3dENmJva0d4M2JKY3h6cGFMTUszWEJ3QnRFS3FkUjNlQ0JPMmc2OXQxQQ?oc=5",
+          "source": "Money.ca",
+          "category": "Scam and victim reports",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "89-year-old B.C. senior loses $1.7M to bank investigator scam — and says RBC and CIBC should have stopped it - Money.ca",
+              "publisher": "Money.ca",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TOUx3aXJ3UE9BYTF6Zlhid3BDR1dyX29aU2YwSEhoOFpHUkxBVE1tNXhpaEJXLU9JVnRnbHVjQ0F5b0doY3dENmJva0d4M2JKY3h6cGFMTUszWEJ3QnRFS3FkUjNlQ0JPMmc2OXQxQQ?oc=5",
+              "published_at": "2026-10-03T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [
+            "$1.7M"
+          ],
           "location": null,
           "evidence": "unverified_headline",
           "role": "mentioned_in_headline_only"
@@ -1763,18 +1850,18 @@
       ],
       "themes": [
         {
-          "name": "Identity / account takeover",
+          "name": "Impersonation / social engineering",
           "matching_records": 3,
           "interpretation": "shared keyword, not established causation"
         },
         {
-          "name": "Impersonation / social engineering",
-          "matching_records": 2,
+          "name": "Vulnerable customer harm",
+          "matching_records": 3,
           "interpretation": "shared keyword, not established causation"
         },
         {
-          "name": "Vulnerable customer harm",
-          "matching_records": 2,
+          "name": "Identity / account takeover",
+          "matching_records": 3,
           "interpretation": "shared keyword, not established causation"
         },
         {
@@ -1907,7 +1994,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 37
+      "evidence_count_shown": 39
     },
     {
       "id": "bmo",
@@ -1926,13 +2013,14 @@
         {
           "kind": "headline",
           "id": "report-7b7b4635b650e585568d",
-          "date": "2026-10-27T11:00:00+00:00",
+          "date": "2026-10-27T07:00:00+00:00",
           "title": "BMO's CEO warns Canadians who share banking passwords with AI agents could lose their fraud protection - Yahoo! Finance Canada",
           "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRFBURU92S2cwVnljV2JGb3F6ZDU3ODJIUVctZ3NZdnpyQTA0b2RVLUk1UHpyVHB4YWR2M2pQMGYwcUdIY0oxTHRkSElsYjJObkkyRllSeGoyaUt1LWRWRnp4amE4c2xYb2pWMFF0a25ta2hTeWpLWk1ua0dQMDJ5dHFDUG1Mdw?oc=5",
           "source": "Yahoo! Finance Canada",
           "category": "Reported fraud",
           "source_count": 1,
           "source_channels": [
+            "historical",
             "recent"
           ],
           "variation_count": 1,
@@ -1941,8 +2029,8 @@
               "title": "BMO's CEO warns Canadians who share banking passwords with AI agents could lose their fraud protection - Yahoo! Finance Canada",
               "publisher": "Yahoo! Finance Canada",
               "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRFBURU92S2cwVnljV2JGb3F6ZDU3ODJIUVctZ3NZdnpyQTA0b2RVLUk1UHpyVHB4YWR2M2pQMGYwcUdIY0oxTHRkSElsYjJObkkyRllSeGoyaUt1LWRWRnp4amE4c2xYb2pWMFF0a25ta2hTeWpLWk1ua0dQMDJ5dHFDUG1Mdw?oc=5",
-              "published_at": "2026-10-27T11:00:00+00:00",
-              "discovery_channel": "recent"
+              "published_at": "2026-10-27T07:00:00+00:00",
+              "discovery_channel": "historical"
             }
           ],
           "amount_text": [],
@@ -2142,7 +2230,7 @@
       "annual_penalties_cad": {
         "2026": 4000000.0
       },
-      "recent_activity": "2026-10-27T11:00:00+00:00",
+      "recent_activity": "2026-10-27T07:00:00+00:00",
       "official_data": {
         "obsi_firm_complaints": [
           {
@@ -2231,7 +2319,7 @@
       "counts": {
         "enforcement": 0,
         "incidents": 1,
-        "headlines": 6
+        "headlines": 7
       },
       "evidence": [
         {
@@ -2249,6 +2337,35 @@
           "location": "Brampton, Ontario",
           "evidence": "reported_by_news",
           "role": "customer_financial_institution"
+        },
+        {
+          "kind": "headline",
+          "id": "report-1bf79f6a1a0fecb49719",
+          "date": "2026-06-01T07:00:00+00:00",
+          "title": "FACTOR Settles With Scotiabank in $9.8 Million Cybertheft Case - Billboard",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDVDTEx3V0ZIQURXX0hycW9vV0R0ck5LSFd6bk8xMWZlNE1jNjhwd0ZHeGItT1l5WkYyWGhUN0FUSkpLTjFQZGNvaTkwV0VTNmQ3d0tYQ1BmeGNtLU1CMmdRRjZCd3hKelVocTFlbUJQbW82RGJIN3NYUVpvRE9KRjl4REIzUQ?oc=5",
+          "source": "Billboard",
+          "category": "Financial crime watch",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "FACTOR Settles With Scotiabank in $9.8 Million Cybertheft Case - Billboard",
+              "publisher": "Billboard",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDVDTEx3V0ZIQURXX0hycW9vV0R0ck5LSFd6bk8xMWZlNE1jNjhwd0ZHeGItT1l5WkYyWGhUN0FUSkpLTjFQZGNvaTkwV0VTNmQ3d0tYQ1BmeGNtLU1CMmdRRjZCd3hKelVocTFlbUJQbW82RGJIN3NYUVpvRE9KRjl4REIzUQ?oc=5",
+              "published_at": "2026-06-01T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [
+            "$9.8 Million"
+          ],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
         },
         {
           "kind": "headline",
@@ -2520,7 +2637,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 7
+      "evidence_count_shown": 8
     },
     {
       "id": "binance",
@@ -2532,9 +2649,36 @@
       "counts": {
         "enforcement": 1,
         "incidents": 0,
-        "headlines": 5
+        "headlines": 6
       },
       "evidence": [
+        {
+          "kind": "headline",
+          "id": "report-a7410a43f37e14005c06",
+          "date": "2026-11-26T21:21:14+00:00",
+          "title": "North Korean money launderers move stolen Binance crypto funds - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa2dzZXVrMFYyMnl4anV4Sk9OX1NnMW0zVl9JdkdvQlpkd25XRWlVU2p4NDR3cEdBaDFvdWNOSG5wUDlYQ3lKM3IwYkVqd3dydmRKaklUUFJhZWVFaEhuOGplV2VsNktTdGJxYXBQWmNtVVkyS2VVWXBKR0dyeEJHeWhMMEdQWllOTDF2RkJRQ28ycUNBRUtra1dldEdFNm0zNHpJazBmRVUtYzlNQmEtV2Q5NUpnTl9qZXF5RlhVa3NFQ0hqWnlCNUNtY3pnNkNK?oc=5",
+          "source": "CTV News",
+          "category": "Investment fraud",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "North Korean money launderers move stolen Binance crypto funds - CTV News",
+              "publisher": "CTV News",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa2dzZXVrMFYyMnl4anV4Sk9OX1NnMW0zVl9JdkdvQlpkd25XRWlVU2p4NDR3cEdBaDFvdWNOSG5wUDlYQ3lKM3IwYkVqd3dydmRKaklUUFJhZWVFaEhuOGplV2VsNktTdGJxYXBQWmNtVVkyS2VVWXBKR0dyeEJHeWhMMEdQWllOTDF2RkJRQ28ycUNBRUtra1dldEdFNm0zNHpJazBmRVUtYzlNQmEtV2Q5NUpnTl9qZXF5RlhVa3NFQ0hqWnlCNUNtY3pnNkNK?oc=5",
+              "published_at": "2026-11-26T21:21:14+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
         {
           "kind": "headline",
           "id": "report-36ec4dba6b702654f261",
@@ -2545,6 +2689,7 @@
           "category": "Investment fraud",
           "source_count": 1,
           "source_channels": [
+            "historical",
             "recent"
           ],
           "variation_count": 1,
@@ -2554,7 +2699,7 @@
               "publisher": "Binance",
               "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ENHpOZFF3cmVKZjRPNmk4TldmTGtFV3JvNWF1dEotZjYyMFphLXNXZGE2ZVB1Rnd4ZG5BV3gyNlFuOHhnaG5BQUpFNkZPc1dDdFV4REwycGQ3SksyNGdmRzJpano?oc=5",
               "published_at": "2026-11-19T02:23:50+00:00",
-              "discovery_channel": "recent"
+              "discovery_channel": "historical"
             }
           ],
           "amount_text": [],
@@ -2694,13 +2839,13 @@
       ],
       "themes": [
         {
-          "name": "Money laundering controls",
+          "name": "Investment and crypto scams",
           "matching_records": 4,
           "interpretation": "shared keyword, not established causation"
         },
         {
-          "name": "Investment and crypto scams",
-          "matching_records": 3,
+          "name": "Money laundering controls",
+          "matching_records": 4,
           "interpretation": "shared keyword, not established causation"
         },
         {
@@ -2712,7 +2857,7 @@
       "annual_penalties_cad": {
         "2024": 6002000.0
       },
-      "recent_activity": "2026-11-19T02:23:50+00:00",
+      "recent_activity": "2026-11-26T21:21:14+00:00",
       "official_data": {
         "fintrac_notices": [
           {
@@ -2736,7 +2881,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 6
+      "evidence_count_shown": 7
     },
     {
       "id": "cibc",
@@ -2748,9 +2893,38 @@
       "counts": {
         "enforcement": 1,
         "incidents": 0,
-        "headlines": 4
+        "headlines": 5
       },
       "evidence": [
+        {
+          "kind": "headline",
+          "id": "report-b956ce190eac0f420f17",
+          "date": "2026-10-03T07:00:00+00:00",
+          "title": "89-year-old B.C. senior loses $1.7M to bank investigator scam — and says RBC and CIBC should have stopped it - Money.ca",
+          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TOUx3aXJ3UE9BYTF6Zlhid3BDR1dyX29aU2YwSEhoOFpHUkxBVE1tNXhpaEJXLU9JVnRnbHVjQ0F5b0doY3dENmJva0d4M2JKY3h6cGFMTUszWEJ3QnRFS3FkUjNlQ0JPMmc2OXQxQQ?oc=5",
+          "source": "Money.ca",
+          "category": "Scam and victim reports",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "89-year-old B.C. senior loses $1.7M to bank investigator scam — and says RBC and CIBC should have stopped it - Money.ca",
+              "publisher": "Money.ca",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TOUx3aXJ3UE9BYTF6Zlhid3BDR1dyX29aU2YwSEhoOFpHUkxBVE1tNXhpaEJXLU9JVnRnbHVjQ0F5b0doY3dENmJva0d4M2JKY3h6cGFMTUszWEJ3QnRFS3FkUjNlQ0JPMmc2OXQxQQ?oc=5",
+              "published_at": "2026-10-03T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [
+            "$1.7M"
+          ],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
         {
           "kind": "headline",
           "id": "report-874800d24795df1691c0",
@@ -2884,7 +3058,12 @@
       "themes": [
         {
           "name": "Vulnerable customer harm",
-          "matching_records": 2,
+          "matching_records": 3,
+          "interpretation": "shared keyword, not established causation"
+        },
+        {
+          "name": "Impersonation / social engineering",
+          "matching_records": 1,
           "interpretation": "shared keyword, not established causation"
         },
         {
@@ -2896,7 +3075,7 @@
       "annual_penalties_cad": {
         "2023": 1329150.0
       },
-      "recent_activity": "2025-11-05T08:00:00+00:00",
+      "recent_activity": "2026-10-03T07:00:00+00:00",
       "official_data": {
         "obsi_firm_complaints": [
           {
@@ -2970,7 +3149,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 5
+      "evidence_count_shown": 6
     },
     {
       "id": "national-bank",
@@ -8964,9 +9143,63 @@
       "counts": {
         "enforcement": 0,
         "incidents": 0,
-        "headlines": 7
+        "headlines": 9
       },
       "evidence": [
+        {
+          "kind": "headline",
+          "id": "report-2db9a7dd1ae9de281832",
+          "date": "2026-07-16T07:00:00+00:00",
+          "title": "Canadian fugitive wanted in Desjardins data breach investigation arrested in Mexico - Global News",
+          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb252bGNPeFFhcFNoQXIwaXRHa2FWQWtFcVpuY2h3QjJGaEoxQWlXejFDRHgxVlczWEdtWXk4Z1UtRkRGMi12UlNyaWcxZUJSYUxtbnh3ek15X2VVUDVqMGNrUG9IbU9jaHhaMVR4NVFmMkhyQTJZRWJjVFFLMUExRTFWWkhnZnZr?oc=5",
+          "source": "Global News",
+          "category": "Cyber and account compromise",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Canadian fugitive wanted in Desjardins data breach investigation arrested in Mexico - Global News",
+              "publisher": "Global News",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb252bGNPeFFhcFNoQXIwaXRHa2FWQWtFcVpuY2h3QjJGaEoxQWlXejFDRHgxVlczWEdtWXk4Z1UtRkRGMi12UlNyaWcxZUJSYUxtbnh3ek15X2VVUDVqMGNrUG9IbU9jaHhaMVR4NVFmMkhyQTJZRWJjVFFLMUExRTFWWkhnZnZr?oc=5",
+              "published_at": "2026-07-16T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
+          "id": "report-91453f48da105072ce6d",
+          "date": "2026-01-20T08:00:00+00:00",
+          "title": "Men who defrauded Desjardins clients out of millions sentenced to prison terms - Montreal Gazette",
+          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkhkeGFZSFBQZF82cE9feEJpYjY5LWhKYkZYLTBxY2pBbXlvc2p2SUhQYkFNUEF6MkNGWFFqeDQ4X2pTV21WOURTaVhOY0ltanMyLVpxNWtuaFR1eWo3TTZNWTlXMGZUUFNqMHF5VU9MUVpNRmpLaTdSTWZHN1FoX3MzS25NQkxK?oc=5",
+          "source": "Montreal Gazette",
+          "category": "Reported fraud",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Men who defrauded Desjardins clients out of millions sentenced to prison terms - Montreal Gazette",
+              "publisher": "Montreal Gazette",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkhkeGFZSFBQZF82cE9feEJpYjY5LWhKYkZYLTBxY2pBbXlvc2p2SUhQYkFNUEF6MkNGWFFqeDQ4X2pTV21WOURTaVhOY0ltanMyLVpxNWtuaFR1eWo3TTZNWTlXMGZUUFNqMHF5VU9MUVpNRmpLaTdSTWZHN1FoX3MzS25NQkxK?oc=5",
+              "published_at": "2026-01-20T08:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [],
+          "location": "Montreal, Quebec",
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
         {
           "kind": "headline",
           "id": "report-5c41d9b21eb0f9cf1cbd",
@@ -9165,7 +9398,7 @@
       ],
       "themes": [],
       "annual_penalties_cad": {},
-      "recent_activity": "2024-06-13T07:00:00+00:00",
+      "recent_activity": "2026-07-16T07:00:00+00:00",
       "official_data": {
         "amf_registrations": [
           {
@@ -9192,7 +9425,91 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 7
+      "evidence_count_shown": 9
+    },
+    {
+      "id": "wealthsimple-brand",
+      "name": "Wealthsimple",
+      "aliases": [
+        "Wealthsimple"
+      ],
+      "counts": {
+        "enforcement": 0,
+        "incidents": 0,
+        "headlines": 2
+      },
+      "evidence": [
+        {
+          "kind": "headline",
+          "id": "report-3ad30cee095f5d912ba7",
+          "date": "2026-02-25T08:00:00+00:00",
+          "title": "Wealthsimple called me to warn me about a scam. Turns out that call was the scam — How you can avoid fraud - Yahoo! Finance Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDdaQ014cFYxbUliUUphM0ZoQnNmaXZSaC1oUHlDYmVuWl9ISjN5QV8tMHdSNkRxSmNnQzczUF9sLTNaQWJfeXhfWURhSTVNbG85QjNkclUtUGJaZkl4a1hpbkc3djlPMENBMEdTaDl2aEtzMXBPYzB2U1JIcDkwU3h5b01OWjdzQnlqRA?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "category": "Scam and victim reports",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Wealthsimple called me to warn me about a scam. Turns out that call was the scam — How you can avoid fraud - Yahoo! Finance Canada",
+              "publisher": "Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDdaQ014cFYxbUliUUphM0ZoQnNmaXZSaC1oUHlDYmVuWl9ISjN5QV8tMHdSNkRxSmNnQzczUF9sLTNaQWJfeXhfWURhSTVNbG85QjNkclUtUGJaZkl4a1hpbkc3djlPMENBMEdTaDl2aEtzMXBPYzB2U1JIcDkwU3h5b01OWjdzQnlqRA?oc=5",
+              "published_at": "2026-02-25T08:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
+          "id": "report-6ef96557967340bcb2ba",
+          "date": "2025-09-08T07:00:00+00:00",
+          "title": "Wealthsimple exec apologizes to customers after data breach, says no account details were misused - The Globe and Mail",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSS1fZDk0Nm80MFh3ajUyZnNZSDhUYkRSTkNIRDlHRGpkcmQtWW5aMlBEXy1na0lWdDZPckY2N2RMRXZZc2UtZFh5U3lLVUVBblpGTTVnOVNVcnVSYVBBZDNKSzN5T1BMUkQ3NDIxUU53M2J2ZnRwdkxyOVVHMDNkdEM3YWkzUGI0eW5SRzRHUmsxZVBfdF9LYzVobHRwaUNnQW9oLQ?oc=5",
+          "source": "The Globe and Mail",
+          "category": "Cyber and account compromise",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Wealthsimple exec apologizes to customers after data breach, says no account details were misused - The Globe and Mail",
+              "publisher": "The Globe and Mail",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSS1fZDk0Nm80MFh3ajUyZnNZSDhUYkRSTkNIRDlHRGpkcmQtWW5aMlBEXy1na0lWdDZPckY2N2RMRXZZc2UtZFh5U3lLVUVBblpGTTVnOVNVcnVSYVBBZDNKSzN5T1BMUkQ3NDIxUU53M2J2ZnRwdkxyOVVHMDNkdEM3YWkzUGI0eW5SRzRHUmsxZVBfdF9LYzVobHRwaUNnQW9oLQ?oc=5",
+              "published_at": "2025-09-08T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        }
+      ],
+      "themes": [],
+      "annual_penalties_cad": {},
+      "recent_activity": "2026-02-25T08:00:00+00:00",
+      "official_data": {
+        "counts": {
+          "fintrac_public_notices": 0,
+          "fcac_index_notices": 0,
+          "bank_disclosure_years": 0,
+          "obsi_firm_years": 0,
+          "ciro_concluded_cases": 0,
+          "fdic_failures": 0,
+          "occ_institution_actions": 0,
+          "occ_individual_matters": 0
+        }
+      },
+      "evidence_count_shown": 2
     },
     {
       "id": "kucoin",
@@ -9292,6 +9609,71 @@
       "evidence_count_shown": 2
     },
     {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "aliases": [
+        "Coinbase"
+      ],
+      "counts": {
+        "enforcement": 0,
+        "incidents": 0,
+        "headlines": 1
+      },
+      "evidence": [
+        {
+          "kind": "headline",
+          "id": "report-50c9ea60538f38ab5080",
+          "date": "2026-11-18T08:00:00+00:00",
+          "title": "Coinbase Says AI Stopped $4.7M in Deepfake Elon Musk Scam Transfers - Bitcoin Foundation",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU19NdkFOdVAxY2pHLTFwZVlRaHo2aHhYSkRmb1dwT25EQUVVejFGa0FhQmcwdkZWQm93UFkyVEpCcjdHc2NCT18wZTlWYzlVQmVUNlBvdmpKWVk2VHM3aENjeGJFVGUzUjRmeDd1ZGR6RzhDbWQ3a1g4WVRHN2pLN3FHUHlVdXpxNzY0X3J0QTJlNU5LXzJCMThiNHNjZk1zbE1rbDlUNG9YbWFUSU5MVTExSTk0QldiRHBV?oc=5",
+          "source": "Bitcoin Foundation",
+          "category": "Scam and victim reports",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Coinbase Says AI Stopped $4.7M in Deepfake Elon Musk Scam Transfers - Bitcoin Foundation",
+              "publisher": "Bitcoin Foundation",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU19NdkFOdVAxY2pHLTFwZVlRaHo2aHhYSkRmb1dwT25EQUVVejFGa0FhQmcwdkZWQm93UFkyVEpCcjdHc2NCT18wZTlWYzlVQmVUNlBvdmpKWVk2VHM3aENjeGJFVGUzUjRmeDd1ZGR6RzhDbWQ3a1g4WVRHN2pLN3FHUHlVdXpxNzY0X3J0QTJlNU5LXzJCMThiNHNjZk1zbE1rbDlUNG9YbWFUSU5MVTExSTk0QldiRHBV?oc=5",
+              "published_at": "2026-11-18T08:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [
+            "$4.7M"
+          ],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        }
+      ],
+      "themes": [
+        {
+          "name": "Investment and crypto scams",
+          "matching_records": 1,
+          "interpretation": "shared keyword, not established causation"
+        }
+      ],
+      "annual_penalties_cad": {},
+      "recent_activity": "2026-11-18T08:00:00+00:00",
+      "official_data": {
+        "counts": {
+          "fintrac_public_notices": 0,
+          "fcac_index_notices": 0,
+          "bank_disclosure_years": 0,
+          "obsi_firm_years": 0,
+          "ciro_concluded_cases": 0,
+          "fdic_failures": 0,
+          "occ_institution_actions": 0,
+          "occ_individual_matters": 0
+        }
+      },
+      "evidence_count_shown": 1
+    },
+    {
       "id": "cryptomus",
       "name": "Cryptomus",
       "aliases": [
@@ -9342,63 +9724,6 @@
       ],
       "annual_penalties_cad": {},
       "recent_activity": "2025-11-20T08:00:00+00:00",
-      "official_data": {
-        "counts": {
-          "fintrac_public_notices": 0,
-          "fcac_index_notices": 0,
-          "bank_disclosure_years": 0,
-          "obsi_firm_years": 0,
-          "ciro_concluded_cases": 0,
-          "fdic_failures": 0,
-          "occ_institution_actions": 0,
-          "occ_individual_matters": 0
-        }
-      },
-      "evidence_count_shown": 1
-    },
-    {
-      "id": "wealthsimple-brand",
-      "name": "Wealthsimple",
-      "aliases": [
-        "Wealthsimple"
-      ],
-      "counts": {
-        "enforcement": 0,
-        "incidents": 0,
-        "headlines": 1
-      },
-      "evidence": [
-        {
-          "kind": "headline",
-          "id": "report-6ef96557967340bcb2ba",
-          "date": "2025-09-08T07:00:00+00:00",
-          "title": "Wealthsimple exec apologizes to customers after data breach, says no account details were misused - The Globe and Mail",
-          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSS1fZDk0Nm80MFh3ajUyZnNZSDhUYkRSTkNIRDlHRGpkcmQtWW5aMlBEXy1na0lWdDZPckY2N2RMRXZZc2UtZFh5U3lLVUVBblpGTTVnOVNVcnVSYVBBZDNKSzN5T1BMUkQ3NDIxUU53M2J2ZnRwdkxyOVVHMDNkdEM3YWkzUGI0eW5SRzRHUmsxZVBfdF9LYzVobHRwaUNnQW9oLQ?oc=5",
-          "source": "The Globe and Mail",
-          "category": "Cyber and account compromise",
-          "source_count": 1,
-          "source_channels": [
-            "historical"
-          ],
-          "variation_count": 1,
-          "headline_variations": [
-            {
-              "title": "Wealthsimple exec apologizes to customers after data breach, says no account details were misused - The Globe and Mail",
-              "publisher": "The Globe and Mail",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSS1fZDk0Nm80MFh3ajUyZnNZSDhUYkRSTkNIRDlHRGpkcmQtWW5aMlBEXy1na0lWdDZPckY2N2RMRXZZc2UtZFh5U3lLVUVBblpGTTVnOVNVcnVSYVBBZDNKSzN5T1BMUkQ3NDIxUU53M2J2ZnRwdkxyOVVHMDNkdEM3YWkzUGI0eW5SRzRHUmsxZVBfdF9LYzVobHRwaUNnQW9oLQ?oc=5",
-              "published_at": "2025-09-08T07:00:00+00:00",
-              "discovery_channel": "historical"
-            }
-          ],
-          "amount_text": [],
-          "location": null,
-          "evidence": "unverified_headline",
-          "role": "mentioned_in_headline_only"
-        }
-      ],
-      "themes": [],
-      "annual_penalties_cad": {},
-      "recent_activity": "2025-09-08T07:00:00+00:00",
       "official_data": {
         "counts": {
           "fintrac_public_notices": 0,
