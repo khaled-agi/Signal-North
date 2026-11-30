@@ -1,30 +1,28 @@
 {
-  "last_attempt_at": "2026-11-29T23:04:02+00:00",
+  "last_attempt_at": "2026-11-30T04:06:01+00:00",
   "sources": {
     "Bank and customer fraud": {
       "status": "ok",
-      "returned": 17,
-      "accepted": 7
+      "returned": 35,
+      "accepted": 10
     },
     "Scams and victims": {
       "status": "ok",
-      "returned": 33,
-      "accepted": 16
+      "returned": 37,
+      "accepted": 15
     },
     "Police investigations": {
       "status": "ok",
-      "returned": 23,
-      "accepted": 14
+      "returned": 58,
+      "accepted": 30
     },
     "Money laundering": {
-      "status": "ok",
-      "returned": 45,
-      "accepted": 3
+      "status": "failed",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22money+laundering%22+%22Canada%22+%22bank%22+when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     "Investment schemes": {
-      "status": "ok",
-      "returned": 9,
-      "accepted": 1
+      "status": "failed",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22investment+scam%22+%22Canada%22+when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     "Qu\u00e9bec fraude": {
       "status": "ok",
@@ -38,8 +36,8 @@
     },
     "Fraud research and reports": {
       "status": "ok",
-      "returned": 16,
-      "accepted": 7
+      "returned": 17,
+      "accepted": 6
     },
     "Digital banking and fintech": {
       "status": "ok",
@@ -47,9 +45,8 @@
       "accepted": 2
     },
     "Crypto investment and exchange": {
-      "status": "ok",
-      "returned": 9,
-      "accepted": 3
+      "status": "failed",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22crypto%22+%22fraud%22+%22Canada%22+when%3A30d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     "Casino and iGaming AML": {
       "status": "ok",
@@ -58,20 +55,20 @@
     },
     "Online gambling fraud": {
       "status": "ok",
-      "returned": 15,
+      "returned": 14,
       "accepted": 2
     },
     "Securities investigations": {
       "status": "ok",
-      "returned": 7,
-      "accepted": 4
+      "returned": 5,
+      "accepted": 3
     },
     "Social media scam reports": {
       "status": "ok",
-      "returned": 10,
-      "accepted": 6
+      "returned": 39,
+      "accepted": 21
     }
   },
   "stored_leads": 400,
-  "last_completed_at": "2026-11-29T23:04:07+00:00"
+  "last_completed_at": "2026-11-30T04:06:06+00:00"
 }

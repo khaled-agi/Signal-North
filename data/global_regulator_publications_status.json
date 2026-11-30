@@ -1,5 +1,5 @@
 {
-  "last_completed_at": "2026-11-29T23:02:41+00:00",
+  "last_completed_at": "2026-11-30T04:04:34+00:00",
   "regulators_configured": 30,
   "regulators_attempted": 30,
   "countries_with_publication_leads": 0,
@@ -198,33 +198,33 @@
       "regulator": "CVM"
     },
     "ES:CNMV": {
-      "status": "empty",
-      "accepted": 0,
-      "checked_at": "2026-11-28T18:45:43+00:00",
+      "status": "error",
+      "error_type": "HTTPError",
+      "checked_at": "2026-11-30T04:04:21+00:00",
       "source_domain": "cnmv.es",
       "country_code": "ES",
       "regulator": "CNMV"
     },
     "NL:AFM": {
-      "status": "empty",
-      "accepted": 0,
-      "checked_at": "2026-11-28T18:45:40+00:00",
+      "status": "error",
+      "error_type": "HTTPError",
+      "checked_at": "2026-11-30T04:04:21+00:00",
       "source_domain": "afm.nl",
       "country_code": "NL",
       "regulator": "AFM"
     },
     "NO:Finanstilsynet": {
-      "status": "empty",
-      "accepted": 0,
-      "checked_at": "2026-11-28T18:45:40+00:00",
+      "status": "error",
+      "error_type": "HTTPError",
+      "checked_at": "2026-11-30T04:04:21+00:00",
       "source_domain": "finanstilsynet.no",
       "country_code": "NO",
       "regulator": "Finanstilsynet"
     },
     "BE:FSMA": {
-      "status": "empty",
-      "accepted": 0,
-      "checked_at": "2026-11-28T18:45:54+00:00",
+      "status": "error",
+      "error_type": "HTTPError",
+      "checked_at": "2026-11-30T04:04:34+00:00",
       "source_domain": "fsma.be",
       "country_code": "BE",
       "regulator": "FSMA"
@@ -232,15 +232,15 @@
     "CA:FINTRAC": {
       "status": "error",
       "error_type": "HTTPError",
-      "checked_at": "2026-11-28T18:45:54+00:00",
+      "checked_at": "2026-11-30T04:04:34+00:00",
       "source_domain": "fintrac-canafe.canada.ca",
       "country_code": "CA",
       "regulator": "FINTRAC"
     },
     "KR:FSC": {
-      "status": "empty",
-      "accepted": 0,
-      "checked_at": "2026-11-28T18:45:54+00:00",
+      "status": "error",
+      "error_type": "HTTPError",
+      "checked_at": "2026-11-30T04:04:34+00:00",
       "source_domain": "fsc.go.kr",
       "country_code": "KR",
       "regulator": "FSC"
