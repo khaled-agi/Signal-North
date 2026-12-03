@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T01:56:56+00:00",
+  "generated_at": "2026-12-03T00:15:34+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 98,
     "reviewed_incidents": 6,
-    "unverified_report_groups": 3377,
+    "unverified_report_groups": 3385,
     "osfi_institution_rows": 345,
     "fintrac_index_notices": 90,
     "bank_disclosure_records": 15,
@@ -19,7 +19,7 @@
     "us_occ_enforcement_actions": 2311,
     "us_ofac_sdn_entity_designations": 0,
     "us_sec_litigation_publications": 0,
-    "uk_sanctions_entity_designations": 1685
+    "uk_sanctions_entity_designations": 1701
   },
   "sector_context": {
     "obsi_banking": [
@@ -87,9 +87,38 @@
       "counts": {
         "enforcement": 3,
         "incidents": 1,
-        "headlines": 18
+        "headlines": 19
       },
       "evidence": [
+        {
+          "kind": "headline",
+          "id": "report-2713a75a39948f314f5f",
+          "date": "2026-12-02T11:54:22+00:00",
+          "title": "Credit card fraud worth $9740.. TD Bank refuses to compensate a Canadian woman and refers her to debt collection - arabcanadanews.ca",
+          "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORTBweDZRSmh5Qy1kbWhvN2ZJcDRCY2FaZmhNNk1xd1RjWW5VMEdXVFZSR0JsNnJ4SWNnbk5nRTRIMElXWkVaS29zR1lFS05VZnpNR1VCM1A3dFM1dU5oWVZXQUZyR0J6QzRtaHFrR3MtaVo1UUxEV1RzeHNkZDBRS0J0UlhMdHVJUnY2RzE2SlF4Sl82Qm9CUkJiZFprbHU4bldYcUdJZzlkS2l0V0FuRDhxZzdPM3hXdnV1ZjB3QXJyc0lnTkd1Q0JOMy1rU3BfN1ktQ3JwX1RfSDdpZnJv?oc=5",
+          "source": "arabcanadanews.ca",
+          "category": "Reported fraud",
+          "source_count": 1,
+          "source_channels": [
+            "recent"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Credit card fraud worth $9740.. TD Bank refuses to compensate a Canadian woman and refers her to debt collection - arabcanadanews.ca",
+              "publisher": "arabcanadanews.ca",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORTBweDZRSmh5Qy1kbWhvN2ZJcDRCY2FaZmhNNk1xd1RjWW5VMEdXVFZSR0JsNnJ4SWNnbk5nRTRIMElXWkVaS29zR1lFS05VZnpNR1VCM1A3dFM1dU5oWVZXQUZyR0J6QzRtaHFrR3MtaVo1UUxEV1RzeHNkZDBRS0J0UlhMdHVJUnY2RzE2SlF4Sl82Qm9CUkJiZFprbHU4bldYcUdJZzlkS2l0V0FuRDhxZzdPM3hXdnV1ZjB3QXJyc0lnTkd1Q0JOMy1rU3BfN1ktQ3JwX1RfSDdpZnJv?oc=5",
+              "published_at": "2026-12-02T11:54:22+00:00",
+              "discovery_channel": "recent"
+            }
+          ],
+          "amount_text": [
+            "$9740"
+          ],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
         {
           "kind": "headline",
           "id": "report-9106765dd0f849a1faef",
@@ -691,6 +720,11 @@
           "interpretation": "shared keyword, not established causation"
         },
         {
+          "name": "Identity / account takeover",
+          "matching_records": 1,
+          "interpretation": "shared keyword, not established causation"
+        },
+        {
           "name": "Investment and crypto scams",
           "matching_records": 1,
           "interpretation": "shared keyword, not established causation"
@@ -705,7 +739,7 @@
         "2025": 5500000.0,
         "2024": 15685000.0
       },
-      "recent_activity": "2026-11-30T12:30:00+00:00",
+      "recent_activity": "2026-12-02T11:54:22+00:00",
       "official_data": {
         "obsi_firm_complaints": [
           {
@@ -821,7 +855,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 22
+      "evidence_count_shown": 23
     },
     {
       "id": "rbc",
@@ -955,8 +989,7 @@
           "category": "Reported fraud",
           "source_count": 1,
           "source_channels": [
-            "historical",
-            "recent"
+            "historical"
           ],
           "variation_count": 1,
           "headline_variations": [
@@ -2047,8 +2080,7 @@
           "category": "Reported fraud",
           "source_count": 1,
           "source_channels": [
-            "historical",
-            "recent"
+            "historical"
           ],
           "variation_count": 1,
           "headline_variations": [
