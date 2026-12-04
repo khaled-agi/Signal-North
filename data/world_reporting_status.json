@@ -1,23 +1,23 @@
 {
-  "last_completed_at": "2026-12-04T13:36:02+00:00",
+  "last_completed_at": "2026-12-04T21:36:40+00:00",
   "market_count": 250,
   "markets_attempted": 250,
   "markets_with_current_news": 193,
-  "current_leads": 6920,
-  "unattributed_local_candidates": 1854,
-  "batch_size": 44,
-  "priority_market_scans": 4,
+  "current_leads": 7000,
+  "unattributed_local_candidates": 1855,
+  "batch_size": 43,
+  "priority_market_scans": 3,
   "gap_recovery_scans": 8,
   "gap_not_attempted": 0,
-  "gap_last_scan_empty": 60,
-  "gap_last_scan_error": 49,
-  "next_cursor": 220,
+  "gap_last_scan_empty": 68,
+  "gap_last_scan_error": 29,
+  "next_cursor": 2,
   "local_language_markets_configured": 137,
   "markets_with_local_queries_attempted": 142,
   "countries": {
     "AD": {
       "state": "reporting_found",
-      "attempted_at": "2026-11-30T04:03:59+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
@@ -27,7 +27,7 @@
       "errors": [],
       "name": "Andorra",
       "language_strategy": "english_country_named_fallback",
-      "last_nonempty_at": "2026-11-30T04:03:59+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "AF": {
       "state": "attempted_empty",
@@ -101,17 +101,17 @@
     },
     "AE": {
       "state": "reporting_found",
-      "attempted_at": "2026-11-30T04:03:59+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 21,
-      "unattributed_candidates": 3,
+      "accepted": 24,
+      "unattributed_candidates": 10,
       "errors": [],
       "name": "United Arab Emirates",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-30T04:03:59+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "AO": {
       "state": "reporting_found",
@@ -2530,34 +2530,32 @@
       "last_nonempty_at": "2026-12-04T01:23:10+00:00"
     },
     "PN": {
-      "state": "partial_error",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
+      "state": "attempted_empty",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 1,
       "recovery_scan": true,
       "accepted": 0,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Pitcairn",
       "language_strategy": "english_country_named_fallback",
       "last_nonempty_at": null
     },
     "PH": {
       "state": "reporting_found",
-      "attempted_at": "2026-12-04T01:23:10+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 5,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 21,
+      "accepted": 24,
       "unattributed_candidates": 0,
       "errors": [],
       "name": "Philippines",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-12-04T01:23:10+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "PM": {
       "state": "attempted_empty",
@@ -2644,24 +2642,22 @@
       "last_nonempty_at": "2026-12-04T01:23:10+00:00"
     },
     "PW": {
-      "state": "partial_error",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 1,
       "recovery_scan": true,
       "accepted": 1,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Palau",
       "language_strategy": "english_country_named_fallback",
-      "last_nonempty_at": "2026-12-04T13:36:02+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "RE": {
       "state": "attempted_empty",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 5,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 2,
@@ -2702,36 +2698,32 @@
       "last_nonempty_at": "2026-12-04T01:23:10+00:00"
     },
     "RO": {
-      "state": "partial_error",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
-      "queries_attempted": 4,
-      "local_queries_attempted": 1,
-      "recovery_queries_attempted": 0,
-      "recovery_scan": false,
-      "accepted": 13,
-      "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
+      "queries_attempted": 6,
+      "local_queries_attempted": 2,
+      "recovery_queries_attempted": 2,
+      "recovery_scan": true,
+      "accepted": 46,
+      "unattributed_candidates": 1,
+      "errors": [],
       "name": "Romania",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-12-04T13:36:02+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "RW": {
-      "state": "partial_error",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
-      "queries_attempted": 5,
-      "local_queries_attempted": 1,
-      "recovery_queries_attempted": 0,
-      "recovery_scan": false,
-      "accepted": 2,
-      "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
+      "queries_attempted": 7,
+      "local_queries_attempted": 2,
+      "recovery_queries_attempted": 2,
+      "recovery_scan": true,
+      "accepted": 10,
+      "unattributed_candidates": 3,
+      "errors": [],
       "name": "Rwanda",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-12-04T13:36:02+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "RS": {
       "state": "reporting_found",
@@ -2748,20 +2740,18 @@
       "last_nonempty_at": "2026-12-04T13:36:02+00:00"
     },
     "SB": {
-      "state": "partial_error",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
-      "queries_attempted": 3,
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
+      "queries_attempted": 4,
       "local_queries_attempted": 0,
-      "recovery_queries_attempted": 0,
-      "recovery_scan": false,
-      "accepted": 0,
+      "recovery_queries_attempted": 1,
+      "recovery_scan": true,
+      "accepted": 1,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Solomon Islands",
       "language_strategy": "english_country_named_fallback",
-      "last_nonempty_at": "2026-11-27T01:53:50+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "SA": {
       "state": "reporting_found",
@@ -2792,22 +2782,18 @@
       "last_nonempty_at": "2026-12-04T13:36:02+00:00"
     },
     "SC": {
-      "state": "partial_error",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
-      "queries_attempted": 4,
-      "local_queries_attempted": 1,
-      "recovery_queries_attempted": 0,
-      "recovery_scan": false,
-      "accepted": 0,
-      "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError",
-        "HTTPError",
-        "HTTPError"
-      ],
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
+      "queries_attempted": 6,
+      "local_queries_attempted": 2,
+      "recovery_queries_attempted": 2,
+      "recovery_scan": true,
+      "accepted": 2,
+      "unattributed_candidates": 2,
+      "errors": [],
       "name": "Seychelles",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-29T16:52:03+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "SH": {
       "state": "attempted_empty",
@@ -2825,17 +2811,17 @@
     },
     "SG": {
       "state": "reporting_found",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 5,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 76,
-      "unattributed_candidates": 14,
+      "accepted": 92,
+      "unattributed_candidates": 15,
       "errors": [],
       "name": "Singapore",
       "language_strategy": "english_country_named_fallback",
-      "last_nonempty_at": "2026-12-04T13:36:02+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "SD": {
       "state": "reporting_found",
@@ -2852,20 +2838,18 @@
       "last_nonempty_at": "2026-12-04T13:36:02+00:00"
     },
     "SE": {
-      "state": "partial_error",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
-      "queries_attempted": 4,
-      "local_queries_attempted": 1,
-      "recovery_queries_attempted": 0,
-      "recovery_scan": false,
-      "accepted": 4,
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
+      "queries_attempted": 6,
+      "local_queries_attempted": 2,
+      "recovery_queries_attempted": 2,
+      "recovery_scan": true,
+      "accepted": 16,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Sweden",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-12-04T13:36:02+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "SJ": {
       "state": "partial_error",
@@ -3164,7 +3148,7 @@
     },
     "TM": {
       "state": "attempted_empty",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
@@ -3177,30 +3161,28 @@
       "last_nonempty_at": "2026-11-26T18:20:26+00:00"
     },
     "TO": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "attempted_empty",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
       "accepted": 0,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Tonga",
       "language_strategy": "country_configured",
       "last_nonempty_at": "2026-11-14T23:47:39+00:00"
     },
     "TL": {
-      "state": "reporting_found",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
-      "queries_attempted": 7,
-      "local_queries_attempted": 3,
-      "recovery_queries_attempted": 2,
-      "recovery_scan": true,
-      "accepted": 3,
-      "unattributed_candidates": 1,
+      "state": "attempted_empty",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
+      "queries_attempted": 5,
+      "local_queries_attempted": 2,
+      "recovery_queries_attempted": 0,
+      "recovery_scan": false,
+      "accepted": 0,
+      "unattributed_candidates": 0,
       "errors": [],
       "name": "Timor-Leste",
       "language_strategy": "country_configured",
@@ -3208,7 +3190,7 @@
     },
     "TT": {
       "state": "attempted_empty",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
@@ -3221,70 +3203,64 @@
       "last_nonempty_at": null
     },
     "TN": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 5,
       "local_queries_attempted": 2,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 5,
-      "unattributed_candidates": 13,
-      "errors": [
-        "HTTPError"
-      ],
+      "accepted": 3,
+      "unattributed_candidates": 11,
+      "errors": [],
       "name": "Tunisia",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-29T23:01:58+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "TV": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "attempted_empty",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
       "accepted": 0,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Tuvalu",
       "language_strategy": "english_country_named_fallback",
       "last_nonempty_at": null
     },
     "TH": {
       "state": "reporting_found",
-      "attempted_at": "2026-12-04T13:36:02+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 6,
       "local_queries_attempted": 3,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 39,
-      "unattributed_candidates": 36,
+      "accepted": 38,
+      "unattributed_candidates": 39,
       "errors": [],
       "name": "Thailand",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-12-04T13:36:02+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "TR": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 10,
-      "unattributed_candidates": 18,
-      "errors": [
-        "HTTPError"
-      ],
+      "accepted": 22,
+      "unattributed_candidates": 43,
+      "errors": [],
       "name": "Türkiye",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-29T23:01:58+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "TZ": {
       "state": "reporting_found",
-      "attempted_at": "2026-12-04T01:23:10+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 5,
       "local_queries_attempted": 2,
       "recovery_queries_attempted": 0,
@@ -3294,11 +3270,11 @@
       "errors": [],
       "name": "Tanzania",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-12-04T01:23:10+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "UM": {
       "state": "attempted_empty",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
@@ -3311,99 +3287,92 @@
       "last_nonempty_at": null
     },
     "US": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 13,
+      "accepted": 23,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "United States",
       "language_strategy": "english_country_named_fallback",
-      "last_nonempty_at": "2026-11-29T23:01:58+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "UG": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 2,
+      "accepted": 5,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Uganda",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-29T23:01:58+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "TW": {
       "state": "reporting_found",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 5,
       "local_queries_attempted": 2,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 48,
-      "unattributed_candidates": 25,
+      "accepted": 80,
+      "unattributed_candidates": 27,
       "errors": [],
       "name": "Taiwan",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-29T23:01:58+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "UY": {
       "state": "reporting_found",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 11,
-      "unattributed_candidates": 16,
+      "accepted": 20,
+      "unattributed_candidates": 19,
       "errors": [],
       "name": "Uruguay",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-29T23:01:58+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "UZ": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 0,
+      "accepted": 3,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError",
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Uzbekistan",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-27T10:43:26+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "UA": {
       "state": "reporting_found",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 42,
-      "unattributed_candidates": 11,
+      "accepted": 27,
+      "unattributed_candidates": 9,
       "errors": [],
       "name": "Ukraine",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-29T23:01:58+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "VA": {
       "state": "attempted_empty",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
@@ -3417,7 +3386,7 @@
     },
     "VC": {
       "state": "attempted_empty",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
@@ -3430,56 +3399,50 @@
       "last_nonempty_at": null
     },
     "VG": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "attempted_empty",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
       "accepted": 0,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Virgin Islands, British",
       "language_strategy": "english_country_named_fallback",
       "last_nonempty_at": null
     },
     "VI": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "attempted_empty",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
       "accepted": 0,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Virgin Islands, U.S.",
       "language_strategy": "english_country_named_fallback",
       "last_nonempty_at": null
     },
     "VE": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 9,
-      "unattributed_candidates": 4,
-      "errors": [
-        "HTTPError"
-      ],
+      "accepted": 12,
+      "unattributed_candidates": 23,
+      "errors": [],
       "name": "Venezuela",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-29T23:01:58+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "VU": {
       "state": "attempted_empty",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
@@ -3493,7 +3456,7 @@
     },
     "YT": {
       "state": "attempted_empty",
-      "attempted_at": "2026-11-30T04:03:59+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
@@ -3507,7 +3470,7 @@
     },
     "WS": {
       "state": "attempted_empty",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
@@ -3520,71 +3483,64 @@
       "last_nonempty_at": "2026-11-10T23:40:09+00:00"
     },
     "WF": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "attempted_empty",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 3,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
       "accepted": 0,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Wallis and Futuna",
       "language_strategy": "english_country_named_fallback",
       "last_nonempty_at": null
     },
     "XK": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "reporting_found",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 11,
+      "accepted": 7,
       "unattributed_candidates": 0,
-      "errors": [
-        "HTTPError"
-      ],
+      "errors": [],
       "name": "Kosovo",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-29T23:01:58+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "YE": {
-      "state": "partial_error",
-      "attempted_at": "2026-11-29T23:01:58+00:00",
+      "state": "attempted_empty",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 2,
-      "unattributed_candidates": 7,
-      "errors": [
-        "HTTPError",
-        "HTTPError"
-      ],
+      "accepted": 0,
+      "unattributed_candidates": 9,
+      "errors": [],
       "name": "Yemen",
       "language_strategy": "country_configured",
       "last_nonempty_at": "2026-11-29T23:01:58+00:00"
     },
     "ZA": {
       "state": "reporting_found",
-      "attempted_at": "2026-12-03T00:11:55+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 5,
       "local_queries_attempted": 1,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 18,
+      "accepted": 24,
       "unattributed_candidates": 0,
       "errors": [],
       "name": "South Africa",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-12-03T00:11:55+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "ZM": {
       "state": "reporting_found",
-      "attempted_at": "2026-11-30T04:03:59+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
@@ -3594,35 +3550,35 @@
       "errors": [],
       "name": "Zambia",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-30T04:03:59+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "ZW": {
       "state": "reporting_found",
-      "attempted_at": "2026-11-30T04:03:59+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 4,
       "local_queries_attempted": 0,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 7,
+      "accepted": 5,
       "unattributed_candidates": 0,
       "errors": [],
       "name": "Zimbabwe",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-11-30T04:03:59+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     },
     "VN": {
       "state": "reporting_found",
-      "attempted_at": "2026-12-02T01:52:27+00:00",
+      "attempted_at": "2026-12-04T21:36:40+00:00",
       "queries_attempted": 6,
       "local_queries_attempted": 3,
       "recovery_queries_attempted": 0,
       "recovery_scan": false,
-      "accepted": 74,
-      "unattributed_candidates": 80,
+      "accepted": 88,
+      "unattributed_candidates": 99,
       "errors": [],
       "name": "Vietnam",
       "language_strategy": "country_configured",
-      "last_nonempty_at": "2026-12-02T01:52:27+00:00"
+      "last_nonempty_at": "2026-12-04T21:36:40+00:00"
     }
   },
   "coverage_note": "All markets rotate; additional empty/unscanned recovery uses alternate local names and 90-day search hints. Empty scan results are not evidence that no fraud was reported. Headlines must explicitly reference their country; no inferred incident location."
