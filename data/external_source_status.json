@@ -1,52 +1,44 @@
 {
-  "started_at": "2026-12-03T00:15:07+00:00",
+  "started_at": "2026-12-04T01:25:25+00:00",
   "collectors": {
     "GDELT DOC": {
       "status": "scheduled_daily",
       "message": "Will check at 06:00 UTC, unless manually forced; last GDELT calls were HTTP 429"
     },
     "RCMP national news": {
-      "status": "ok",
-      "scanned": 20,
-      "accepted": 0
+      "status": "failed",
+      "error": "500 Server Error: Internal Server Error for url: https://rcmp.ca/en/feed-flux/news-nouvelles"
     },
     "RCMP British Columbia": {
-      "status": "ok",
-      "scanned": 20,
-      "accepted": 1
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='rcmp.ca', port=443): Max retries exceeded with url: /en/feed-flux/news-nouvelles/division/e (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "RCMP Alberta": {
-      "status": "ok",
-      "scanned": 20,
-      "accepted": 0
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='rcmp.ca', port=443): Max retries exceeded with url: /en/feed-flux/news-nouvelles/division/k (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "RCMP Manitoba": {
-      "status": "ok",
-      "scanned": 20,
-      "accepted": 0
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='rcmp.ca', port=443): Max retries exceeded with url: /en/feed-flux/news-nouvelles/division/d (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "RCMP Saskatchewan": {
-      "status": "ok",
-      "scanned": 20,
-      "accepted": 1
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='rcmp.ca', port=443): Max retries exceeded with url: /en/feed-flux/news-nouvelles/division/f (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "RCMP Nova Scotia": {
-      "status": "ok",
-      "scanned": 20,
-      "accepted": 0
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='rcmp.ca', port=443): Max retries exceeded with url: /en/feed-flux/news-nouvelles/division/h (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "RCMP New Brunswick": {
-      "status": "ok",
-      "scanned": 20,
-      "accepted": 0
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='rcmp.ca', port=443): Max retries exceeded with url: /en/feed-flux/news-nouvelles/division/j (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "RCMP Federal Central": {
-      "status": "ok",
-      "scanned": 20,
-      "accepted": 8
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='rcmp.ca', port=443): Max retries exceeded with url: /en/feed-flux/news-nouvelles/region/central (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     }
   },
   "coverage_note": "RSS and GDELT coverage are neither exhaustive nor verified incident data.",
-  "completed_at": "2026-12-03T00:15:11+00:00",
-  "record_count": 407
+  "completed_at": "2026-12-04T01:25:29+00:00",
+  "record_count": 400
 }
