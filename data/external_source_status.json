@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-06T10:10:21+00:00",
+  "started_at": "2026-12-06T18:52:29+00:00",
   "collectors": {
     "GDELT DOC": {
       "status": "scheduled_daily",
@@ -11,7 +11,7 @@
     },
     "RCMP British Columbia": {
       "status": "failed",
-      "error": "500 Server Error: Internal Server Error for url: https://rcmp.ca/en/feed-flux/news-nouvelles/division/e"
+      "error": "HTTPSConnectionPool(host='rcmp.ca', port=443): Max retries exceeded with url: /en/feed-flux/news-nouvelles/division/e (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "RCMP Alberta": {
       "status": "failed",
@@ -39,6 +39,6 @@
     }
   },
   "coverage_note": "RSS and GDELT coverage are neither exhaustive nor verified incident data.",
-  "completed_at": "2026-12-06T10:10:26+00:00",
+  "completed_at": "2026-12-06T18:52:33+00:00",
   "record_count": 400
 }
