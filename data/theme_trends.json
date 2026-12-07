@@ -15,7 +15,7 @@
     "2023": 419,
     "2024": 439,
     "2025": 648,
-    "2026": 1241
+    "2026": 1242
   },
   "themes": [
     {
@@ -1440,10 +1440,10 @@
         "2023": 12,
         "2024": 6,
         "2025": 24,
-        "2026": 50
+        "2026": 49
       },
-      "total_headlines": 107,
-      "publisher_count": 38,
+      "total_headlines": 106,
+      "publisher_count": 37,
       "examples": [
         {
           "id": "3168e72074599d01b627",
@@ -1603,17 +1603,6 @@
           ]
         },
         {
-          "id": "31e6a3cf8f2702b5efd9",
-          "title": "Toronto Police Warn AI Scams Now Impersonate Banks and Telcos - iPhone in Canada",
-          "date": "2026-10-30T07:00:00+00:00",
-          "publisher": "iPhone in Canada",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeml4WVZGRE5zbndUbTBVMWhoZ0pXc2d5eTc4Vl9lT0Z0UXBIcmxTTW9zdzV1UVY3ZHdvdVdCSE5xTW9ZdGZzdWNZUFBaOHB2bTVqM1NLbkkwdlVQMTljRXp6QnZfam0xYW5XZ0xCUjFIOWZ6TlFwVDJmYnZIdXlWckE1WEFncmt5ZW5NVkNGV1BfNU5VQjdJ?oc=5",
-          "geography": "Toronto, Ontario",
-          "source_channels": [
-            "recent"
-          ]
-        },
-        {
           "id": "b4ecf8f51fd775609685",
           "title": "Calgary man charged with bank fraud, impersonating police - CTV News",
           "date": "2026-10-28T07:00:00+00:00",
@@ -1707,6 +1696,17 @@
           "date": "2026-08-24T07:00:00+00:00",
           "publisher": "Inside Halton",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0tiQkRoWTBuUlRWMWlhbFhuY2FnODNqbENGVTBYbFhYbHFqVV9IY0c4NW1KTE5ERURkOEZUUFB6UHYtR2ZYVmVOMHdDYlI1TjRoMkJsRGVuZ041MkpGTDM3RjVYYlFFZjNkQUJvUEVzRW56NDA3TFF2U1FtM3NqcGdXVEl2QVY3N3J0SXRIYWhSMkdQVkpwS042VF9talNScTdHV01BUkFWUmIzWldQV20xclhlZw?oc=5",
+          "geography": null,
+          "source_channels": [
+            "historical"
+          ]
+        },
+        {
+          "id": "3117ea369b3df1b75893",
+          "title": "Fraudster impersonating Nova Scotia Securities Commission - Investment Executive",
+          "date": "2026-08-21T07:00:00+00:00",
+          "publisher": "Investment Executive",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2VIVlA3cExITXN4dk00S05neURzMElYUDRVNVotMFFaVGY5NVY4Wlp3MV84S1BGNkx2S0pLS3k4cmtYcVhLTVVYNjlGdVpvV09TYktSTF9PdWNLVDB5TlR5dVk3U1haWE1hcVZMemVEUi1fb25HdGRyVkY1V0VNTDlwbFJ0OGxZdUFya2Z4dnRNX3FfbFY3OGszSHhoZGNEYTNjYmw1UlJLQkVXUThV?oc=5",
           "geography": null,
           "source_channels": [
             "historical"
@@ -3346,8 +3346,8 @@
       }
     }
   ],
-  "generated_at": "2026-12-06T18:52:48+00:00",
-  "articles_analyzed": 3472,
+  "generated_at": "2026-12-07T01:08:54+00:00",
+  "articles_analyzed": 3473,
   "methodology": "MULTI-LABEL keyword classification of unique article TITLES by publication year; multiple theme counts can arise from one headline. Year-to-year article counts reflect discovery methods, changing news coverage, and archived source availability, NOT measured changes in fraud incidence. Bank/platform mentions are not accusations and never counted as confirmed enforcement.",
   "scope": "Canadian financial-crime news discovery",
   "data_quality": "Headlines only; no full-article automated fact checking. Counts can change as the archive expands."
