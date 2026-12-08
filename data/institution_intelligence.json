@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:45:32+00:00",
+  "generated_at": "2026-12-08T10:38:28+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 98,
@@ -14,7 +14,7 @@
     "ciro_confirmed_cases": 5,
     "amf_quebec_entity_rows": 945,
     "us_fdic_active_entities": 4197,
-    "us_fdic_failure_events": 4117,
+    "us_fdic_failure_events": 4120,
     "us_ncua_credit_union_entities": 4214,
     "us_occ_enforcement_actions": 2311,
     "us_ofac_sdn_entity_designations": 0,
@@ -394733,6 +394733,147 @@
             "assets_thousands_usd": 72947,
             "deposits_thousands_usd": 68773,
             "fdic_cert": "25744",
+            "source_url": "https://banks.data.fdic.gov/bankfind-suite/failures",
+            "source_kind": "FDIC_bank_failure_or_assistance_event",
+            "note": "Bank failure / assistance is NOT an enforcement or fraud allegation."
+          }
+        ],
+        "counts": {
+          "fintrac_public_notices": 0,
+          "fcac_index_notices": 0,
+          "bank_disclosure_years": 0,
+          "obsi_firm_years": 0,
+          "ciro_concluded_cases": 0,
+          "fdic_failures": 1,
+          "occ_institution_actions": 0,
+          "occ_individual_matters": 0
+        }
+      },
+      "evidence_count_shown": 0
+    },
+    {
+      "id": "us-fdic-33802",
+      "name": "TIOGA-FRANKLIN SAVINGS BANK (US · PA)",
+      "legal_name": "TIOGA-FRANKLIN SAVINGS BANK",
+      "jurisdiction": "US",
+      "country": "US",
+      "aliases": [
+        "TIOGA-FRANKLIN SAVINGS BANK",
+        "TIOGA-FRANKLIN SAVINGS BANK FDIC 33802"
+      ],
+      "counts": {
+        "enforcement": 0,
+        "incidents": 0,
+        "headlines": 0
+      },
+      "evidence": [],
+      "themes": [],
+      "annual_penalties_cad": {},
+      "recent_activity": null,
+      "official_data": {
+        "fdic_failure_events": [
+          {
+            "date": "8/21/2026",
+            "resolution_type": "FAILURE",
+            "acquirer": "SECOND FEDERAL SAVINGS AND LOAN ASSOCIATION OF PHILADELP",
+            "state": "PA",
+            "assets_thousands_usd": 68444,
+            "deposits_thousands_usd": 66571,
+            "fdic_cert": "33802",
+            "source_url": "https://banks.data.fdic.gov/bankfind-suite/failures",
+            "source_kind": "FDIC_bank_failure_or_assistance_event",
+            "note": "Bank failure / assistance is NOT an enforcement or fraud allegation."
+          }
+        ],
+        "counts": {
+          "fintrac_public_notices": 0,
+          "fcac_index_notices": 0,
+          "bank_disclosure_years": 0,
+          "obsi_firm_years": 0,
+          "ciro_concluded_cases": 0,
+          "fdic_failures": 1,
+          "occ_institution_actions": 0,
+          "occ_individual_matters": 0
+        }
+      },
+      "evidence_count_shown": 0
+    },
+    {
+      "id": "us-fdic-58590",
+      "name": "NANO BANC (US · CA)",
+      "legal_name": "NANO BANC",
+      "jurisdiction": "US",
+      "country": "US",
+      "aliases": [
+        "NANO BANC",
+        "NANO BANC FDIC 58590"
+      ],
+      "counts": {
+        "enforcement": 0,
+        "incidents": 0,
+        "headlines": 0
+      },
+      "evidence": [],
+      "themes": [],
+      "annual_penalties_cad": {},
+      "recent_activity": null,
+      "official_data": {
+        "fdic_failure_events": [
+          {
+            "date": "9/25/2026",
+            "resolution_type": "FAILURE",
+            "acquirer": "SUNWEST BANK",
+            "state": "CA",
+            "assets_thousands_usd": 736172,
+            "deposits_thousands_usd": 685846,
+            "fdic_cert": "58590",
+            "source_url": "https://banks.data.fdic.gov/bankfind-suite/failures",
+            "source_kind": "FDIC_bank_failure_or_assistance_event",
+            "note": "Bank failure / assistance is NOT an enforcement or fraud allegation."
+          }
+        ],
+        "counts": {
+          "fintrac_public_notices": 0,
+          "fcac_index_notices": 0,
+          "bank_disclosure_years": 0,
+          "obsi_firm_years": 0,
+          "ciro_concluded_cases": 0,
+          "fdic_failures": 1,
+          "occ_institution_actions": 0,
+          "occ_individual_matters": 0
+        }
+      },
+      "evidence_count_shown": 0
+    },
+    {
+      "id": "us-fdic-29566",
+      "name": "UNITED FIDELITY BANK FSB (US · IN)",
+      "legal_name": "UNITED FIDELITY BANK FSB",
+      "jurisdiction": "US",
+      "country": "US",
+      "aliases": [
+        "UNITED FIDELITY BANK FSB",
+        "UNITED FIDELITY BANK FSB FDIC 29566"
+      ],
+      "counts": {
+        "enforcement": 0,
+        "incidents": 0,
+        "headlines": 0
+      },
+      "evidence": [],
+      "themes": [],
+      "annual_penalties_cad": {},
+      "recent_activity": null,
+      "official_data": {
+        "fdic_failure_events": [
+          {
+            "date": "11/27/2026",
+            "resolution_type": "FAILURE",
+            "acquirer": "FIRST-CITIZENS BANK&TRUST CO",
+            "state": "IN",
+            "assets_thousands_usd": 5915451,
+            "deposits_thousands_usd": 5369687,
+            "fdic_cert": "29566",
             "source_url": "https://banks.data.fdic.gov/bankfind-suite/failures",
             "source_kind": "FDIC_bank_failure_or_assistance_event",
             "note": "Bank failure / assistance is NOT an enforcement or fraud allegation."
