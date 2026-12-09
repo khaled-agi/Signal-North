@@ -1,5 +1,5 @@
 {
-  "last_completed_at": "2026-12-09T06:35:29+00:00",
+  "last_completed_at": "2026-12-09T21:36:55+00:00",
   "regulators_configured": 30,
   "regulators_attempted": 30,
   "countries_with_publication_leads": 0,
@@ -198,25 +198,25 @@
       "regulator": "CVM"
     },
     "ES:CNMV": {
-      "status": "error",
-      "error_type": "HTTPError",
-      "checked_at": "2026-12-07T09:43:17+00:00",
+      "status": "empty",
+      "accepted": 0,
+      "checked_at": "2026-12-09T21:36:43+00:00",
       "source_domain": "cnmv.es",
       "country_code": "ES",
       "regulator": "CNMV"
     },
     "NL:AFM": {
-      "status": "error",
-      "error_type": "HTTPError",
-      "checked_at": "2026-12-07T09:43:17+00:00",
+      "status": "empty",
+      "accepted": 0,
+      "checked_at": "2026-12-09T21:36:42+00:00",
       "source_domain": "afm.nl",
       "country_code": "NL",
       "regulator": "AFM"
     },
     "NO:Finanstilsynet": {
-      "status": "error",
-      "error_type": "HTTPError",
-      "checked_at": "2026-12-07T09:43:17+00:00",
+      "status": "empty",
+      "accepted": 0,
+      "checked_at": "2026-12-09T21:36:43+00:00",
       "source_domain": "finanstilsynet.no",
       "country_code": "NO",
       "regulator": "Finanstilsynet"
@@ -224,7 +224,7 @@
     "BE:FSMA": {
       "status": "error",
       "error_type": "HTTPError",
-      "checked_at": "2026-12-07T09:43:29+00:00",
+      "checked_at": "2026-12-09T21:36:55+00:00",
       "source_domain": "fsma.be",
       "country_code": "BE",
       "regulator": "FSMA"
@@ -232,7 +232,7 @@
     "CA:FINTRAC": {
       "status": "error",
       "error_type": "HTTPError",
-      "checked_at": "2026-12-07T09:43:29+00:00",
+      "checked_at": "2026-12-09T21:36:55+00:00",
       "source_domain": "fintrac-canafe.canada.ca",
       "country_code": "CA",
       "regulator": "FINTRAC"
@@ -240,7 +240,7 @@
     "KR:FSC": {
       "status": "error",
       "error_type": "HTTPError",
-      "checked_at": "2026-12-07T09:43:29+00:00",
+      "checked_at": "2026-12-09T21:36:55+00:00",
       "source_domain": "fsc.go.kr",
       "country_code": "KR",
       "regulator": "FSC"
