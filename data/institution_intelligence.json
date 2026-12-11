@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T09:58:15+00:00",
+  "generated_at": "2026-12-11T03:14:00+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 98,
     "reviewed_incidents": 6,
-    "unverified_report_groups": 3448,
+    "unverified_report_groups": 3451,
     "osfi_institution_rows": 345,
     "fintrac_index_notices": 90,
     "bank_disclosure_records": 15,
@@ -921,8 +921,7 @@
           "category": "Reported fraud",
           "source_count": 1,
           "source_channels": [
-            "historical",
-            "recent"
+            "historical"
           ],
           "variation_count": 1,
           "headline_variations": [
@@ -2017,6 +2016,367 @@
       "evidence_count_shown": 39
     },
     {
+      "id": "scotiabank",
+      "name": "Scotiabank",
+      "aliases": [
+        "Bank of Nova Scotia (The)",
+        "Bank of Nova Scotia",
+        "The Bank of Nova Scotia",
+        "Scotiabank"
+      ],
+      "counts": {
+        "enforcement": 0,
+        "incidents": 1,
+        "headlines": 8
+      },
+      "evidence": [
+        {
+          "kind": "headline",
+          "id": "report-18858186fc014459aec3",
+          "date": "2026-12-10T13:34:48+00:00",
+          "title": "Courier Bank Scam: Scotiabank Says Customer Liable for $13K Loss - UL Lawyers",
+          "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fOV85Yk5CeV9ielNUaHN1SUdxMjh4WVZ4YktqX0tsU3cxN2xrS0diaU02Q2JENkE0R0VzTnVWQXZVVTJyOGNTSTJIRjdaOUl1NDZtRFdfVnZINU5UMXFBUXZ0LVd4b0RRTWlv?oc=5",
+          "source": "UL Lawyers",
+          "category": "Scam and victim reports",
+          "source_count": 1,
+          "source_channels": [
+            "recent"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Courier Bank Scam: Scotiabank Says Customer Liable for $13K Loss - UL Lawyers",
+              "publisher": "UL Lawyers",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fOV85Yk5CeV9ielNUaHN1SUdxMjh4WVZ4YktqX0tsU3cxN2xrS0diaU02Q2JENkE0R0VzTnVWQXZVVTJyOGNTSTJIRjdaOUl1NDZtRFdfVnZINU5UMXFBUXZ0LVd4b0RRTWlv?oc=5",
+              "published_at": "2026-12-10T13:34:48+00:00",
+              "discovery_channel": "recent"
+            }
+          ],
+          "amount_text": [
+            "$13K"
+          ],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "incident",
+          "id": "ca-2026-10-10-scotia-credit",
+          "date": "2026-10-10",
+          "event_period": "November 2025 onward",
+          "title": "Ontario customer reports C$35,000 unauthorized credit line",
+          "source_url": "https://money.ca/news/identity-theft-credit-fraud-canada-credit-freeze",
+          "source": "Money.ca (citing CTV News)",
+          "category": "Identity theft / unauthorized credit",
+          "amount_cad": 35000,
+          "amount_type": "unauthorized_credit_exposure",
+          "recovery_status": "Reported fully refunded",
+          "location": "Brampton, Ontario",
+          "evidence": "reported_by_news",
+          "role": "customer_financial_institution"
+        },
+        {
+          "kind": "headline",
+          "id": "report-1bf79f6a1a0fecb49719",
+          "date": "2026-06-01T07:00:00+00:00",
+          "title": "FACTOR Settles With Scotiabank in $9.8 Million Cybertheft Case - Billboard",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDVDTEx3V0ZIQURXX0hycW9vV0R0ck5LSFd6bk8xMWZlNE1jNjhwd0ZHeGItT1l5WkYyWGhUN0FUSkpLTjFQZGNvaTkwV0VTNmQ3d0tYQ1BmeGNtLU1CMmdRRjZCd3hKelVocTFlbUJQbW82RGJIN3NYUVpvRE9KRjl4REIzUQ?oc=5",
+          "source": "Billboard",
+          "category": "Financial crime watch",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "FACTOR Settles With Scotiabank in $9.8 Million Cybertheft Case - Billboard",
+              "publisher": "Billboard",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDVDTEx3V0ZIQURXX0hycW9vV0R0ck5LSFd6bk8xMWZlNE1jNjhwd0ZHeGItT1l5WkYyWGhUN0FUSkpLTjFQZGNvaTkwV0VTNmQ3d0tYQ1BmeGNtLU1CMmdRRjZCd3hKelVocTFlbUJQbW82RGJIN3NYUVpvRE9KRjl4REIzUQ?oc=5",
+              "published_at": "2026-06-01T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [
+            "$9.8 Million"
+          ],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
+          "id": "report-3aad008801a0d291c802",
+          "date": "2026-04-03T07:00:00+00:00",
+          "title": "Scammer poses as Scotiabank employee in Waterloo fraud - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWVQblRfRnRqWDdyZHZzN3NtV2Y1aUNBVWlDektRR0l4VTdjZENyUkxSRkdXbzF2UE1vT0l0MDNGbURWRndzR21UajQwWHV6S3R4WU9Ed29jS01vSm9XZHc0UnczR3FZaVo3QXFFWXdXR1puTmF4WndyZUgxV0JUM25MaDBmZEJEdzA3T1JabXlidnNaRS0zWTZScFE?oc=5",
+          "source": "CTV News",
+          "category": "Scam and victim reports",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Scammer poses as Scotiabank employee in Waterloo fraud - CTV News",
+              "publisher": "CTV News",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWVQblRfRnRqWDdyZHZzN3NtV2Y1aUNBVWlDektRR0l4VTdjZENyUkxSRkdXbzF2UE1vT0l0MDNGbURWRndzR21UajQwWHV6S3R4WU9Ed29jS01vSm9XZHc0UnczR3FZaVo3QXFFWXdXR1puTmF4WndyZUgxV0JUM25MaDBmZEJEdzA3T1JabXlidnNaRS0zWTZScFE?oc=5",
+              "published_at": "2026-04-03T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
+          "id": "report-fb26ac51517c45354cf1",
+          "date": "2026-03-06T08:00:00+00:00",
+          "title": "Younger Canadians most confident in spotting AI-scams are also most likely to fall for fraud - scotiabank.investorroom.com",
+          "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQXBGa2tGclg4WEs4RFRXdVh2bTZYaW5QTWNOTl9tZ0dnNkdCUFJmWlV3VmVQRHU1dVpXeDV4VUZJbW5IclRFRHVpZFdabjBfdmpxT0t0M1E4Z3BMWldVVUxYa1V0TnVqRF9PellFVFBVU1JrbWpFYVc4Vnp2WTMtSFdYamFnOHc1RTl3bE9NMEVSckdZcm9CZG4yUWdNbUtYV0pIYlNOR2Z3cVBIYmhjZXUteGZuMXUxeXQ0UjE5LUxZQnB1SnBNbDBLRlZfZjBlbkRMZGV3?oc=5",
+          "source": "scotiabank.investorroom.com",
+          "category": "Scam and victim reports",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Younger Canadians most confident in spotting AI-scams are also most likely to fall for fraud - scotiabank.investorroom.com",
+              "publisher": "scotiabank.investorroom.com",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQXBGa2tGclg4WEs4RFRXdVh2bTZYaW5QTWNOTl9tZ0dnNkdCUFJmWlV3VmVQRHU1dVpXeDV4VUZJbW5IclRFRHVpZFdabjBfdmpxT0t0M1E4Z3BMWldVVUxYa1V0TnVqRF9PellFVFBVU1JrbWpFYVc4Vnp2WTMtSFdYamFnOHc1RTl3bE9NMEVSckdZcm9CZG4yUWdNbUtYV0pIYlNOR2Z3cVBIYmhjZXUteGZuMXUxeXQ0UjE5LUxZQnB1SnBNbDBLRlZfZjBlbkRMZGV3?oc=5",
+              "published_at": "2026-03-06T08:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
+          "id": "report-e13f4f9b46349c57af29",
+          "date": "2025-07-23T07:00:00+00:00",
+          "title": "Scotiabank impersonation scam costs woman $14K, case reviewed - CHCH",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWXFDdEZVcjZ0eVhsUHVBYVhnWXJqX25KM25sZVozc0psb1FXY180a3Z3dExFTmZSRlZlZnFWYnVqRjIxRWs5SmhvbzRMYXMyLTZYZThUSDR4SGpuUTJyeFJ3SkY3VVZBTlFsUG1GVDFLSkhEdVlRTHNHRklyUVBGNEd5RlFCb2NXZktRekJ4ZHhXU0JuOWc?oc=5",
+          "source": "CHCH",
+          "category": "Scam and victim reports",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Scotiabank impersonation scam costs woman $14K, case reviewed - CHCH",
+              "publisher": "CHCH",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWXFDdEZVcjZ0eVhsUHVBYVhnWXJqX25KM25sZVozc0psb1FXY180a3Z3dExFTmZSRlZlZnFWYnVqRjIxRWs5SmhvbzRMYXMyLTZYZThUSDR4SGpuUTJyeFJ3SkY3VVZBTlFsUG1GVDFLSkhEdVlRTHNHRklyUVBGNEd5RlFCb2NXZktRekJ4ZHhXU0JuOWc?oc=5",
+              "published_at": "2025-07-23T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [
+            "$14K"
+          ],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
+          "id": "report-97b2519d5b575a88e78b",
+          "date": "2025-06-02T07:00:00+00:00",
+          "title": "Scotiabank holds customer responsible for almost $20K in credit card fraud - Radio-Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnVWQUhxRUVqMXlCQkFKblFmR3dlY3JUWWRPdEc1S3Uyclp5OUxFMTExbEVFZUYzdVBWdG9UQ085OWxuQXJPa25NVU1xNDNtVnVuQUFjOXVaV1V2d043bzVieDM2eVJ0T1dhRmRnaWhuaFp1c19vUWswaTM0WWx6ZjRRbmxvOXFudG5qZ0stb09DVUlNTmVvMURidGg3VV94MHlXS0hxZjByOFNySXFNQWR5S2JEZi0zRl91LVhR?oc=5",
+          "source": "Radio-Canada",
+          "category": "Reported fraud",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Scotiabank holds customer responsible for almost $20K in credit card fraud - Radio-Canada",
+              "publisher": "Radio-Canada",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnVWQUhxRUVqMXlCQkFKblFmR3dlY3JUWWRPdEc1S3Uyclp5OUxFMTExbEVFZUYzdVBWdG9UQ085OWxuQXJPa25NVU1xNDNtVnVuQUFjOXVaV1V2d043bzVieDM2eVJ0T1dhRmRnaWhuaFp1c19vUWswaTM0WWx6ZjRRbmxvOXFudG5qZ0stb09DVUlNTmVvMURidGg3VV94MHlXS0hxZjByOFNySXFNQWR5S2JEZi0zRl91LVhR?oc=5",
+              "published_at": "2025-06-02T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [
+            "$20K"
+          ],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
+          "id": "report-333012e0225e00658347",
+          "date": "2023-03-02T08:00:00+00:00",
+          "title": "Majority of young Canadians are not educated on financial fraud, according to Scotiabank Youth Fraud Poll - scotiabank.investorroom.com",
+          "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONVY4aVZIOW9XTkdTakI2X3hCTGE5a1dKbEZMMl9RVFFKY3p1RXV3SmVWbjVqX3RGRDMyUkJNa21LM3RWb0tTMFBRcVFzU2VhbGxWQ0hfOU1DcEE4YUZLMUZGeE9KTS1idGtMek5QaDJ6S0czSUV2Z0V6SHA4c3FqNHEwdlFGZFBNRHdETzdWSXlkVzVMVDl3S09McThZX0c1VHVYWXVmU1BCQTVFVVVhcGJEclV0aC1jdzM2OGgwYnNlRGFXZjctQ1pFdDItR2VHOFpYQllSbEVubk04LWc3SmZsUVVXbmc?oc=5",
+          "source": "scotiabank.investorroom.com",
+          "category": "Reported fraud",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Majority of young Canadians are not educated on financial fraud, according to Scotiabank Youth Fraud Poll - scotiabank.investorroom.com",
+              "publisher": "scotiabank.investorroom.com",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONVY4aVZIOW9XTkdTakI2X3hCTGE5a1dKbEZMMl9RVFFKY3p1RXV3SmVWbjVqX3RGRDMyUkJNa21LM3RWb0tTMFBRcVFzU2VhbGxWQ0hfOU1DcEE4YUZLMUZGeE9KTS1idGtMek5QaDJ6S0czSUV2Z0V6SHA4c3FqNHEwdlFGZFBNRHdETzdWSXlkVzVMVDl3S09McThZX0c1VHVYWXVmU1BCQTVFVVVhcGJEclV0aC1jdzM2OGgwYnNlRGFXZjctQ1pFdDItR2VHOFpYQllSbEVubk04LWc3SmZsUVVXbmc?oc=5",
+              "published_at": "2023-03-02T08:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
+          "id": "report-13d4d0d3835f2b8780a5",
+          "date": "2022-03-21T07:00:00+00:00",
+          "title": "After Bridgewater was defrauded out of nearly $500K, it took Scotiabank to court - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRTJLZmlhWU04Vi1uVXk2SjFzcHgzZ2oyc3BsS2F2YUlOVHlGQWNJMGpYYUpfeDgwLXZsVG9aOTlJem5GbTYwenlmM09vWmw3b3RJdFlpcW4yZGVYcGE3VW8tUGdjVml5SkVXNlluZlhJNUhHWlFoNTFMblJPT1R1TFRQREh3MmdfRktTdTJsQ3ZHazl1LXYw?oc=5",
+          "source": "CBC",
+          "category": "Reported fraud",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "After Bridgewater was defrauded out of nearly $500K, it took Scotiabank to court - CBC",
+              "publisher": "CBC",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRTJLZmlhWU04Vi1uVXk2SjFzcHgzZ2oyc3BsS2F2YUlOVHlGQWNJMGpYYUpfeDgwLXZsVG9aOTlJem5GbTYwenlmM09vWmw3b3RJdFlpcW4yZGVYcGE3VW8tUGdjVml5SkVXNlluZlhJNUhHWlFoNTFMblJPT1R1TFRQREh3MmdfRktTdTJsQ3ZHazl1LXYw?oc=5",
+              "published_at": "2022-03-21T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [
+            "$500K"
+          ],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        }
+      ],
+      "themes": [
+        {
+          "name": "Impersonation / social engineering",
+          "matching_records": 2,
+          "interpretation": "shared keyword, not established causation"
+        },
+        {
+          "name": "Identity / account takeover",
+          "matching_records": 2,
+          "interpretation": "shared keyword, not established causation"
+        }
+      ],
+      "annual_penalties_cad": {},
+      "recent_activity": "2026-12-10T13:34:48+00:00",
+      "official_data": {
+        "obsi_firm_complaints": [
+          {
+            "id": "obsi-2025-005",
+            "institution": "Bank of Nova Scotia (The)",
+            "fiscal_year": 2025,
+            "complaints_received": 937,
+            "opened_cases": 799,
+            "closed_cases": 528,
+            "resolved_satisfaction": 142,
+            "sector": "banks",
+            "source_url": "https://www.obsi.ca/media/r5edfh4r/obsi-ar-25-en-final-mar-12-2026.pdf",
+            "source_pages": "35",
+            "source_kind": "official_OBSI_annual_report_2025"
+          }
+        ],
+        "osfi": {
+          "name": "Bank of Nova Scotia (The)",
+          "group": "Banks",
+          "type": "Federally Regulated Financial Institutions",
+          "industry": "Domestic Banks",
+          "source_url": "https://open.canada.ca/data/en/dataset/b27ec3ef-7338-4e76-a6fd-128339a92df5"
+        },
+        "bank_disclosures": [
+          {
+            "id": "scotiabank-2025",
+            "institution": "Scotiabank",
+            "year": 2025,
+            "report_name": "CCAO annual complaints report 2025",
+            "office": "CCAO",
+            "scope": "Canadian customer complaint appeal office cases reviewed",
+            "metric_name": "ccao_case_reviews_completed",
+            "metric_value": 3145,
+            "source_url": "https://www.scotiabank.com/content/dam/scotiabank/canada/en/documents/CCAO_Annual_Report_FY2025_EN.pdf",
+            "source_type": "original_published_pdf",
+            "fraud_scams_pct": 13,
+            "fraud_general_pct": 8,
+            "average_review_days": 43
+          },
+          {
+            "id": "scotiabank-2024",
+            "institution": "Scotiabank",
+            "year": 2024,
+            "report_name": "CCAO annual complaints report 2024",
+            "office": "CCAO",
+            "scope": "Canadian customer complaint appeal office cases reviewed",
+            "metric_name": "ccao_case_reviews_completed",
+            "metric_value": 2088,
+            "source_url": "https://www.scotiabank.com/content/dam/scotiabank/canada/en/documents/CCAO_Annual_Report_FY2025_EN.pdf",
+            "source_type": "original_published_pdf"
+          },
+          {
+            "id": "scotiabank-2023",
+            "institution": "Scotiabank",
+            "year": 2023,
+            "report_name": "CCAO annual complaints report 2023",
+            "office": "CCAO",
+            "scope": "Canadian customer complaint appeal office cases reviewed",
+            "metric_name": "ccao_case_reviews_completed",
+            "metric_value": 2175,
+            "source_url": "https://www.scotiabank.com/content/dam/scotiabank/canada/en/documents/CCAO_Annual_Report_FY2025_EN.pdf",
+            "source_type": "original_published_pdf"
+          },
+          {
+            "id": "scotiabank-2022",
+            "institution": "Scotiabank",
+            "year": 2022,
+            "report_name": "CCAO annual complaints report 2022",
+            "office": "CCAO",
+            "scope": "Canadian customer complaint appeal office cases reviewed",
+            "metric_name": "ccao_case_reviews_completed",
+            "metric_value": 1298,
+            "source_url": "https://www.scotiabank.com/content/dam/scotiabank/canada/en/documents/CCAO_Annual_Report_FY2025_EN.pdf",
+            "source_type": "original_published_pdf"
+          }
+        ],
+        "counts": {
+          "fintrac_public_notices": 0,
+          "fcac_index_notices": 0,
+          "bank_disclosure_years": 4,
+          "obsi_firm_years": 1,
+          "ciro_concluded_cases": 0,
+          "fdic_failures": 0,
+          "occ_institution_actions": 0,
+          "occ_individual_matters": 0
+        }
+      },
+      "evidence_count_shown": 9
+    },
+    {
       "id": "bmo",
       "name": "Bank of Montreal",
       "aliases": [
@@ -2318,338 +2678,6 @@
           "fcac_index_notices": 1,
           "bank_disclosure_years": 1,
           "obsi_firm_years": 2,
-          "ciro_concluded_cases": 0,
-          "fdic_failures": 0,
-          "occ_institution_actions": 0,
-          "occ_individual_matters": 0
-        }
-      },
-      "evidence_count_shown": 8
-    },
-    {
-      "id": "scotiabank",
-      "name": "Scotiabank",
-      "aliases": [
-        "Bank of Nova Scotia (The)",
-        "Bank of Nova Scotia",
-        "The Bank of Nova Scotia",
-        "Scotiabank"
-      ],
-      "counts": {
-        "enforcement": 0,
-        "incidents": 1,
-        "headlines": 7
-      },
-      "evidence": [
-        {
-          "kind": "incident",
-          "id": "ca-2026-10-10-scotia-credit",
-          "date": "2026-10-10",
-          "event_period": "November 2025 onward",
-          "title": "Ontario customer reports C$35,000 unauthorized credit line",
-          "source_url": "https://money.ca/news/identity-theft-credit-fraud-canada-credit-freeze",
-          "source": "Money.ca (citing CTV News)",
-          "category": "Identity theft / unauthorized credit",
-          "amount_cad": 35000,
-          "amount_type": "unauthorized_credit_exposure",
-          "recovery_status": "Reported fully refunded",
-          "location": "Brampton, Ontario",
-          "evidence": "reported_by_news",
-          "role": "customer_financial_institution"
-        },
-        {
-          "kind": "headline",
-          "id": "report-1bf79f6a1a0fecb49719",
-          "date": "2026-06-01T07:00:00+00:00",
-          "title": "FACTOR Settles With Scotiabank in $9.8 Million Cybertheft Case - Billboard",
-          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDVDTEx3V0ZIQURXX0hycW9vV0R0ck5LSFd6bk8xMWZlNE1jNjhwd0ZHeGItT1l5WkYyWGhUN0FUSkpLTjFQZGNvaTkwV0VTNmQ3d0tYQ1BmeGNtLU1CMmdRRjZCd3hKelVocTFlbUJQbW82RGJIN3NYUVpvRE9KRjl4REIzUQ?oc=5",
-          "source": "Billboard",
-          "category": "Financial crime watch",
-          "source_count": 1,
-          "source_channels": [
-            "historical"
-          ],
-          "variation_count": 1,
-          "headline_variations": [
-            {
-              "title": "FACTOR Settles With Scotiabank in $9.8 Million Cybertheft Case - Billboard",
-              "publisher": "Billboard",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDVDTEx3V0ZIQURXX0hycW9vV0R0ck5LSFd6bk8xMWZlNE1jNjhwd0ZHeGItT1l5WkYyWGhUN0FUSkpLTjFQZGNvaTkwV0VTNmQ3d0tYQ1BmeGNtLU1CMmdRRjZCd3hKelVocTFlbUJQbW82RGJIN3NYUVpvRE9KRjl4REIzUQ?oc=5",
-              "published_at": "2026-06-01T07:00:00+00:00",
-              "discovery_channel": "historical"
-            }
-          ],
-          "amount_text": [
-            "$9.8 Million"
-          ],
-          "location": null,
-          "evidence": "unverified_headline",
-          "role": "mentioned_in_headline_only"
-        },
-        {
-          "kind": "headline",
-          "id": "report-3aad008801a0d291c802",
-          "date": "2026-04-03T07:00:00+00:00",
-          "title": "Scammer poses as Scotiabank employee in Waterloo fraud - CTV News",
-          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWVQblRfRnRqWDdyZHZzN3NtV2Y1aUNBVWlDektRR0l4VTdjZENyUkxSRkdXbzF2UE1vT0l0MDNGbURWRndzR21UajQwWHV6S3R4WU9Ed29jS01vSm9XZHc0UnczR3FZaVo3QXFFWXdXR1puTmF4WndyZUgxV0JUM25MaDBmZEJEdzA3T1JabXlidnNaRS0zWTZScFE?oc=5",
-          "source": "CTV News",
-          "category": "Scam and victim reports",
-          "source_count": 1,
-          "source_channels": [
-            "historical"
-          ],
-          "variation_count": 1,
-          "headline_variations": [
-            {
-              "title": "Scammer poses as Scotiabank employee in Waterloo fraud - CTV News",
-              "publisher": "CTV News",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWVQblRfRnRqWDdyZHZzN3NtV2Y1aUNBVWlDektRR0l4VTdjZENyUkxSRkdXbzF2UE1vT0l0MDNGbURWRndzR21UajQwWHV6S3R4WU9Ed29jS01vSm9XZHc0UnczR3FZaVo3QXFFWXdXR1puTmF4WndyZUgxV0JUM25MaDBmZEJEdzA3T1JabXlidnNaRS0zWTZScFE?oc=5",
-              "published_at": "2026-04-03T07:00:00+00:00",
-              "discovery_channel": "historical"
-            }
-          ],
-          "amount_text": [],
-          "location": null,
-          "evidence": "unverified_headline",
-          "role": "mentioned_in_headline_only"
-        },
-        {
-          "kind": "headline",
-          "id": "report-fb26ac51517c45354cf1",
-          "date": "2026-03-06T08:00:00+00:00",
-          "title": "Younger Canadians most confident in spotting AI-scams are also most likely to fall for fraud - scotiabank.investorroom.com",
-          "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQXBGa2tGclg4WEs4RFRXdVh2bTZYaW5QTWNOTl9tZ0dnNkdCUFJmWlV3VmVQRHU1dVpXeDV4VUZJbW5IclRFRHVpZFdabjBfdmpxT0t0M1E4Z3BMWldVVUxYa1V0TnVqRF9PellFVFBVU1JrbWpFYVc4Vnp2WTMtSFdYamFnOHc1RTl3bE9NMEVSckdZcm9CZG4yUWdNbUtYV0pIYlNOR2Z3cVBIYmhjZXUteGZuMXUxeXQ0UjE5LUxZQnB1SnBNbDBLRlZfZjBlbkRMZGV3?oc=5",
-          "source": "scotiabank.investorroom.com",
-          "category": "Scam and victim reports",
-          "source_count": 1,
-          "source_channels": [
-            "historical"
-          ],
-          "variation_count": 1,
-          "headline_variations": [
-            {
-              "title": "Younger Canadians most confident in spotting AI-scams are also most likely to fall for fraud - scotiabank.investorroom.com",
-              "publisher": "scotiabank.investorroom.com",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQXBGa2tGclg4WEs4RFRXdVh2bTZYaW5QTWNOTl9tZ0dnNkdCUFJmWlV3VmVQRHU1dVpXeDV4VUZJbW5IclRFRHVpZFdabjBfdmpxT0t0M1E4Z3BMWldVVUxYa1V0TnVqRF9PellFVFBVU1JrbWpFYVc4Vnp2WTMtSFdYamFnOHc1RTl3bE9NMEVSckdZcm9CZG4yUWdNbUtYV0pIYlNOR2Z3cVBIYmhjZXUteGZuMXUxeXQ0UjE5LUxZQnB1SnBNbDBLRlZfZjBlbkRMZGV3?oc=5",
-              "published_at": "2026-03-06T08:00:00+00:00",
-              "discovery_channel": "historical"
-            }
-          ],
-          "amount_text": [],
-          "location": null,
-          "evidence": "unverified_headline",
-          "role": "mentioned_in_headline_only"
-        },
-        {
-          "kind": "headline",
-          "id": "report-e13f4f9b46349c57af29",
-          "date": "2025-07-23T07:00:00+00:00",
-          "title": "Scotiabank impersonation scam costs woman $14K, case reviewed - CHCH",
-          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWXFDdEZVcjZ0eVhsUHVBYVhnWXJqX25KM25sZVozc0psb1FXY180a3Z3dExFTmZSRlZlZnFWYnVqRjIxRWs5SmhvbzRMYXMyLTZYZThUSDR4SGpuUTJyeFJ3SkY3VVZBTlFsUG1GVDFLSkhEdVlRTHNHRklyUVBGNEd5RlFCb2NXZktRekJ4ZHhXU0JuOWc?oc=5",
-          "source": "CHCH",
-          "category": "Scam and victim reports",
-          "source_count": 1,
-          "source_channels": [
-            "historical"
-          ],
-          "variation_count": 1,
-          "headline_variations": [
-            {
-              "title": "Scotiabank impersonation scam costs woman $14K, case reviewed - CHCH",
-              "publisher": "CHCH",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWXFDdEZVcjZ0eVhsUHVBYVhnWXJqX25KM25sZVozc0psb1FXY180a3Z3dExFTmZSRlZlZnFWYnVqRjIxRWs5SmhvbzRMYXMyLTZYZThUSDR4SGpuUTJyeFJ3SkY3VVZBTlFsUG1GVDFLSkhEdVlRTHNHRklyUVBGNEd5RlFCb2NXZktRekJ4ZHhXU0JuOWc?oc=5",
-              "published_at": "2025-07-23T07:00:00+00:00",
-              "discovery_channel": "historical"
-            }
-          ],
-          "amount_text": [
-            "$14K"
-          ],
-          "location": null,
-          "evidence": "unverified_headline",
-          "role": "mentioned_in_headline_only"
-        },
-        {
-          "kind": "headline",
-          "id": "report-97b2519d5b575a88e78b",
-          "date": "2025-06-02T07:00:00+00:00",
-          "title": "Scotiabank holds customer responsible for almost $20K in credit card fraud - Radio-Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnVWQUhxRUVqMXlCQkFKblFmR3dlY3JUWWRPdEc1S3Uyclp5OUxFMTExbEVFZUYzdVBWdG9UQ085OWxuQXJPa25NVU1xNDNtVnVuQUFjOXVaV1V2d043bzVieDM2eVJ0T1dhRmRnaWhuaFp1c19vUWswaTM0WWx6ZjRRbmxvOXFudG5qZ0stb09DVUlNTmVvMURidGg3VV94MHlXS0hxZjByOFNySXFNQWR5S2JEZi0zRl91LVhR?oc=5",
-          "source": "Radio-Canada",
-          "category": "Reported fraud",
-          "source_count": 1,
-          "source_channels": [
-            "historical"
-          ],
-          "variation_count": 1,
-          "headline_variations": [
-            {
-              "title": "Scotiabank holds customer responsible for almost $20K in credit card fraud - Radio-Canada",
-              "publisher": "Radio-Canada",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnVWQUhxRUVqMXlCQkFKblFmR3dlY3JUWWRPdEc1S3Uyclp5OUxFMTExbEVFZUYzdVBWdG9UQ085OWxuQXJPa25NVU1xNDNtVnVuQUFjOXVaV1V2d043bzVieDM2eVJ0T1dhRmRnaWhuaFp1c19vUWswaTM0WWx6ZjRRbmxvOXFudG5qZ0stb09DVUlNTmVvMURidGg3VV94MHlXS0hxZjByOFNySXFNQWR5S2JEZi0zRl91LVhR?oc=5",
-              "published_at": "2025-06-02T07:00:00+00:00",
-              "discovery_channel": "historical"
-            }
-          ],
-          "amount_text": [
-            "$20K"
-          ],
-          "location": null,
-          "evidence": "unverified_headline",
-          "role": "mentioned_in_headline_only"
-        },
-        {
-          "kind": "headline",
-          "id": "report-333012e0225e00658347",
-          "date": "2023-03-02T08:00:00+00:00",
-          "title": "Majority of young Canadians are not educated on financial fraud, according to Scotiabank Youth Fraud Poll - scotiabank.investorroom.com",
-          "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONVY4aVZIOW9XTkdTakI2X3hCTGE5a1dKbEZMMl9RVFFKY3p1RXV3SmVWbjVqX3RGRDMyUkJNa21LM3RWb0tTMFBRcVFzU2VhbGxWQ0hfOU1DcEE4YUZLMUZGeE9KTS1idGtMek5QaDJ6S0czSUV2Z0V6SHA4c3FqNHEwdlFGZFBNRHdETzdWSXlkVzVMVDl3S09McThZX0c1VHVYWXVmU1BCQTVFVVVhcGJEclV0aC1jdzM2OGgwYnNlRGFXZjctQ1pFdDItR2VHOFpYQllSbEVubk04LWc3SmZsUVVXbmc?oc=5",
-          "source": "scotiabank.investorroom.com",
-          "category": "Reported fraud",
-          "source_count": 1,
-          "source_channels": [
-            "historical"
-          ],
-          "variation_count": 1,
-          "headline_variations": [
-            {
-              "title": "Majority of young Canadians are not educated on financial fraud, according to Scotiabank Youth Fraud Poll - scotiabank.investorroom.com",
-              "publisher": "scotiabank.investorroom.com",
-              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONVY4aVZIOW9XTkdTakI2X3hCTGE5a1dKbEZMMl9RVFFKY3p1RXV3SmVWbjVqX3RGRDMyUkJNa21LM3RWb0tTMFBRcVFzU2VhbGxWQ0hfOU1DcEE4YUZLMUZGeE9KTS1idGtMek5QaDJ6S0czSUV2Z0V6SHA4c3FqNHEwdlFGZFBNRHdETzdWSXlkVzVMVDl3S09McThZX0c1VHVYWXVmU1BCQTVFVVVhcGJEclV0aC1jdzM2OGgwYnNlRGFXZjctQ1pFdDItR2VHOFpYQllSbEVubk04LWc3SmZsUVVXbmc?oc=5",
-              "published_at": "2023-03-02T08:00:00+00:00",
-              "discovery_channel": "historical"
-            }
-          ],
-          "amount_text": [],
-          "location": null,
-          "evidence": "unverified_headline",
-          "role": "mentioned_in_headline_only"
-        },
-        {
-          "kind": "headline",
-          "id": "report-13d4d0d3835f2b8780a5",
-          "date": "2022-03-21T07:00:00+00:00",
-          "title": "After Bridgewater was defrauded out of nearly $500K, it took Scotiabank to court - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRTJLZmlhWU04Vi1uVXk2SjFzcHgzZ2oyc3BsS2F2YUlOVHlGQWNJMGpYYUpfeDgwLXZsVG9aOTlJem5GbTYwenlmM09vWmw3b3RJdFlpcW4yZGVYcGE3VW8tUGdjVml5SkVXNlluZlhJNUhHWlFoNTFMblJPT1R1TFRQREh3MmdfRktTdTJsQ3ZHazl1LXYw?oc=5",
-          "source": "CBC",
-          "category": "Reported fraud",
-          "source_count": 1,
-          "source_channels": [
-            "historical"
-          ],
-          "variation_count": 1,
-          "headline_variations": [
-            {
-              "title": "After Bridgewater was defrauded out of nearly $500K, it took Scotiabank to court - CBC",
-              "publisher": "CBC",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRTJLZmlhWU04Vi1uVXk2SjFzcHgzZ2oyc3BsS2F2YUlOVHlGQWNJMGpYYUpfeDgwLXZsVG9aOTlJem5GbTYwenlmM09vWmw3b3RJdFlpcW4yZGVYcGE3VW8tUGdjVml5SkVXNlluZlhJNUhHWlFoNTFMblJPT1R1TFRQREh3MmdfRktTdTJsQ3ZHazl1LXYw?oc=5",
-              "published_at": "2022-03-21T07:00:00+00:00",
-              "discovery_channel": "historical"
-            }
-          ],
-          "amount_text": [
-            "$500K"
-          ],
-          "location": null,
-          "evidence": "unverified_headline",
-          "role": "mentioned_in_headline_only"
-        }
-      ],
-      "themes": [
-        {
-          "name": "Identity / account takeover",
-          "matching_records": 2,
-          "interpretation": "shared keyword, not established causation"
-        },
-        {
-          "name": "Impersonation / social engineering",
-          "matching_records": 1,
-          "interpretation": "shared keyword, not established causation"
-        }
-      ],
-      "annual_penalties_cad": {},
-      "recent_activity": "2026-10-10",
-      "official_data": {
-        "obsi_firm_complaints": [
-          {
-            "id": "obsi-2025-005",
-            "institution": "Bank of Nova Scotia (The)",
-            "fiscal_year": 2025,
-            "complaints_received": 937,
-            "opened_cases": 799,
-            "closed_cases": 528,
-            "resolved_satisfaction": 142,
-            "sector": "banks",
-            "source_url": "https://www.obsi.ca/media/r5edfh4r/obsi-ar-25-en-final-mar-12-2026.pdf",
-            "source_pages": "35",
-            "source_kind": "official_OBSI_annual_report_2025"
-          }
-        ],
-        "osfi": {
-          "name": "Bank of Nova Scotia (The)",
-          "group": "Banks",
-          "type": "Federally Regulated Financial Institutions",
-          "industry": "Domestic Banks",
-          "source_url": "https://open.canada.ca/data/en/dataset/b27ec3ef-7338-4e76-a6fd-128339a92df5"
-        },
-        "bank_disclosures": [
-          {
-            "id": "scotiabank-2025",
-            "institution": "Scotiabank",
-            "year": 2025,
-            "report_name": "CCAO annual complaints report 2025",
-            "office": "CCAO",
-            "scope": "Canadian customer complaint appeal office cases reviewed",
-            "metric_name": "ccao_case_reviews_completed",
-            "metric_value": 3145,
-            "source_url": "https://www.scotiabank.com/content/dam/scotiabank/canada/en/documents/CCAO_Annual_Report_FY2025_EN.pdf",
-            "source_type": "original_published_pdf",
-            "fraud_scams_pct": 13,
-            "fraud_general_pct": 8,
-            "average_review_days": 43
-          },
-          {
-            "id": "scotiabank-2024",
-            "institution": "Scotiabank",
-            "year": 2024,
-            "report_name": "CCAO annual complaints report 2024",
-            "office": "CCAO",
-            "scope": "Canadian customer complaint appeal office cases reviewed",
-            "metric_name": "ccao_case_reviews_completed",
-            "metric_value": 2088,
-            "source_url": "https://www.scotiabank.com/content/dam/scotiabank/canada/en/documents/CCAO_Annual_Report_FY2025_EN.pdf",
-            "source_type": "original_published_pdf"
-          },
-          {
-            "id": "scotiabank-2023",
-            "institution": "Scotiabank",
-            "year": 2023,
-            "report_name": "CCAO annual complaints report 2023",
-            "office": "CCAO",
-            "scope": "Canadian customer complaint appeal office cases reviewed",
-            "metric_name": "ccao_case_reviews_completed",
-            "metric_value": 2175,
-            "source_url": "https://www.scotiabank.com/content/dam/scotiabank/canada/en/documents/CCAO_Annual_Report_FY2025_EN.pdf",
-            "source_type": "original_published_pdf"
-          },
-          {
-            "id": "scotiabank-2022",
-            "institution": "Scotiabank",
-            "year": 2022,
-            "report_name": "CCAO annual complaints report 2022",
-            "office": "CCAO",
-            "scope": "Canadian customer complaint appeal office cases reviewed",
-            "metric_name": "ccao_case_reviews_completed",
-            "metric_value": 1298,
-            "source_url": "https://www.scotiabank.com/content/dam/scotiabank/canada/en/documents/CCAO_Annual_Report_FY2025_EN.pdf",
-            "source_type": "original_published_pdf"
-          }
-        ],
-        "counts": {
-          "fintrac_public_notices": 0,
-          "fcac_index_notices": 0,
-          "bank_disclosure_years": 4,
-          "obsi_firm_years": 1,
           "ciro_concluded_cases": 0,
           "fdic_failures": 0,
           "occ_institution_actions": 0,
