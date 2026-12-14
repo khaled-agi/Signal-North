@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T16:34:37+00:00",
+  "generated_at": "2026-12-14T06:43:36+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 98,
     "reviewed_incidents": 6,
-    "unverified_report_groups": 3457,
+    "unverified_report_groups": 3508,
     "osfi_institution_rows": 345,
     "fintrac_index_notices": 90,
     "bank_disclosure_records": 15,
@@ -87,7 +87,7 @@
       "counts": {
         "enforcement": 3,
         "incidents": 1,
-        "headlines": 18
+        "headlines": 19
       },
       "evidence": [
         {
@@ -614,6 +614,35 @@
         },
         {
           "kind": "headline",
+          "id": "report-fbb3e83c48bd5a5cd422",
+          "date": "2021-06-24T07:00:00+00:00",
+          "title": "Ontario Superior Court dismisses $4.5B negligence claim against TD Bank related to fraudulent Ponzi scheme - Osler, Hoskin & Harcourt LLP",
+          "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY3FPUXBvaVdpcXJKbG93cHBkclpYT1JaYV84QVRpOGMzOFFRLWpNcDlQNjRlekZ5UmxPbUZzelFFazllbGh1dzV0Zy15bGJzTmlaQzNFeVBfOVNKRXRLb1Z2MDllMHhLM0k0VHNHNzU5M3dlcFY5WEJ2eU1MaTBqMmNzV3ZfZFdtSVpuUHNoUVNLZ1pxcVg0ZkxXTU9LSmRJRm1YVG9ZYzVYY29xS083V202RzFROFYwaEk0S2hDVk92ZnYwYUFIOVFmb05DQnNxSnhxSHVGV0hKWWty?oc=5",
+          "source": "Osler, Hoskin & Harcourt LLP",
+          "category": "Reported fraud",
+          "source_count": 1,
+          "source_channels": [
+            "historical"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Ontario Superior Court dismisses $4.5B negligence claim against TD Bank related to fraudulent Ponzi scheme - Osler, Hoskin & Harcourt LLP",
+              "publisher": "Osler, Hoskin & Harcourt LLP",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY3FPUXBvaVdpcXJKbG93cHBkclpYT1JaYV84QVRpOGMzOFFRLWpNcDlQNjRlekZ5UmxPbUZzelFFazllbGh1dzV0Zy15bGJzTmlaQzNFeVBfOVNKRXRLb1Z2MDllMHhLM0k0VHNHNzU5M3dlcFY5WEJ2eU1MaTBqMmNzV3ZfZFdtSVpuUHNoUVNLZ1pxcVg0ZkxXTU9LSmRJRm1YVG9ZYzVYY29xS083V202RzFROFYwaEk0S2hDVk92ZnYwYUFIOVFmb05DQnNxSnhxSHVGV0hKWWty?oc=5",
+              "published_at": "2021-06-24T07:00:00+00:00",
+              "discovery_channel": "historical"
+            }
+          ],
+          "amount_text": [
+            "$4"
+          ],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
+        {
+          "kind": "headline",
           "id": "report-3bc0f2fd5e5b323084bd",
           "date": "2021-04-09T07:00:00+00:00",
           "title": "TD Bank apologizes after customer hit by DoorDash fraud fails to get full reimbursement due to investigation time frame - Global News",
@@ -674,17 +703,17 @@
           "interpretation": "shared keyword, not established causation"
         },
         {
+          "name": "Investment and crypto scams",
+          "matching_records": 2,
+          "interpretation": "shared keyword, not established causation"
+        },
+        {
           "name": "Consumer protection",
           "matching_records": 2,
           "interpretation": "shared keyword, not established causation"
         },
         {
           "name": "Identity / account takeover",
-          "matching_records": 1,
-          "interpretation": "shared keyword, not established causation"
-        },
-        {
-          "name": "Investment and crypto scams",
           "matching_records": 1,
           "interpretation": "shared keyword, not established causation"
         },
@@ -814,7 +843,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 22
+      "evidence_count_shown": 23
     },
     {
       "id": "rbc",
