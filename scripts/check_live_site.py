@@ -31,18 +31,41 @@ def read(url):
         if response.status!=200:raise RuntimeError(f"{url}: HTTP {response.status}")
         return response.read()
 
+HOME_MARKERS=['id="v-brief"','id="bStats"','id="bBoard"','id="v-patterns"','id="v-regions"',
+              'id="v-enforcement"','id="v-organizations"','id="v-sources"']
+CLASSIC_MARKERS=['id="canadianSourceHub"','id="fintracOfficialPenalties"','id="bankDisclosure"',
+                 'id="osfiRegisterPanel"','id="obsiHistoricalSeries"','id="obsiFirmRows"','id="ciroNamedRows"',
+                 'id="usFdicRows"','id="usSignalRows"','id="primarySignalRows"','id="provincialFeeds"']
+
+def check_page(url,sha,markers):
+    page=read(url).decode("utf-8")
+    if "__BUILD_SHA__" in page or (sha and sha not in page):
+        raise AssertionError("Old build or unreplaced placeholder served at "+url)
+    for marker in markers:
+        if marker not in page:raise AssertionError(f"Missing section {marker} at {url}")
+    return page
+
 def verify(base,sha):
     version="?audit="+(sha or "canadian-health")
-    page=read(urljoin(base,"index.html")+version).decode("utf-8")
-    if "__BUILD_SHA__" in page or (sha and sha not in page):
-        raise AssertionError("Old build or unreplaced placeholder served")
-    for marker in ['id="canadianSourceHub"','id="fintracOfficialPenalties"',
-                   'id="bankDisclosure"','id="osfiRegisterPanel"','id="obsiHistoricalSeries"','id="obsiFirmRows"','id="ciroNamedRows"','id="usFdicRows"','id="usSignalRows"','id="primarySignalRows"','id="provincialFeeds"']:
-        if marker not in page:raise AssertionError("Missing section "+marker)
+    # New home page: brief, patterns, regions, enforcement, organizations, sources.
+    check_page(urljoin(base,"index.html")+version,sha,HOME_MARKERS)
+    for name in ("sn.js","sn.css"):
+        if len(read(urljoin(base,name)+version))<1000:raise AssertionError("Missing or tiny "+name)
+    insights=json.loads(read(urljoin(base,"data/insights.json")+version))
+    if len(insights.get("patterns",[]))<5 or not insights.get("brief") or not insights.get("provinces"):
+        raise AssertionError("data/insights.json incomplete")
+    for name,key in (("data/enforcement_unified.json","actions"),("data/orgs_index.json","orgs")):
+        data=json.loads(read(urljoin(base,name)+version))
+        rows=data.get(key) if isinstance(data,dict) else data
+        if not rows:raise AssertionError(name+" empty")
+    # Classic dashboard, kept under classic/.
+    base=urljoin(base,"classic/")
+    page=check_page(urljoin(base,"index.html")+version,sha,CLASSIC_MARKERS)
+    base=urljoin(base,"../")
     scripts=sorted(set(re.findall(r'<script[^>]+src="\./([^"?]+)',page)))
     if len(scripts)<20:raise AssertionError(f"Only {len(scripts)} scripts referenced")
     for name in scripts:
-        if len(read(urljoin(base,name)+version))<50:raise AssertionError(f"Missing or tiny script {name}")
+        if len(read(urljoin(base,"classic/"+name)+version))<50:raise AssertionError(f"Missing or tiny script {name}")
     counts={}
     for name,(key,minimum) in REQUIRED.items():
         data=json.loads(read(urljoin(base,name)+version))
