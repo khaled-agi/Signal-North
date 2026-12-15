@@ -40,6 +40,7 @@ with sync_playwright() as p:
             print("WARNING: Map tiles did not visibly load in this test browser.")
         print("Browser app.js resource:", page.evaluate("""() => Array.from(document.scripts).map(x => x.src)"""))
         if page.locator(".metric").count() != 4 or failures:
+            print("FAIL: metrics =", page.locator(".metric").count(), "errors =", failures)
             sys.exit(1)
         print("PUBLIC SITE SMOKE TEST: PASS")
     finally:
