@@ -23,35 +23,37 @@ jobs:
       - name: Validate Python and JavaScript syntax
         run: |
           python -m compileall -q scripts tests
-          node --check app.js
-          node --check global.js
-          node --check cfpb.js
-          node --check cafc.js
-          node --check obsi_history.js
-          node --check obsi_firms.js
-          node --check canadian_provincial.js
-          node --check ciro_sector.js
-          node --check ciro_named.js
-          node --check us_fdic.js
-          node --check us_regulatory_signals.js
-          node --check primary_regulatory_signals.js
-          node --check connections.js
-          node --check fintrac_official.js
-          node --check canadian_regulatory_leads.js
-          node --check canadian_verified_enforcement.js
-          node --check osfi_register.js
-          node --check geography.js
-          node --check intel.js
-          node --check supporting_intelligence.js
-          node --check map_upgrade.js
-          node --check community_signals.js
-          node --check workspace.js
-          node --check connections.js
-          node --check research.js
-          node --check network.js
+          node --check sn.js
+          node --check classic/app.js
+          node --check classic/global.js
+          node --check classic/cfpb.js
+          node --check classic/cafc.js
+          node --check classic/obsi_history.js
+          node --check classic/obsi_firms.js
+          node --check classic/canadian_provincial.js
+          node --check classic/ciro_sector.js
+          node --check classic/ciro_named.js
+          node --check classic/us_fdic.js
+          node --check classic/us_regulatory_signals.js
+          node --check classic/primary_regulatory_signals.js
+          node --check classic/connections.js
+          node --check classic/fintrac_official.js
+          node --check classic/canadian_regulatory_leads.js
+          node --check classic/canadian_verified_enforcement.js
+          node --check classic/osfi_register.js
+          node --check classic/geography.js
+          node --check classic/intel.js
+          node --check classic/supporting_intelligence.js
+          node --check classic/map_upgrade.js
+          node --check classic/community_signals.js
+          node --check classic/workspace.js
+          node --check classic/connections.js
+          node --check classic/research.js
+          node --check classic/network.js
       - name: Execute data-integrity tests
         run: |
           python -m unittest discover -s tests -p test_logic.py
+          python -m unittest discover -s tests -p test_insights.py
           node tests/test_supporting_intelligence.js
           python -m unittest discover -s tests -p test_community_signals.py
           python -m unittest discover -s tests -p test_world_reporting.py
@@ -72,4 +74,6 @@ jobs:
           python -m unittest discover -s tests -p test_empty_market_recovery.py
           python -m unittest discover -s tests -p test_global_regulator_publications.py
       - name: Test real browser interactions
-        run: python tests/smoke_site.py
+        run: |
+          python tests/smoke_site.py
+          python tests/smoke_brief.py

@@ -70,7 +70,7 @@
  async function boot(){
   const names=["theme_trends.json","sector_watch.json"];
   const results=await Promise.allSettled(names.map(async name=>{
-   const res=await fetch("./data/"+name+"?t="+Date.now(),{cache:"no-store"});
+   const res=await fetch("../data/"+name+"?t="+Date.now(),{cache:"no-store"});
    if(!res.ok)throw Error("HTTP "+res.status);
    return res.json();
   }));

@@ -1,7 +1,7 @@
 "use strict";
 (()=>{const byId=id=>document.getElementById(id),target=byId("canadianHubRows");if(!target)return;
 const safe=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-fetch("./data/canadian_source_registry.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{
+fetch("../data/canadian_source_registry.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{
 const items=d.sources||[];byId("canadianHubCount").textContent=items.length+" registered official source entry points";
 const render=()=>{const type=byId("canadianHubType").value,q=byId("canadianHubQuery").value.toLowerCase().trim();
 const found=items.filter(x=>(!type||x.type===type)&&(!q||[x.agency,x.dataset,x.jurisdiction,x.notes].join(" ").toLowerCase().includes(q)));

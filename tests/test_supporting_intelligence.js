@@ -1,6 +1,6 @@
 "use strict";
 const assert = require("node:assert/strict");
-const { sections, select, sourceUrl } = require("../supporting_intelligence.js");
+const { sections, select, sourceUrl } = require("../classic/supporting_intelligence.js");
 const now = Date.parse("2026-10-30T18:00:00Z");
 const article = (id, title, date = "2026-10-30T12:00:00Z", extras = {}) =>
   ({ id, title, url: "https://example.org/" + id, published_at: date, ...extras });

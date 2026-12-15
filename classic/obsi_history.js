@@ -3,7 +3,7 @@
  const el=id=>document.getElementById(id),root=el("obsiHistoricalSeries");
  if(!root)return;
  const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- const get=name=>fetch("./data/"+name+"?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
+ const get=name=>fetch("../data/"+name+"?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
  get("obsi_annual_banking.json").then(d=>{
   const rows=d.rows||[];
   if(!rows.length)throw Error("No annual totals");

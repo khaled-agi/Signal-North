@@ -38,37 +38,39 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Validate application syntax
         run: |
-          python -m py_compile scripts/collect.py scripts/collect_news.py scripts/collect_sources.py scripts/build_article_index.py scripts/build_story_groups.py scripts/build_related_reporting.py scripts/build_reviewed_events.py scripts/build_intelligence_graph.py scripts/collect_publishers.py scripts/build_theme_trends.py scripts/collect_global.py scripts/build_world_registry.py scripts/world_country_lenses.py scripts/region_query_lenses.py scripts/empty_country_recovery.py scripts/collect_world_news.py scripts/collect_direct_country_sources.py scripts/collect_cfpb_complaints.py scripts/collect_cfpb_history.py scripts/collect_cafc_open_data.py scripts/collect_global_regulator_publications.py scripts/collect_community.py
-          node --check geography.js
-          node --check app.js
-          node --check intel.js
-          node --check supporting_intelligence.js
-          node --check map_upgrade.js
-          node --check community_signals.js
-          node --check workspace.js
-          node --check connections.js
-          node --check research.js
-          node --check network.js
-          node --check global.js
-          node --check cfpb.js
-          node --check cafc.js
-          node --check obsi.js
-          node --check obsi_history.js
-          node --check obsi_firms.js
-          node --check canadian_provincial.js
-          node --check ciro_sector.js
-          node --check ciro_named.js
-          node --check bank_disclosures.js
-          node --check canadian_sources.js
-          node --check canadian_regulatory_leads.js
-          node --check canadian_verified_enforcement.js
-          node --check osfi_register.js
-          node --check fintrac_official.js
-          node --check us_fdic.js
-          node --check us_regulatory_signals.js
-          node --check primary_regulatory_signals.js
+          python -m py_compile scripts/build_insights.py scripts/collect.py scripts/collect_news.py scripts/collect_sources.py scripts/build_article_index.py scripts/build_story_groups.py scripts/build_related_reporting.py scripts/build_reviewed_events.py scripts/build_intelligence_graph.py scripts/collect_publishers.py scripts/build_theme_trends.py scripts/collect_global.py scripts/build_world_registry.py scripts/world_country_lenses.py scripts/region_query_lenses.py scripts/empty_country_recovery.py scripts/collect_world_news.py scripts/collect_direct_country_sources.py scripts/collect_cfpb_complaints.py scripts/collect_cfpb_history.py scripts/collect_cafc_open_data.py scripts/collect_global_regulator_publications.py scripts/collect_community.py
+          node --check classic/geography.js
+          node --check sn.js
+          node --check classic/app.js
+          node --check classic/intel.js
+          node --check classic/supporting_intelligence.js
+          node --check classic/map_upgrade.js
+          node --check classic/community_signals.js
+          node --check classic/workspace.js
+          node --check classic/connections.js
+          node --check classic/research.js
+          node --check classic/network.js
+          node --check classic/global.js
+          node --check classic/cfpb.js
+          node --check classic/cafc.js
+          node --check classic/obsi.js
+          node --check classic/obsi_history.js
+          node --check classic/obsi_firms.js
+          node --check classic/canadian_provincial.js
+          node --check classic/ciro_sector.js
+          node --check classic/ciro_named.js
+          node --check classic/bank_disclosures.js
+          node --check classic/canadian_sources.js
+          node --check classic/canadian_regulatory_leads.js
+          node --check classic/canadian_verified_enforcement.js
+          node --check classic/osfi_register.js
+          node --check classic/fintrac_official.js
+          node --check classic/us_fdic.js
+          node --check classic/us_regulatory_signals.js
+          node --check classic/primary_regulatory_signals.js
           python -m py_compile scripts/collect_canadian_regulatory_leads.py scripts/collect_osfi_institutions.py scripts/collect_fintrac_penalties.py scripts/collect_obsi_public_reports.py scripts/collect_bank_complaints.py scripts/collect_bcsc_rss.py scripts/collect_amf_open_data.py scripts/collect_us_fdic.py scripts/collect_us_ncua.py scripts/collect_us_regulatory_signals.py scripts/collect_us_occ_actions.py scripts/collect_us_ofac.py scripts/collect_us_sec_litigation.py scripts/collect_uk_sanctions.py
           python -m unittest discover -s tests -p 'test_logic.py'
+          python -m unittest discover -s tests -p test_insights.py
           node tests/test_supporting_intelligence.js
           python -m unittest discover -s tests -p 'test_community_signals.py'
           python -m unittest discover -s tests -p 'test_world_reporting.py'
@@ -199,12 +201,15 @@ jobs:
         run: python scripts/build_theme_trends.py
       - name: Build institution evidence connections and review inbox
         run: python scripts/build_intelligence_graph.py
+      - name: Link patterns across sources and build the analysis layer
+        continue-on-error: true
+        run: python scripts/build_insights.py
       - name: Commit public history and run status
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events.json data/status.json data/news.json data/news_status.json data/article_index.json data/reporting_groups.json data/related_reporting.json data/reviewed_events.json data/event_review_candidates.json data/institution_intelligence.json data/review_queue.json data/theme_trends.json data/global_enforcement.json data/global_source_status.json data/world_jurisdictions.json data/community_signals.json data/community_status.json data/community_state.json data/world_reporting.json data/world_reporting_status.json data/world_reporting_state.json data/world_local_unattributed.json data/direct_country_sources.json data/direct_country_source_status.json data/direct_country_source_state.json data/cfpb_complaints.json data/cfpb_complaints_status.json data/cfpb_complaints_state.json data/cfpb_monthly_history.json data/cfpb_monthly_history_status.json data/cfpb_monthly_history_state.json data/cafc_aggregates.json data/cafc_source_status.json data/global_regulator_publications.json data/global_regulator_publications_status.json data/global_regulator_publications_state.json
+          git add data/events.json data/status.json data/news.json data/news_status.json data/article_index.json data/reporting_groups.json data/related_reporting.json data/reviewed_events.json data/event_review_candidates.json data/institution_intelligence.json data/review_queue.json data/theme_trends.json data/global_enforcement.json data/global_source_status.json data/world_jurisdictions.json data/community_signals.json data/community_status.json data/community_state.json data/world_reporting.json data/world_reporting_status.json data/world_reporting_state.json data/world_local_unattributed.json data/direct_country_sources.json data/direct_country_source_status.json data/direct_country_source_state.json data/cfpb_complaints.json data/cfpb_complaints_status.json data/cfpb_complaints_state.json data/cfpb_monthly_history.json data/cfpb_monthly_history_status.json data/cfpb_monthly_history_state.json data/cafc_aggregates.json data/cafc_source_status.json data/global_regulator_publications.json data/global_regulator_publications_status.json data/global_regulator_publications_state.json data/insights.json data/enforcement_unified.json data/orgs_index.json
           for file in data/canadian_regulatory_leads.json data/osfi_institutions.json data/fintrac_penalties_official.json data/obsi_public_report_catalog.json data/bank_complaint_disclosures.json data/bank_disclosure_source_health.json data/bcsc_official_rss.json data/amf_quebec_entities.json data/amf_quebec_source_health.json data/us_fdic_institutions.json data/us_fdic_failures.json data/us_fdic_source_health.json data/us_ncua_credit_unions.json data/us_ncua_source_health.json data/us_regulatory_signal_publications.json data/us_occ_enforcement_actions.json data/us_occ_enforcement_health.json data/us_ofac_sdn_entities.json data/us_ofac_source_health.json data/us_sec_litigation_releases.json data/us_sec_source_health.json data/uk_sanctions_entities.json data/uk_sanctions_source_health.json; do
             if [ -f "$file" ]; then git add "$file"; fi
           done
@@ -230,7 +235,12 @@ jobs:
       - name: Assemble cache-busted static website
         run: |
           mkdir -p _site/data
-          cp index.html styles.css light.css editorial.css connections.css research.css network.css refine.css global.css reviewed.css product_redesign.css map_upgrade.js geography.js app.js supporting_intelligence.js community_signals.js intel.js workspace.js connections.js research.js network.js global.js reviewed.js cfpb.js cafc.js obsi.js obsi_history.js obsi_firms.js bank_disclosures.js canadian_sources.js canadian_provincial.js ciro_sector.js ciro_named.js canadian_regulatory_leads.js canadian_verified_enforcement.js osfi_register.js fintrac_official.js us_fdic.js us_regulatory_signals.js primary_regulatory_signals.js .nojekyll _site/
+          mkdir -p _site/classic
+          cp index.html sn.css sn.js .nojekyll _site/
+          cp classic/*.html classic/*.css classic/*.js _site/classic/
+          for file in data/insights.json data/enforcement_unified.json data/orgs_index.json; do
+            if [ -f "$file" ]; then cp "$file" _site/data/; fi
+          done
           cp data/events.json data/status.json data/news.json data/news_status.json data/fraud_stats.json data/bank_disclosures.json data/incidents.json _site/data/
           if [ -f data/news_archive.json ]; then cp data/news_archive.json _site/data/; fi
           if [ -f data/archive_status.json ]; then cp data/archive_status.json _site/data/; fi
@@ -261,7 +271,7 @@ jobs:
           python scripts/verify_new_official_signals.py
           python scripts/verify_us_site_bundle.py
           python scripts/verify_canadian_site_bundle.py
-          sed -i "s/__BUILD_SHA__/${GITHUB_SHA}/g" _site/index.html
+          sed -i "s/__BUILD_SHA__/${GITHUB_SHA}/g" _site/index.html _site/classic/index.html
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site

@@ -1,7 +1,7 @@
 "use strict";
 (()=>{const el=id=>document.getElementById(id),out=el("ciroNamedRows");if(!out)return;
 const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-fetch("./data/ciro_named_enforcement.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("not published");return r.json()}).then(d=>{
+fetch("../data/ciro_named_enforcement.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("not published");return r.json()}).then(d=>{
 const records=d.records||[];if(records.length<5)throw Error("No validated case collection");
 el("ciroNamedStatus").textContent=records.length+" official concluded case records";
 function draw(){const q=el("ciroNamedSearch").value.trim().toLowerCase();const rows=records.filter(x=>x.institution.toLowerCase().includes(q));

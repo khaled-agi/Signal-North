@@ -1,6 +1,39 @@
-# Signal North — Canadian Financial Crime Intelligence
+# Signal North: financial crime, in context
 
-[Open the live dashboard](https://khaled-agi.github.io/Signal-North/)
+[Open the live site](https://khaled-agi.github.io/Signal-North/) · [Full research workspace (classic)](https://khaled-agi.github.io/Signal-North/classic/)
+
+Signal North joins Canadian fraud reports, news and regulator enforcement into **13 patterns** (investment & crypto, romance, bank impersonation, recovery scams, AML failures and more). Each pattern answers three questions for compliance and AML teams, researchers and journalists:
+
+1. **What the data shows:** Canadian Anti-Fraud Centre reports and losses by year and province, Canadian news coverage by month, regulator actions, and the same pattern in other countries.
+2. **The analysis:** rising, easing or mixed; where it repeats across provinces; how far the sources agree; what to expect next.
+3. **What to do:** red flags, controls and reporting steps, which you can copy as a team checklist or download as CSV.
+
+## Site structure
+
+| View | What it answers |
+|---|---|
+| Brief | What to act on first, which scams repeat across provinces, the pattern board, latest actions and news |
+| Patterns | One page per pattern with all three layers and linked evidence |
+| Regions | Province tiles (reports and losses per 100,000, or change), province profiles, and countries beyond Canada |
+| Enforcement | Every regulator action in one filterable, downloadable table, plus what Canadian penalties teach |
+| Organizations | Lookup across 13,500+ institutions with linked evidence |
+| Sources | Methods, data freshness, official sources, research library, contribution links |
+
+The original detailed dashboard (evidence map, story grouping, CFPB, OBSI, review queue, personal notes) lives on unchanged under `classic/`.
+
+## How the layers are built
+
+`scripts/build_insights.py` runs after the collectors and writes `data/insights.json`, `data/enforcement_unified.json` and `data/orgs_index.json`.
+
+- **Joining sources.** A shared taxonomy maps CAFC categories, news topics and headline keywords to each pattern. Regulator actions are linked by agency and text.
+- **Trends that aren't fooled by volume.** CAFC reports have fallen every year since 2021 while losses rose, and our news collection has grown. So the signal uses reported **losses** (or the pattern's **share** of all reports) and the pattern's **share** of news coverage, not raw counts. The latest CAFC year is scaled to a full-year pace.
+- **Signal.** Up to three votes (CAFC trend, 12-month news share, 90-day news share). *Rising* needs a majority up and none down; *Mixed* means the sources disagree. Confidence reflects agreement.
+- **Regions.** Reports per 100,000 residents use rounded 2025 population estimates; province is where the person reporting lives, not where the crime happened.
+- **Guidance.** Red flags, controls and reporting steps are general guidance from public sources, not legal advice.
+
+---
+
+## Background and data notes
 
 ## Community research network update (October 2026)
 

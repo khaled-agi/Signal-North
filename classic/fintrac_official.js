@@ -3,7 +3,7 @@
   const el=id=>document.getElementById(id),out=el("fintracOfficialRows");
   if(!out)return;
   const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  fetch("./data/fintrac_penalties_official.json?v="+Date.now(),{cache:"no-store"})
+  fetch("../data/fintrac_penalties_official.json?v="+Date.now(),{cache:"no-store"})
    .then(r=>{if(!r.ok)throw Error("No published official penalty index");return r.json()})
    .then(d=>{
      if(!Array.isArray(d.records)||d.records.length<15)throw Error("Unvalidated snapshot");

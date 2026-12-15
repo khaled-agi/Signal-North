@@ -34,7 +34,7 @@
  ];
  let news=[],stats=[],bankDisclosure=[],events=[],incidents=[],newsWired=false,incidentsWired=false,archiveCount=0,newsVisible=100,rawHeadlineCount=0,related={};
  async function getJSON(path){
-  const res=await fetch("./data/"+path+"?v="+Date.now(),{cache:"no-store"});
+  const res=await fetch("../data/"+path+"?v="+Date.now(),{cache:"no-store"});
   if(!res.ok)throw Error(path+": HTTP "+res.status);
   return await res.json();
  }

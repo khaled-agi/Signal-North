@@ -3,7 +3,7 @@
  const el=id=>document.getElementById(id),out=el("usSignalRows");
  if(!out)return;
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- fetch("./data/us_regulatory_signal_publications.json?v="+Date.now(),{cache:"no-store"})
+ fetch("../data/us_regulatory_signal_publications.json?v="+Date.now(),{cache:"no-store"})
  .then(r=>{if(!r.ok)throw Error("No source snapshot");return r.json()})
  .then(d=>{
   const data=d.records||[];

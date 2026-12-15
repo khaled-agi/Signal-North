@@ -2,496 +2,194 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f8fb">
-<meta name="description" content="Signal North — explore fraud reporting, source-reviewed incidents and regulatory enforcement across Canada, the United States and selected global jurisdictions.">
-<title>Signal North · Financial Crime Intelligence</title>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-<link rel="stylesheet" href="./styles.css?v=__BUILD_SHA__">
-<link rel="stylesheet" href="./light.css?v=__BUILD_SHA__">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./editorial.css?v=__BUILD_SHA__">
-<link rel="stylesheet" href="./connections.css?v=__BUILD_SHA__">
-<link rel="stylesheet" href="./research.css?v=__BUILD_SHA__">
-<link rel="stylesheet" href="./network.css?v=__BUILD_SHA__">
-<link rel="stylesheet" href="./refine.css?v=__BUILD_SHA__">
-<link rel="stylesheet" href="./reviewed.css?v=__BUILD_SHA__">
-<link rel="stylesheet" href="./global.css?v=__BUILD_SHA__">
-<link href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.9.0/dist/maplibre-gl.css" rel="stylesheet">
-<link rel="stylesheet" href="./product_redesign.css?v=__BUILD_SHA__">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signal North · Financial crime, in context</title>
+<meta name="description" content="Signal North joins Canadian fraud reports, news, and regulator enforcement into patterns, then explains what is rising, where it repeats, what to expect and what compliance teams can do.">
+<meta name="theme-color" content="#f4f1e9">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./sn.css?v=__BUILD_SHA__">
 </head>
 <body>
-<div class="layout">
-<aside class="sidebar">
-  <div class="brand"><div class="brand-mark">✳</div><div>signal<span>north</span><small>FINANCIAL CRIME INTELLIGENCE</small></div></div>
-  <div class="side-caption">DISCOVER</div>
-  <button class="nav active" data-tab="overview">◈ &nbsp; Explore map</button>
-  <button class="nav" data-tab="fraud">≋ &nbsp; News &amp; reporting</button>
-  <button class="nav" data-tab="themes">◫ &nbsp; Scam patterns</button>
-  <button class="nav" data-tab="connections">✧ &nbsp; Organizations</button>
-  <button class="nav" data-tab="community">◇ &nbsp; Community signals</button>
-  <details class="nav-datasets">
-    <summary>Research collections <span>⌄</span></summary>
-    <button class="nav nav-sub" data-tab="incidents">Reviewed investigations</button>
-    <button class="nav nav-sub" data-tab="events">Official enforcement</button>
-    <button class="nav nav-sub" data-tab="reports">Research &amp; evidence</button>
-    <button class="nav nav-sub" data-tab="sectors">Crypto &amp; fintech</button>
-    <button class="nav nav-sub" data-tab="losses">Losses &amp; penalties</button>
-    <button class="nav nav-sub" data-tab="institutions">Institution directory</button>
-  </details>
-  <details class="nav-datasets">
-    <summary>Workspace &amp; sources <span>⌄</span></summary>
-    <button class="nav nav-sub" data-tab="clients">Personal research notes</button>
-    <button class="nav nav-sub" data-tab="sources">Source status &amp; methods</button>
-  </details>
-  <div class="sidebar-bottom"><div class="live-mark"><i></i><span>PUBLIC RESEARCH PREVIEW</span></div><p>Regulatory orders and Google News research leads. Different verification levels; not a fraud ranking.</p><a href="https://github.com/khaled-agi/Signal-North" target="_blank" rel="noopener">View source on GitHub ↗</a></div>
-</aside>
-<div class="main">
-  <header class="header">
-    <span>GLOBAL FINANCIAL CRIME / <strong id="crumb">INTELLIGENCE OVERVIEW</strong></span>
-    <div class="header-right"><span id="updated">Snapshot loading</span><a class="scan-link" target="_blank" rel="noopener" title="Start a new source scan from GitHub Actions" href="https://github.com/khaled-agi/Signal-North/actions/workflows/pages.yml">Run source scan ↗</a><button class="reload" id="reload" type="button" title="Reload the latest already-published snapshot">↻ Refresh snapshot</button></div>
-  </header>
-  <main class="content">
-  <div class="intro"><div><div class="eyebrow">SIGNAL NORTH / PUBLIC-SOURCE RESEARCH</div><h1 id="headline">Financial crime, in context.</h1><p id="description">Explore reporting, locations and connections across verified records and unverified leads.</p></div><span class="preview">✳ &nbsp; SOURCE-LINKED RESEARCH</span></div>
-  <div class="error hidden" id="error" role="status"></div>
-  <section id="overview" class="tab">
-    <div class="metrics" id="metrics"></div>
-    <nav class="explore-pathways" aria-label="Explore Signal North">
-      <button type="button" data-to="fraud"><span>01 / Discover</span><strong>Latest reporting</strong><small>Read source-linked news and reports</small></button>
-      <button type="button" data-to="themes"><span>02 / Understand</span><strong>Scam patterns</strong><small>Compare typologies over time</small></button>
-      <button type="button" data-to="connections"><span>03 / Investigate</span><strong>Organization links</strong><small>Trace supported relationships</small></button>
-    </nav>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#brief"><i aria-hidden="true">✳</i>SIGNAL NORTH</a>
+  <nav class="top" aria-label="Sections">
+   <a href="#brief" data-v="brief">Brief</a>
+   <a href="#patterns" data-v="patterns">Patterns</a>
+   <a href="#regions" data-v="regions">Regions</a>
+   <a href="#enforcement" data-v="enforcement">Enforcement</a>
+   <a href="#organizations" data-v="organizations">Organizations</a>
+   <a href="#sources" data-v="sources">Sources</a>
+  </nav>
+ </div>
+</header>
 
+<main id="main">
+ <!-- BRIEF -->
+ <div class="view" id="v-brief">
+  <div class="wrap hero">
+   <div class="kicker" id="bDate">Canadian financial crime intelligence</div>
+   <h1>What’s moving in financial crime, where it repeats, and what to do about it.</h1>
+   <p class="lede">Signal North joins fraud reports, news and regulator actions into one set of patterns. Each pattern answers three questions: <b>what the data shows</b>, <b>what to expect</b>, and <b>what a compliance team can do</b>.</p>
+   <div class="layers">
+    <div><b>1 · The data</b>Canadian Anti-Fraud Centre reports and losses, 3,500+ news reports, and regulator actions from Canada, the US, the UK and beyond, joined by pattern, province and date.</div>
+    <div><b>2 · The analysis</b>Rising or easing, where it repeats, how far the sources agree, and what to expect next.</div>
+    <div><b>3 · The action</b>Red flags, controls and reporting steps you can copy into a team checklist.</div>
+   </div>
+   <div class="stats" id="bStats"></div>
+  </div>
+  <section><div class="wrap">
+   <div class="kicker">Rising now, and worth watching</div>
+   <h2>The patterns to act on first</h2>
+   <p class="mute sub"><b>Rising</b>: most signals point up and none point down. <b>Mixed</b>: fraud-centre data and news disagree, often because losses are growing while coverage moves on. Open one for the evidence and the full playbook.</p>
+   <div class="grid3" id="bRising"></div>
+  </div></section>
+  <section><div class="wrap">
+   <div class="kicker">Repeating across regions</div>
+   <h2>Same scams, different provinces</h2>
+   <p class="mute sub">A pattern growing in several provinces at once usually signals a national campaign rather than a local spike.</p>
+   <div id="bRepeat"></div>
+  </div></section>
+  <section><div class="wrap">
+   <div class="kicker">All patterns</div>
+   <h2>The pattern board</h2>
+   <p class="mute sub">Every pattern on one screen. Changes compare the latest data with the year before; news is measured as a <i>share</i> of all fraud coverage, so collecting more news doesn’t look like more fraud.</p>
+   <div class="tablewrap"><table class="board" id="bBoard"></table></div>
+   <div class="row-actions"><button class="pill" id="dlBoard">Download board (CSV)</button><button class="pill" onclick="print()">Print brief</button></div>
+  </div></section>
+  <section><div class="wrap two">
+   <div>
+    <div class="kicker">Regulators</div>
+    <h2>Latest Canadian actions</h2>
+    <ul class="list" id="bEnf"></ul>
+    <a class="more" href="#enforcement">All enforcement →</a>
+   </div>
+   <div>
+    <div class="kicker">News leads</div>
+    <h2>Latest reporting</h2>
+    <p class="mute small">Headlines are leads to read, not confirmed cases.</p>
+    <ul class="list" id="bNews"></ul>
+   </div>
+  </div></section>
+ </div>
 
-    <div class="cols">
-      <section class="panel map-panel"><div class="panel-heading"><div><div class="eyebrow">GEOGRAPHY / PUBLISHED SOURCE CLUES</div><h2>Explore the evidence map</h2></div><div class="map-view-switch"><button id="worldView" class="map-reset" type="button">◎ World</button><button id="mapReset" class="map-reset" type="button">⌖ Canada</button><button id="mapFocus" class="map-reset" type="button" aria-pressed="false">⤢ Focus map</button></div></div>
-    <div class="map-primary-toolbar">
-      <div class="map-mode" role="group" aria-label="Map event layers">
-        <button type="button" data-mapmode="all" class="active">All sources</button>
-        <button type="button" data-mapmode="news">Reports</button>
-        <button type="button" data-mapmode="enforcement">Enforcement</button>
-        <button type="button" data-mapmode="major">Major penalties</button>
-      </div>
-      <select id="mapCountry" aria-label="Filter map by country"><option value="">Worldwide</option></select>
-      <select id="mapAgency" aria-label="Filter map by regulator"><option value="">All agencies</option></select>
-      <label class="map-style-label" for="mapStyle">Basemap <select id="mapStyle" aria-label="Map visual style"><option value="positron">Quiet atlas</option><option value="liberty">Detailed streets</option><option value="osm">Classic streets</option></select></label>
+ <!-- PATTERNS -->
+ <div class="view" id="v-patterns" hidden>
+  <div class="wrap pat">
+   <aside class="patnav" aria-label="Patterns"><div class="kicker">Patterns</div><div id="pList"></div></aside>
+   <article id="pDetail"></article>
+  </div>
+ </div>
+
+ <!-- REGIONS -->
+ <div class="view" id="v-regions" hidden>
+  <div class="wrap hero">
+   <div class="kicker">Regions</div>
+   <h1 class="h1s">Where each pattern shows up, and where it is growing.</h1>
+   <p class="lede">Fraud-centre reports by the province of the person reporting, per 100,000 residents, with news and regulator actions linked to each province.</p>
+   <div class="controls">
+    <label>Pattern <select id="rPat"></select></label>
+    <div class="seg" role="group" aria-label="Measure">
+     <button class="pill" data-m="per100k" aria-pressed="true">Reports per 100k</button>
+     <button class="pill" data-m="change_pct" aria-pressed="false">Change</button>
+     <button class="pill" data-m="loss_per100k" aria-pressed="false">Losses per 100k</button>
     </div>
-    <details class="map-advanced" id="mapAdvancedFilters">
-      <summary>Fine-tune the map <span>Topic · Date · Province · Counts</span></summary>
-      <div class="map-controls">
-        <select id="mapTopic" aria-label="Filter map scam topic"><option value="">All topics</option></select>
-        <select id="mapYearFrom" aria-label="From publication year"><option value="">From any year</option></select>
-        <select id="mapYearTo" aria-label="Through publication year"><option value="">Through latest</option></select>
-        <select id="mapProvince" aria-label="Map province filter"><option value="">All provinces</option></select>
-        <select id="mapCountMode" aria-label="Map count meaning"><option value="groups">Reporting groups</option><option value="headlines">Underlying headlines</option></select>
-        <input id="mapMonth" type="month" aria-label="Publication month">
-        <button id="mapClearMonth" type="button" class="map-reset">Clear month</button>
-      </div>
-    </details>
-    <div class="map-basemap-state" id="mapBasemapStatus" role="status">Loading map styling…</div>
-    <div id="worldCountryBrief" class="country-context" aria-live="polite"></div>
-    <div id="map" class="map"></div><div class="map-mapfooter"><div class="map-key"><span class="key-news">●</span> Canada headline city clues <span class="key-reg">●</span> Canada regulator addresses <span class="key-world">●</span> International regulator jurisdiction <span class="key-worldnews">●</span> Headlines naming a country (unverified) <span class="key-case">●</span> Reviewed cases <span class="map-size-legend">◉ Circle number = grouped records</span></div><div class="map-caption" id="mapCaption">Loading map layers...</div><div id="mapClusterCount" class="map-cluster-meta" aria-live="polite">Calculating circles...</div></div><p class="map-disclaimer">Circles aggregate <strong>source records</strong>, not crime rates. International enforcement pins represent the <strong>regulator’s country-level jurisdiction</strong>. Worldwide news is mapped only when the <strong>headline explicitly names the country</strong>; the marker is a country reference, not an incident location. Canadian news pins indicate headline city clues only. Filter by country or agency to inspect original evidence.</p></section>
-      <section class="panel right-panel"><div class="panel-heading"><div><div class="eyebrow">MATCHING SOURCES / NEWEST FIRST</div><h2>Evidence feed</h2></div></div><div class="world-coverage" id="worldCoverage" aria-live="polite">Loading international enforcement coverage...</div><div class="map-coverage" id="mapCoverage" aria-live="polite">Calculating geographic coverage...</div>
-      <div class="map-list-controls"><input id="mapStorySearch" type="search" placeholder="Search sources and headlines..." aria-label="Search mapped and unmapped articles"><select id="mapStoryScope" aria-label="Location coverage"><option value="all">All articles</option><option value="mapped">Located on map</option><option value="unmapped">No source-backed location</option><option value="selected">Selected map circle</option></select></div>
-      <div class="map-story-summary" id="mapStorySummary">Loading source archive...</div>
-      <section id="mapSelectedContext" class="map-selected-context" hidden aria-live="polite"></section>
-      <section id="mapRecordDetail" class="map-record-detail" hidden aria-live="polite"></section>
-      <div class="map-filtered-trend" id="mapFilteredTrend" aria-label="Filtered reporting publication years"></div>
-      <div id="mappedStories" class="mapped-story-feed" aria-live="polite"><div class="empty">Connecting article locations...</div></div>
-      <div class="map-list-footer"><button id="mapStoryMore" type="button">Load 100 more titles ↓</button><button id="mapStoryAll" type="button">Display all matching titles</button><button id="mapStoryClear" type="button" hidden>Clear circle selection</button></div><details class="region-advanced"><summary>Official regulator geocodes by province</summary><div id="regions"></div></details><p class="small muted">Select a circle to investigate evidence on the right. Country-level headlines only indicate explicit country references, never verified fraud locations. Select a record for the original source link.</p></section>
-    </div>
-  </section>
-  <section id="reports" class="tab hidden">
-    <details class="overview-deepdive" id="overviewDeepDive">
-      <summary><div><strong>Additional supporting evidence</strong><span id="overviewSupportingSummary">Reviewed cases · Regulator decisions · Reported losses</span></div><span class="overview-expand">Expand ↓</span></summary>
-      <div class="overview-deepdive-content">
-    <section class="panel supporting-priority"><div class="panel-heading"><div><div class="eyebrow">CURRENT FRAUD CASE REPORTING · UNVERIFIED LEADS</div><h2>Latest reported fraud &amp; scam cases</h2></div><button class="link-btn" data-to="fraud">Explore all reporting →</button></div>
-      <div class="supporting-news supporting-news-primary"><div class="supporting-news-heading"><strong>Newest source-linked reports</strong><span id="supportCasesStatus">Checking reporting...</span></div><div id="supportCases" class="supporting-news-list"><div class="empty">Loading recent reporting...</div></div><p class="supporting-disclaimer">These are newly discovered articles, not independently verified incidents. An institution mentioned in a report has not necessarily committed wrongdoing or suffered a loss.</p></div>
-      <details class="supporting-reviewed-details"><summary><span>Source-reviewed investigation files</span><span id="reviewedCasesLatest">6 curated files · checking latest review</span></summary><div id="featuredIncidents" class="case-featured"><div class="empty">Loading source-reviewed cases...</div></div><p class="supporting-disclaimer">Reviewed case files are manually curated and are not updated automatically when new headlines are collected.</p></details>
-    </section>
-    <section class="panel"><div class="panel-heading"><div><div class="eyebrow">CURRENT ENFORCEMENT REPORTING · UNVERIFIED LEADS</div><h2>Newly reported enforcement developments</h2></div><button class="link-btn" data-to="events">Official enforcement tracker →</button></div>
-      <div class="supporting-news supporting-news-primary"><div class="supporting-news-heading"><strong>Latest reporting about enforcement</strong><span id="supportEnforcementStatus">Checking reporting...</span></div><div id="supportEnforcement" class="supporting-news-list"><div class="empty">Loading recent reporting...</div></div></div>
-      <details class="supporting-reviewed-details"><summary>Verified original-source penalty notices · C$1M+</summary><p class="small" style="padding:0 22px">Regulator-published penalties, including historic actions. These are not victim fraud losses, and their publication dates may precede the latest news.</p><div id="majorOrders" class="events-list"><div class="empty">Loading major actions...</div></div></details>
-    </section>
-    <section class="panel"><div class="panel-heading"><div><div class="eyebrow">FRAUD THREAT PULSE</div><h2>Canadian losses and emerging reports</h2></div><button class="link-btn" data-to="fraud">Explore fraud news →</button></div><div id="overviewFraud" class="fraud-overview"><div class="empty">Loading Canadian fraud intelligence...</div></div></section>
-    <section class="panel"><div class="panel-heading"><div><div class="eyebrow">CURRENT REGULATORY REPORTING · UNVERIFIED LEADS</div><h2>Latest regulatory news and developments</h2></div><button class="link-btn" data-to="events">Explore official notices →</button></div>
-      <div class="supporting-news supporting-news-primary"><div class="supporting-news-heading"><strong>Recently reported regulatory developments</strong><span id="supportRegulatoryStatus">Checking reporting...</span></div><div id="supportRegulatory" class="supporting-news-list"><div class="empty">Loading recent reporting...</div></div></div>
-      <details class="supporting-reviewed-details"><summary>Latest tracked official notices · source-linked</summary><div id="recent" class="events-list"><div class="empty">Loading regulator notices...</div></div></details>
-    </section>
-      </div>
-    </details>
+   </div>
+   <div class="regwrap">
+    <div><div id="rTiles" class="tiles" role="list"></div><div class="legend" id="rLegend"></div><p class="mute small" id="rNote"></p></div>
+    <div id="rProfile" class="card pad"></div>
+   </div>
+  </div>
+  <section><div class="wrap">
+   <div class="kicker">Beyond Canada</div>
+   <h2>The same patterns elsewhere</h2>
+   <p class="mute sub" id="wNote"></p>
+   <div class="tablewrap"><table class="board" id="wTable"></table></div>
+  </div></section>
+ </div>
 
+ <!-- ENFORCEMENT -->
+ <div class="view" id="v-enforcement" hidden>
+  <div class="wrap hero">
+   <div class="kicker">Enforcement</div>
+   <h1 class="h1s">Every regulator action in one table.</h1>
+   <p class="lede">FINTRAC, FCAC, CIRO and BCSC in Canada; the OCC, Federal Reserve, FinCEN and NCUA in the US; the UK FCA and others. Penalties are costs for compliance failures, not fraud losses.</p>
+   <div class="stats" id="eStats"></div>
+  </div>
+  <section><div class="wrap">
+   <div class="kicker">What the Canadian actions teach</div>
+   <h2>Who gets penalized, and for what</h2>
+   <div class="two">
+    <div><h3 class="h3s">FINTRAC penalties by sector, last 24 months</h3><div id="eSector"></div></div>
+    <div><h3 class="h3s">Canadian actions per year</h3><div id="eYears"></div></div>
+   </div>
+   <div class="card pad lesson" id="eLesson"></div>
+  </div></section>
+  <section><div class="wrap">
+   <div class="controls">
+    <label>Search <input id="eQ" type="search" placeholder="Name, topic, sector…"></label>
+    <label>Where <select id="eC"><option value="">Everywhere</option><option value="CA" selected>Canada</option><option value="US">United States</option><option value="GB">United Kingdom</option><option value="other">Other</option></select></label>
+    <label>Regulator <select id="eA"></select></label>
+    <label>Pattern <select id="eP"></select></label>
+    <button class="pill" id="dlEnf">Download (CSV)</button>
+   </div>
+   <p class="mute small" id="eCount"></p>
+   <div class="tablewrap"><table class="board enf" id="eTable"></table></div>
+   <button class="pill" id="eMore" hidden>Show more</button>
+  </div></section>
+ </div>
 
-    <section class="panel library-hero">
-      <div class="panel-heading"><div><div class="eyebrow">EVIDENCE LIBRARY / CANADA</div><h2>Research, statistics &amp; sector intelligence</h2></div><span id="libraryCount" class="small">Loading official reports</span></div>
-      <p class="library-intro">Use studies to understand fraud patterns and payment-system vulnerabilities. Use original news and regulator records to examine specific institutions. Reports do not prove that a bank caused customer losses.</p>
-      <div class="library-filters"><input id="librarySearch" type="search" placeholder="Find reports, research, organizations, typologies..." aria-label="Search research library"><select id="libraryTopic" aria-label="Report category"><option value="">All topics</option></select><select id="libraryYear" aria-label="Report year"><option value="">All years</option></select></div>
-      <div id="libraryRows" class="library-results"><div class="empty">Loading source-linked reports...</div></div>
-    </section>
-    <section class="panel"><div class="panel-heading"><div><div class="eyebrow">NATIONAL CONTEXT / CAFC REPORTING</div><h2>How reported fraud losses have changed</h2></div><span class="small">Different source vintages and revisions</span></div>
-      <p class="library-intro">Yearly victim-reported losses to the CAFC, rounded and drawn from original public releases. These are <strong>not bank-owned losses</strong>. Do not add them to fines or complaint counts.</p>
-      <div id="lossTrend" class="library-trend"><div class="empty">Loading historical trends...</div></div>
-      <p class="library-fineprint">Fraud is underreported; figures are subject to revision and differing reporting dates. Hover or open each source to check its release and limitations.</p>
-    </section>
-  </section>
-  <section id="themes" class="tab hidden">
-    <section class="panel">
-      <div class="panel-heading"><div><div class="eyebrow">LONGITUDINAL INTELLIGENCE / 2020–2026</div><h2>How scam coverage changes over time</h2></div><span id="themeCount" class="small">Loading archive analysis...</span></div>
-      <div class="notice"><strong>Headline coverage, not measured fraud incidence.</strong> Each article is categorized from its title and may match several themes. Changes in source collection, media attention, and language influence counts. Use official CAFC data to understand reported victim losses.</div>
-      <div class="theme-controls"><select id="themeChoose" aria-label="Explore fraud theme"><option value="">Choose a scam theme</option></select><select id="themeYear" aria-label="Filter example publication year"><option value="">All publication years</option></select><button type="button" id="themeToMap">Explore on map →</button><button type="button" id="themeToStories">See reporting →</button><button type="button" id="themeSourceLink">Research and statistics →</button></div>
-      <div class="theme-compare"><div class="eyebrow">COMPARE TWO SCAM METHODS</div><div class="theme-compare-controls"><select id="themeCompareA" aria-label="First scam theme"></select><select id="themeCompareB" aria-label="Second scam theme"></select><select id="themeCompareMode" aria-label="Trend normalization"><option value="share">Share of collected headlines (%)</option><option value="count">Indexed headline count</option></select></div><div id="themeCompareChart" class="theme-compare-chart"><div class="empty">Loading year-by-year comparison...</div></div><p class="theme-compare-note">Changes in search coverage, publisher availability, and media attention affect these figures. 2026 is partial-year data; percentages describe the collected archive, not fraud prevalence.</p></div>
-      <div id="themeYearCoverage" class="theme-coverage"></div>
-      <div id="themeGrid" class="theme-grid"><div class="empty">Loading theme coverage...</div></div>
-    </section>
-    <section class="panel">
-      <div class="panel-heading"><div><div class="eyebrow">READ THE ACTUAL SOURCES</div><h2 id="themeExamplesTitle">Supporting news examples</h2></div><button class="link-btn" data-to="fraud">Full article archive →</button></div>
-      <div id="themeExamples" class="theme-examples"><div class="empty">Choose a theme to see sourced headlines.</div></div>
-    </section>
-  </section>
-  <section id="sectors" class="tab hidden">
-    <section class="panel">
-      <div class="panel-heading"><div><div class="eyebrow">SECTOR RADAR / ORIGINAL REGULATORY SOURCES</div><h2>Fintech, crypto, casinos &amp; securities</h2></div><span id="sectorCount" class="small">Loading sector evidence...</span></div>
-      <div class="notice"><strong>Authorization is not enforcement.</strong> The sector view separates authorized trading-platform decisions, institutional scam warnings, regulator directories and AML penalties. Brand impersonation does not imply wrongdoing by the impersonated platform.</div>
-      <div class="sector-filters"><input id="sectorSearch" type="search" placeholder="Find Wealthsimple, gambling, crypto, operator or regulator..."><select id="sectorFilter"><option value="">All sectors</option></select><select id="sectorType"><option value="">All evidence types</option></select></div>
-      <div id="sectorEntries" class="sector-entries"><div class="empty">Loading source-linked sector intelligence...</div></div>
-    </section>
-  </section>
-  <section id="community" class="tab hidden">
-    <details class="overview-deepdive" id="communitySignalExplorer">
-      <summary><div><strong>Community fraud signals</strong><span id="communitySignalCount">Checking approved Reddit and Telegram sources...</span></div><span class="overview-expand">Expand ↓</span></summary>
-      <div class="overview-deepdive-content">
-        <section class="panel community-signals-panel">
-          <div class="panel-heading"><div><div class="eyebrow">EARLY-WARNING DISCOVERY · UNVERIFIED</div><h2>Reddit &amp; Telegram community signals</h2></div><span class="small">Not verified incidents or institutional findings</span></div>
-          <div class="community-signal-health" id="communitySignalHealth">Checking source access and collection status...</div>
-          <div class="community-signal-toolbar">
-            <select id="communitySignalPlatform" aria-label="Social signal platform"><option value="">Both platforms</option><option value="reddit">Reddit</option><option value="telegram">Telegram</option></select>
-            <select id="communitySignalTheme" aria-label="Scam typology"><option value="">All scam methods</option></select>
-          </div>
-          <div id="communitySignalRows" class="community-signal-grid" aria-live="polite"><div class="community-signal-empty">Loading community collection status...</div></div>
-          <p class="small">Public sources monitored only with authorized access. Example communities to review: <a href="https://www.reddit.com/r/Scams/" target="_blank" rel="noopener noreferrer">r/Scams</a>, <a href="https://www.reddit.com/r/PersonalFinanceCanada/" target="_blank" rel="noopener noreferrer">r/PersonalFinanceCanada</a>, <a href="https://www.reddit.com/r/Wealthsimple/" target="_blank" rel="noopener noreferrer">r/Wealthsimple</a>, <a href="https://www.reddit.com/r/rbc/" target="_blank" rel="noopener noreferrer">r/rbc</a>, <a href="https://www.reddit.com/r/CIBC/" target="_blank" rel="noopener noreferrer">r/CIBC</a>, and <a href="https://www.reddit.com/r/Scotiabank/" target="_blank" rel="noopener noreferrer">r/Scotiabank</a>. Community posts may be inaccurate, coordinated, promotional or deleted. An institution being mentioned does not establish culpability.</p>
-        </section>
-      </div>
-    </details>
+ <!-- ORGANIZATIONS -->
+ <div class="view" id="v-organizations" hidden>
+  <div class="wrap hero">
+   <div class="kicker">Organizations</div>
+   <h1 class="h1s">Look up an institution.</h1>
+   <p class="lede">Regulator actions, reviewed cases and news mentions for 13,500+ banks, credit unions, dealers and platforms. A mention is not proof of wrongdoing, and an impersonated brand is a victim too.</p>
+   <div class="controls"><label class="grow">Name <input id="oQ" type="search" placeholder="e.g. TD, Wealthsimple, KuCoin, credit union"></label>
+   <label>Where <select id="oC"><option value="">All</option><option value="CA">Canada</option><option value="US">United States</option></select></label></div>
+   <p class="mute small" id="oCount">Loading…</p>
+   <div id="oList" class="grid2"></div>
+  </div>
+ </div>
 
-    <section class="panel">
-      <div class="panel-heading"><div><div class="eyebrow">GROW THE EVIDENCE NETWORK</div><h2>Help document Canadian fraud</h2></div><span class="small">Contributions reviewed before publication</span></div>
-      <p class="community-intro">Have a news report, police alert, published ruling or credible correction that we missed? Contribute the <strong>public source link</strong> and context. Every contribution goes into an evidence review process, not directly onto the public map.</p>
-      <div class="contribution-paths">
-        <div class="contribution-card"><span class="eyebrow">PUBLIC SOURCE SUBMISSIONS</span><h3>Share a documented story</h3><p>Point us to an original article, regulator release, police notice or official research report. A GitHub account is required; your GitHub username is publicly visible. This form is not anonymous.</p><a rel="noopener noreferrer" target="_blank" href="https://github.com/khaled-agi/Signal-North/issues/new?template=public-source.yml">Submit public source ↗</a></div>
-        <div class="contribution-card"><span class="eyebrow">IMPROVE AN EXISTING RECORD</span><h3>Suggest a correction</h3><p>Report an outdated penalty status, duplicate news item, incorrect amount, broken source link or inaccurate institution relationship.</p><a rel="noopener noreferrer" target="_blank" href="https://github.com/khaled-agi/Signal-North/issues/new?template=correction.yml">Propose correction ↗</a></div>
-        <div class="contribution-card"><span class="eyebrow">PRIVATE OR ANONYMOUS REPORTS</span><h3>Not yet available</h3><p>A genuine private channel requires secure storage, anti-spam controls, moderation and a privacy policy. Please do not post names, account numbers, screenshots or confidential allegations to GitHub.</p><span class="community-pending">Secure intake is not enabled</span></div>
-      </div>
-    </section>
-    <section class="panel"><div class="panel-heading"><div><div class="eyebrow">COMMUNITY STANDARDS</div><h2>How evidence becomes useful intelligence</h2></div>
-      <div class="community-process"><div><strong>1. Source submitted</strong><p>A contributor links to public reporting; nothing is treated as verified at this stage.</p></div><div><strong>2. Independent review</strong><p>Check original reporting, dates, location, amount type, duplicates and the institution's actual role.</p></div><div><strong>3. Clearly labeled publication</strong><p>Only supported facts enter case profiles. Unverified claims are not presented as proven wrongdoing.</p></div></div>
-      <p class="community-intro">Social posts can identify emerging concerns, but individual anecdotes are not confirmed cases. Do not identify or contact private persons, publicly name alleged fraudsters without verified public evidence, or submit sensitive account information. Report an ongoing crime to law enforcement or the Canadian Anti-Fraud Centre; this website is not an emergency reporting service.</p>
-      <p class="community-intro"><a href="https://github.com/khaled-agi/Signal-North/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Read the contribution and moderation policy ↗</a></p>
-    </section>
-  </section>
-  <section id="incidents" class="tab hidden"><div class="case-research-intro"><div class="eyebrow">EVENT REVIEW / PUBLIC SOURCE EVIDENCE</div><h2>Reviewed events and evidence</h2><p>Examine what each original source supports, track financial-impact types and organization roles, and see what remains unverified. Source-reviewed accounts are not independently established incidents.</p></div><div class="panel reviewed-shell">
-<div class="panel-heading"><div><div class="eyebrow">STRUCTURED EVENT EVIDENCE</div><h2>Source-attributed event records</h2></div><span id="reviewedCount" class="small">Loading case evidence...</span></div>
-<div class="notice"><strong>Review level matters.</strong> These cases are curated from public reporting or official releases; they are not independently adjudicated or verified by Signal North. Each financial figure retains its original meaning: customer loss, exposure or recovery. Unknowns remain unknown.</div>
-<div class="reviewed-summary" id="reviewedSummary">Loading evidence coverage...</div>
-<div class="reviewed-filters"><input type="search" id="reviewedSearch" placeholder="Search event, institution, scam mechanism, source..." aria-label="Search reviewed events"><select id="reviewedImpact" aria-label="Financial impact classification"><option value="">All financial impact types</option><option value="victim_reported_loss">Victim-reported loss</option><option value="unauthorized_credit_exposure">Unauthorized credit exposure</option><option value="recovered_amount">Recovered amount</option><option value="bank_borne_loss">Bank-borne loss, if verified</option></select><select id="reviewedProvince" aria-label="Province"><option value="">All provinces</option></select></div>
-<div id="reviewedEventRows" class="reviewed-rows"><div class="empty">Loading structured reviewed events...</div></div>
-</div>
-<div class="panel">
-<div class="panel-heading"><div><div class="eyebrow">NOT YET VERIFIED / RESEARCH TRIAGE</div><h2>Possible links between reports</h2></div><span class="small" id="eventCandidateCount">Loading suggestions...</span></div>
-<p class="reviewed-intro">These are algorithmic suggestions for comparing original articles, <strong>not established shared incidents</strong>. No relationship is added to the reviewed database until an editor verifies the publications and records the reasoning.</p>
-<div class="reviewed-filters"><input type="search" id="eventCandidateSearch" placeholder="Find possible related reporting..."><select id="eventCandidateFilter" aria-label="Suggested relationship minimum priority"><option value="0">All suggested connections</option><option value="8">Higher review priority (8+)</option><option value="10">Strongest headline cues (10+)</option></select></div>
-<div id="eventCandidateRows" class="candidate-rows"><div class="empty">Loading relationship-review inbox...</div></div><div class="reviewed-more"><button id="eventCandidateMore" type="button" hidden>Show more suggestions ↓</button></div>
-</div>
-<details class="overview-deepdive"><summary><div><strong>Earlier case-summary view</strong><span>Original six source-reviewed reports, preserved for reference</span></div><span class="overview-expand">Expand ↓</span></summary><div class="overview-deepdive-content"><div class="panel"><div class="panel-heading"><div><div class="eyebrow">CASE INTELLIGENCE / CANADA</div><h2>Victim incidents and linked institutions</h2></div><span class="small" id="incidentCount">Loading...</span></div><div class="notice"><strong>Bank involvement is not bank culpability.</strong> Cases include fraud victims, impersonated institutions, refunds, and payment recovery. Publication dates are not necessarily incident dates. Amounts are tagged as victim losses, exposure, or recovered funds.</div><div class="case-filters"><input id="incidentSearch" type="search" placeholder="Search bank, scam type or location..."><select id="incidentProvince"><option value="">All provinces</option></select><select id="incidentBank"><option value="">All banks / unnamed</option></select></div><div id="incidentRows" class="incident-rows"></div></div></div></details></section>
-  <section id="fraud" class="tab hidden">
-<div class="legacy-snapshot-host" hidden aria-hidden="true">    <details class="overview-deepdive overview-news">
-      <summary><div><strong>Latest headlines</strong><span id="latestHeadlinesSummary">Recent reporting and unverified news leads</span></div><span class="overview-expand">Expand ↓</span></summary>
-      <div class="overview-deepdive-content">
-    <section class="panel breaking-panel"><div class="panel-heading"><div><div class="eyebrow">CURRENT NEWS DISCOVERY · CANADA</div><h2>Newest fraud &amp; scam reports</h2></div><button class="link-btn" data-to="fraud">Open news intelligence →</button></div><div class="breaking-meta"><span id="newsFreshness">Checking latest syndication snapshot...</span><a href="https://news.google.com/search?q=fraud%20scam%20Canada&hl=en-CA&gl=CA&ceid=CA%3Aen" rel="noopener" target="_blank">Browse Google News directly ↗</a></div><div id="headlinesTop" class="breaking-list"><div class="empty">News headlines are loading...</div></div></section>
-      </div>
-    </details>
-</div>
-    <details class="overview-deepdive cfpb-complaints-panel" id="cfpbComplaints">
-      <summary><div><strong>U.S. consumer complaints · CFPB</strong><span id="cfpbSummary">Source 1 · Structured public complaints · Checking collection</span></div><span class="overview-expand">Expand ↓</span></summary>
-      <div class="overview-deepdive-content">
-        <section class="panel cfpb-complaints-content">
-          <div class="panel-heading"><div><div class="eyebrow">CONSUMER FINANCIAL PROTECTION BUREAU / PUBLIC COMPLAINTS</div><h2>What consumers report about financial products</h2></div><span id="cfpbHealth" class="small">Checking data source...</span></div>
-          <p class="supporting-disclaimer"><strong>Complaints are consumer allegations, not verified misconduct, fraud cases, or enforcement.</strong> This is a bounded sample of recent published complaint records, not all U.S. complaints. Counts by company cannot be compared without market share, exposure, and reporting differences. States refer to consumers' mailing addresses, not crime locations. No complaint narratives or ZIP codes are collected.</p>
-          <div id="cfpbStats" class="cfpb-stats" aria-live="polite"></div>
-          <div class="world-reporting-toolbar">
-            <label for="cfpbCompany">Bank / company <select id="cfpbCompany" aria-label="CFPB complaint company"><option value="">All companies</option></select></label>
-            <label for="cfpbProduct">Product <select id="cfpbProduct" aria-label="CFPB complaint product"><option value="">All products</option></select></label>
-            <label for="cfpbIssue">Reason / issue <select id="cfpbIssue" aria-label="CFPB issue reason"><option value="">All issues</option></select></label>
-            <label for="cfpbState">State <select id="cfpbState" aria-label="Consumer mailing state"><option value="">All states</option></select></label>
-            <label for="cfpbQuery">Search <input id="cfpbQuery" type="search" placeholder="Company or complaint issue…" aria-label="Search CFPB company and issue"></label>
-          </div>
-          <div id="cfpbRows" class="world-reporting-rows" aria-live="polite"><div class="empty">No CFPB records collected yet.</div></div>
-          <div class="world-results-footer"><span id="cfpbShown">0 records</span><button id="cfpbMore" type="button" hidden>Load 30 more</button><a href="https://www.consumerfinance.gov/data-research/consumer-complaints/" target="_blank" rel="noopener noreferrer">CFPB database and methodology ↗</a></div>
-          <details class="cfpb-history" id="cfpbHistoricalPanel">
-            <summary><strong>Historical complaints: December 2011 onward</strong><span id="cfpbHistorySummary">Checking monthly source coverage…</span></summary>
-            <p class="supporting-disclaimer">CFPB monthly complaint totals are displayed only when the API reports an <strong>exact count</strong>. Reasons below are breakdowns of at most 100 returned complaints in each month, not the full month's issue distribution. Only fetched months are shown; missing months have not been verified as empty.</p>
-            <div class="world-reporting-toolbar">
-              <label for="cfpbHistoryYear">Year <select id="cfpbHistoryYear" aria-label="CFPB historical complaint year"><option value="">All fetched years</option></select></label>
-              <label for="cfpbHistoryIssue">Sampled reason <select id="cfpbHistoryIssue" aria-label="Historical sampled issue category"><option value="">All sampled reasons</option></select></label>
-            </div>
-            <div id="cfpbHistoryRows" class="world-reporting-rows" aria-live="polite"><div class="empty">Historical monthly scans have not populated data yet.</div></div>
-          </details>
-        </section>
-      </div>
-    </details>
-    <details class="overview-deepdive canadian-source-hub" id="canadianSourceHub">
-      <summary><div><strong>Canadian official-source intelligence hub</strong><span>FINTRAC · FCAC · OSFI · CSA · provincial regulators · payments</span></div><span class="overview-expand">Expand ↓</span></summary>
-      <div class="overview-deepdive-content"><section class="panel">
-        <div class="panel-heading"><div><div class="eyebrow">CANADA / SOURCE COVERAGE &amp; PROVENANCE</div><h2>Financial institution and enforcement source registry</h2></div><span class="small" id="canadianHubCount">Loading source registry…</span></div>
-        <p class="supporting-disclaimer">These are <strong>verified official publication and dataset entry points</strong>, not a claim that all agency records have been collected. Source status explicitly identifies linked-only feeds versus ingestion-ready public machine-readable files. Enforcement findings, supervisory listings, complaint reports and industry statistics are different units of measurement.</p>
-        <div class="world-reporting-toolbar">
-          <label for="canadianHubType">Type <select id="canadianHubType"><option value="">All source types</option><option value="complaints">Complaints</option><option value="enforcement">Enforcement</option><option value="institutions">Institution registry</option><option value="sector">Sector intelligence</option></select></label>
-          <label for="canadianHubQuery">Search <input id="canadianHubQuery" type="search" placeholder="Regulator, province, dataset…" aria-label="Search Canadian source registry"></label>
-        </div>
-        <div id="canadianHubRows" class="world-reporting-rows" aria-live="polite"><div class="empty">Loading official source coverage…</div></div>
-        <details class="cfpb-history" id="ciroNamedProceedings"><summary><strong>CIRO concluded enforcement decisions · named investment dealers</strong><span id="ciroNamedStatus">Checking confirmed case records…</span></summary>
-        <p class="supporting-disclaimer">Direct CIRO published concluded proceedings and predecessor IIROC decisions. Named investment-dealer legal entities are separate from their parent banks. Fines, costs, and disgorgement are displayed separately. Pending hearing allegations are excluded.</p>
-        <div class="world-reporting-toolbar"><label for="ciroNamedSearch">Dealer <input id="ciroNamedSearch" type="search" placeholder="Investment dealer…" aria-label="Search concluded CIRO dealer cases"></label></div><div id="ciroNamedRows" class="world-reporting-rows"><div class="empty">Loading concluded CIRO cases…</div></div></details>
-        <details class="cfpb-history" id="ciroSectorStats"><summary><strong>CIRO firm-level sector enforcement totals · FY2024 onward</strong><span id="ciroSectorHealth">Checking official annual figures…</span></summary>
-        <p class="supporting-disclaimer">These are annual sector-wide enforcement totals against firms, not case-level or institution-level decisions. Fiscal 2027 is partial to September 30, 2026. CIRO's own decision pages still reject automated collection (HTTP 403), so this separately sourced historical snapshot must not be treated as a live case feed.</p>
-        <div id="ciroSectorRows" class="world-reporting-rows"><div class="empty">Loading CIRO annual enforcement metrics…</div></div></details>
-        <details class="cfpb-history" id="provincialFeeds"><summary><strong>Provincial regulator open data · BCSC / AMF</strong><span id="provincialFeedStatus">Checking official feeds…</span></summary>
-        <p class="supporting-disclaimer">BCSC official RSS reports published discipline and hearing notices in separate categories. A hearing is not a final finding. AMF open data lists regulated Québec institutions, not enforcement outcomes; the datasets must never be combined into a misconduct ranking.</p>
-        <div class="world-reporting-toolbar"><label for="provincialFeedType">Dataset <select id="provincialFeedType"><option value="bcsc">BCSC regulatory notices</option><option value="amf">AMF licensed organizations</option></select></label><label for="provincialFeedSearch">Find <input id="provincialFeedSearch" type="search" placeholder="Firm, subject, notice…" aria-label="Search official provincial data"></label></div>
-        <div id="provincialFeedRows" class="world-reporting-rows"><div class="empty">Loading official published data…</div></div></details>
-        <details class="cfpb-history" id="verifiedCanadaEnforcement"><summary><strong>Official-index sourced Canadian enforcement sample</strong><span id="verifiedCanadaCount">Loading sourced cases…</span></summary>
-        <p class="supporting-disclaimer">Non-exhaustive manually transcribed index-based case sample. Links may lead to an agency index rather than an individual decision. Date of penalty and date of publication may differ. Each record represents a regulator notice; do not equate penalties with fraud losses or unreviewed allegations.</p>
-        <div class="world-reporting-toolbar"><label for="verifiedCanadaAgency">Agency <select id="verifiedCanadaAgency"><option value="">All agencies</option></select></label><label for="verifiedCanadaSearch">Institution <input id="verifiedCanadaSearch" type="search" placeholder="Bank or credit union…" aria-label="Filter verified Canadian enforcement cases"></label></div>
-        <div id="verifiedCanadaRows" class="world-reporting-rows"><div class="empty">Loading original-source enforcement notices…</div></div></details>
-        <details class="cfpb-history" id="fintracOfficialPenalties"><summary><strong>FINTRAC official penalty notices · structured records</strong><span id="fintracOfficialStatus">Checking official dataset…</span></summary>
-        <p class="supporting-disclaimer">Public notice index, not a criminal finding. Amounts are regulator-imposed administrative penalties, not customer fraud losses. Current payment or appeal status may have changed. This is distinct from the manually curated enforcement sample above.</p>
-        <div class="world-reporting-toolbar"><label for="fintracOfficialSearch">Entity <input id="fintracOfficialSearch" type="search" placeholder="Bank, credit union, payment firm…" aria-label="Search official FINTRAC penalties"></label></div>
-        <div id="fintracOfficialRows" class="world-reporting-rows"><div class="empty">No confirmed official-index snapshot yet.</div></div></details>
-        <details class="cfpb-history" id="canadianRegulatorLeads"><summary><strong>Official regulator publication links · FCAC / CIRO / CSA / provinces</strong><span id="canRegLeadStatus">Checking collected source indexes…</span></summary>
-        <p class="supporting-disclaimer">Automated publication links are <strong>research leads, not independently validated enforcement cases</strong>. Open each official source to confirm involved institutions, findings, dates, appeal status and any amounts. Publication coverage varies by regulator.</p>
-        <div class="world-reporting-toolbar"><label for="canRegAgency">Agency <select id="canRegAgency"><option value="">All collected agencies</option></select></label><label for="canRegSearch">Search <input id="canRegSearch" type="search" placeholder="Title or source…" aria-label="Search collected regulator index links"></label></div>
-        <div id="canRegRows" class="world-reporting-rows"><div class="empty">Collection not yet verified.</div></div></details>
-        <details class="cfpb-history" id="osfiRegisterPanel"><summary><strong>OSFI federally regulated institutions · downloadable register</strong><span id="osfiRegisterStatus">Checking official monthly CSV snapshot…</span></summary>
-          <p class="supporting-disclaimer">Official OSFI regulated-institution directory only. Inclusion indicates regulatory status, not complaints, investigation, wrongdoing or enforcement. No CSV data are displayed until a collector succeeds.</p>
-          <div class="world-reporting-toolbar"><label for="osfiInstitutionSearch">Search institution <input id="osfiInstitutionSearch" type="search" placeholder="Bank or institution name…" aria-label="Filter OSFI regulated institutions"></label></div>
-          <div id="osfiInstitutionRows" class="world-reporting-rows"><div class="empty">No validated published register yet.</div></div>
-        </details>
-      </section></div>
-    </details>
-    <details class="overview-deepdive bank-disclosure-panel" id="bankDisclosure">
-      <summary><div><strong>Canadian bank annual complaint disclosures</strong><span>Institution-level figures from primary-source annual reports</span></div><span class="overview-expand">Expand ↓</span></summary>
-      <div class="overview-deepdive-content"><section class="panel">
-        <div class="panel-heading"><div><div class="eyebrow">BANK PUBLISHED / CANADIAN COMPLAINT REPORTS</div><h2>Complaints, fraud concerns and resolution</h2></div><span class="small">Original published figures · 2025 seed</span></div>
-        <p class="supporting-disclaimer">Source-verified annual disclosure figures from bank-designated complaints offices. <strong>Scopes differ between banks</strong> (RBC Canadian banking vs TD Canadian banking, insurance and wealth combined). These are escalated internal cases, not all consumer complaints or proven misconduct. Percentages may apply to a different stated subset than overall totals. Do not rank banks by raw counts.</p>
-        <div class="world-reporting-toolbar"><label for="bankDisclosureFilter">Institution <select id="bankDisclosureFilter"><option value="">All available banks</option></select></label></div>
-        <div id="bankDisclosureRows" class="world-reporting-rows" aria-live="polite"><div class="empty">Loading public annual disclosures…</div></div>
-      </section></div>
-    </details>
-    <details class="overview-deepdive obsi-complaints-panel" id="obsiComplaints">
-      <summary><div><strong>Canadian banking complaints · OBSI</strong><span>Named financial institutions · Official external complaints source</span></div><span class="overview-expand">Expand ↓</span></summary>
-      <div class="overview-deepdive-content">
-        <section class="panel obsi-content">
-          <div class="panel-heading"><div><div class="eyebrow">OMBUDSMAN FOR BANKING SERVICES AND INVESTMENTS / CANADA</div><h2>Bank-level complaint intelligence</h2></div><span class="small">OBSI fiscal year: Nov 1–Oct 31</span></div>
-          <p class="supporting-disclaimer"><strong>FY2024–FY2025 named-bank records imported from OBSI's annual report; automated future-year extraction still being validated.</strong> OBSI publishes cases and outcomes by named banking firm in a Power BI Data Cube, and separately publishes anonymized consumer case summaries naming federally regulated banks. These are unresolved disputes escalated to OBSI, not all complaints made to a bank, and not established fraud or regulatory violations. Firm totals should not be interpreted as bank rankings or misconduct rates.</p>
-          <div class="world-reporting-toolbar">
-            <label for="obsiFirmSearch">Find institution <input id="obsiFirmSearch" type="search" placeholder="e.g. RBC, TD, Scotiabank…" aria-label="Filter OBSI source links by financial institution"></label>
-          </div>
-          <div id="obsiSourceLinks" class="world-reporting-rows" aria-live="polite"></div>
-          <div class="panel-heading"><div><div class="eyebrow">OBSI FISCAL-YEAR HISTORY / SECTOR-WIDE</div><h2>Published banking complaint trends</h2></div><span id="obsiHistoricStatus" class="small">Checking official banking history…</span></div>
-          <p class="supporting-disclaimer">These are OBSI banking-sector totals, not complaints attributed to individual banks. The 2025 expansion to all federally regulated banks creates a coverage break; do not treat it as purely organic complaint growth. FY2024 and FY2025 institution-by-institution records are published below from OBSI's annual report; earlier-year coverage is still being backfilled.</p>
-          <div class="panel-heading"><div><div class="eyebrow">OBSI PRIMARY SOURCE / BANK BY BANK</div><h2>Escalated complaints by named institution</h2></div><span id="obsiFirmStatus" class="small">Loading verified firm metrics…</span></div>
-          <p class="supporting-disclaimer">Actual firm-by-firm figures extracted from the OBSI 2024 and 2025 Annual Reports. Both years report complaints received and cases opened, but the available per-firm measures differ by year; missing values appear as unavailable, never zero. Firm names may identify subsidiaries and group entities. Do not add these figures to internal bank complaint totals or rank banks by raw volumes.</p>
-          <div class="world-reporting-toolbar">
-            <label for="obsiFirmYear">Fiscal year <select id="obsiFirmYear"><option value="">All published years</option></select></label>
-            <label for="obsiFirmName">Institution <input id="obsiFirmName" type="search" placeholder="Bank or federal credit union…" aria-label="Filter named OBSI institutions"></label>
-          </div>
-          <div id="obsiFirmRows" class="world-reporting-rows"><div class="empty">Loading OBSI named-institution case records…</div></div>
-          <div id="obsiHistoricalSeries" class="world-reporting-rows"><div class="empty">Loading published OBSI historical figures…</div></div>
-          <details class="cfpb-history"><summary>Historical OBSI official report documents <span id="obsiReportCount">Checking report catalog…</span></summary><div id="obsiReportLinks" class="world-reporting-rows"><div class="empty">Official report downloads pending…</div></div></details>
-          <p class="supporting-disclaimer"><strong>Historical scope:</strong> OBSI's Data Cube provides historical reporting from November 1, 2016, updated quarterly. Individual bank case summaries cover closed federally regulated bank cases from June 30, 2022. Scope and bank participation have changed over time, especially with the single banking external complaints body effective November 2024. Do not add OBSI cases to CAFC fraud reports or CFPB complaint counts.</p>
-        </section>
-      </div>
-    </details>
-    <details class="overview-deepdive cafc-open-data-panel" id="cafcOpenData">
-      <summary><div><strong>Canadian fraud reports · CAFC</strong><span id="cafcSummary">Official RCMP / CAFC dataset · Checking source…</span></div><span class="overview-expand">Expand ↓</span></summary>
-      <div class="overview-deepdive-content">
-        <section class="panel cafc-content">
-          <div class="panel-heading"><div><div class="eyebrow">CANADIAN ANTI-FRAUD CENTRE / OPEN GOVERNMENT</div><h2>Fraud reports, methods and reported losses</h2></div><span id="cafcHealth" class="small">Checking data availability…</span></div>
-          <p class="supporting-disclaimer">Official CAFC reporting data are <strong>self-reported allegations, not confirmed crimes or losses</strong>. This dataset currently covers 2021 through September 2025, with later publication delayed during a system transition. Only aggregate results are shown; small cells are suppressed. Province is a reporter/location field, not a verified offence location. CAFC reporting is not directly comparable with CFPB consumer financial complaints.</p>
-          <div id="cafcStats" class="cfpb-stats" aria-live="polite"></div>
-          <div class="world-reporting-toolbar">
-            <label for="cafcDimension">Analyze by <select id="cafcDimension"><option value="category">Fraud category</option><option value="province">Province / territory</option><option value="method">Solicitation method</option><option value="year">Year</option></select></label>
-            <label for="cafcYear">Year <select id="cafcYear"><option value="">All available years</option></select></label>
-            <label for="cafcSearch">Search <input id="cafcSearch" type="search" placeholder="Fraud type, province, method…" aria-label="Search CAFC aggregate categories"></label>
-          </div>
-          <div id="cafcRows" class="world-reporting-rows" aria-live="polite"><div class="empty">CAFC source collection not attempted yet.</div></div>
-          <div class="world-results-footer"><span id="cafcShown">No CAFC aggregates yet</span><a href="https://open.canada.ca/data/dataset/6a09c998-cddb-4a22-beff-4dca67ab892f" rel="noopener noreferrer" target="_blank">CAFC official dataset and definitions ↗</a></div>
-        </section>
-      </div>
-    </details>
-    <details class="overview-deepdive world-reporting-panel" id="worldReportingPanel" open>
-      <summary><div><strong>Worldwide fraud reporting</strong><span id="worldReportingSummary">Country-aware searches · Local languages · Unverified headlines</span></div><span class="overview-expand">Expand ↓</span></summary>
-      <div class="overview-deepdive-content">
-        <section class="panel world-reporting-card">
-          <div class="panel-heading"><div><div class="eyebrow">COUNTRY-SPECIFIC DISCOVERY / ORIGINAL LANGUAGE</div><h2>Explore international scam reports</h2></div><span class="small" id="worldReportingHealth">Loading country scan coverage...</span></div>
-          <div class="world-reporting-toolbar"><label for="worldNewsRegion">Region <select id="worldNewsRegion" aria-label="Browse international fraud news by region"><option value="">All regions</option><option value="africa">Africa</option><option value="southeast-asia">Southeast Asia</option><option value="south-asia">South Asia</option><option value="east-asia">East Asia</option></select></label><label for="worldNewsCountry">Market <select id="worldNewsCountry" aria-label="Browse international fraud reporting by country"><option value="">All countries</option></select></label><label for="worldNewsCategory">Topic <select id="worldNewsCategory" aria-label="Worldwide fraud topic"><option value="">All topics</option></select></label><label for="worldNewsQuery">Search <input id="worldNewsQuery" type="search" placeholder="Find headlines, banks, publishers..." aria-label="Search international headlines"></label></div>
-          <div id="worldReportingRows" class="world-reporting-rows" aria-live="polite"><div class="empty">Checking available public reporting...</div></div><div class="world-results-footer"><span id="worldNewsShown">No matching articles yet</span><button id="worldNewsMore" type="button">Load 50 more</button><button id="worldNewsAll" type="button">Show all matches</button></div>
-          <details class="world-coverage-audit" id="directCountryFeeds" open>
-            <summary><strong>Direct newspapers, regulators, central banks, police &amp; FIUs</strong><span id="directFeedsSummary">Checking connected original sources…</span></summary>
-            <p class="supporting-disclaimer">These are direct-source article and agency publication leads, independently of Google News. An agency mention is NOT a verified enforcement finding or a criminal conviction. Source-country metadata identifies the publisher's country, not the incident location.</p>
-            <div id="directFeedsHealth" class="world-coverage-audit-rows" aria-live="polite">Checking direct-source collection health...</div>
-            <div class="world-reporting-rows" id="directFeedRows" aria-live="polite"><div class="empty">Waiting for direct-source collection...</div></div>
-            <div class="world-results-footer"><span id="directFeedsShown"></span><button type="button" id="directFeedsMore">Load more original publications</button></div>
-          </details>
-          <details class="world-coverage-audit" id="worldCoverageAudit">
-            <summary><strong>Audit the countries with missing or empty news coverage</strong><span id="worldCoverageAuditSummary">Checking scan history…</span></summary>
-            <p class="supporting-disclaimer">No accepted news in one query is NOT proof that no financial crime or scam reporting exists. Check whether a market was scanned, when it was checked, and whether its longer-lookback recovery was attempted.</p>
-            <div id="worldCoverageAuditRows" class="world-coverage-audit-rows" aria-live="polite">Loading per-market source health...</div>
-            <div class="world-coverage-verified"><strong>Published reporting independently found in formerly empty markets</strong><p>These are manually checked source examples, not automatically indexed fraud incidents or enforcement findings.</p><div id="worldCoverageExamples"></div></div>
-          </details>
-          <details class="local-language-discoveries" id="localLanguageDiscovery">
-            <summary><strong>Additional original-language discoveries (location unconfirmed)</strong><span id="localLanguageSummary">Checking source languages…</span></summary>
-            <p class="supporting-disclaimer">These articles were returned by native-language fraud queries, but the headline does not establish the country. Search market is a discovery clue only. None are plotted as national incidents or added to jurisdiction counts.</p>
-            <div id="localLanguageRows" class="world-reporting-rows" aria-live="polite"><div class="empty">Checking local-language reporting…</div></div>
-            <div class="world-results-footer"><span id="localLanguageShown"></span><button type="button" id="localLanguageMore">Load 50 more</button></div>
-          </details>
-          <p class="supporting-disclaimer">Country labels identify the <strong>search market</strong>, not an incident location or a verified publisher jurisdiction. Records are unverified article discoveries; local-language headlines are retained as published. These feeds do not measure national fraud levels.</p>
-        </section>
-      </div>
-    </details>
-    <div class="explorer-intro"><div class="eyebrow">01 / WHAT'S HAPPENING?</div><h2>One story. All its reporting.</h2><p>Discover grouped public reporting; open a record to compare each original publisher's headline and source. These are provisional groupings, not independently verified single fraud incidents.</p></div>
-    <div class="panel">
-      <div class="panel-heading"><div><div class="eyebrow">GROUPED REPORTING / PRIMARY SOURCES</div><h2>Reporting event explorer</h2></div><span id="newsCount" class="small">Loading leads</span></div>
-      <div class="news-refreshline"><span id="newsFreshnessDetail">Latest imported articles</span><a href="https://github.com/khaled-agi/Signal-North/actions/workflows/pages.yml" target="_blank" rel="noopener">Run a new Google News scan in GitHub ↗</a></div><div class="notice"><strong>Headlines are discovery leads, not adjudicated facts.</strong> Mentions of an institution do not imply institutional wrongdoing, a confirmed loss, or a need for consulting services. Open the publication for its full context.</div>
-      <div class="news-hist-toolbar"><strong id="archiveCount">Historical news archive loading...</strong><span>Historical Google News discovery is incomplete. Use date filters to explore the available records.</span></div><div class="filters"><input id="newsSearch" type="search" placeholder="Find fraud headlines, publishers, typologies..."><select id="newsCategory"><option value="">All fraud types</option></select><select id="newsTheme" aria-label="Scam method"><option value="">All scam methods</option></select><select id="newsYear"><option value="">All years</option></select><select id="newsMonth"><option value="">All months</option></select><select id="newsBank"><option value="">All named banks</option></select><select id="newsGeo" aria-label="Reporting geographic relevance"><option value="">All geographic relevance</option><option value="canadian_location_or_reference">Canada clue in headline</option><option value="canada_linked_international">Canada-linked international</option><option value="international_context_explicit">International context</option><option value="geography_unresolved">Geography unresolved</option></select></div>
-      <div class="report-explorer-description">One entry per matched reporting group. Open any title to compare the original articles and variations. Reporting groups are not independently verified fraud incidents.</div>
-      <div id="newsRows" class="news-rows"><div class="empty">Loading news discoveries...</div></div><div class="news-load-footer"><span id="newsPageCount">Showing latest discovered stories</span><div class="archive-actions"><button id="newsMore" type="button">Load more articles ↓</button><button id="newsAll" type="button">Show every matching title</button></div></div>
-    </div>
-    <details class="overview-deepdive fraud-additional-stats"><summary><div><strong>National fraud statistics and limitations</strong><span>CAFC victim-reported losses, not institution losses</span></div><span class="overview-expand">Expand ↓</span></summary><div class="overview-deepdive-content">    <div class="panel">
-      <div class="panel-heading"><div><div class="eyebrow">FRAUD INTELLIGENCE / CANADA</div><h2>Reported fraud losses &amp; typologies</h2></div><span class="small">CAFC primary-source statistics</span></div>
-      <div class="notice"><strong>Sector figures are not bank losses.</strong> These are amounts reported by victims to the Canadian Anti-Fraud Centre, not losses incurred by a particular financial institution. Data is incomplete and can be revised.</div>
-      <div id="fraudNational" class="fraud-national"></div>
-    </div>
-</div></details>
-  </section>
-  <section id="losses" class="tab hidden">
-    <div class="panel"><div class="panel-heading"><div><div class="eyebrow">FINANCIAL IMPACT / VERIFIED SOURCES</div><h2>Annual institution penalties versus fraud losses</h2></div><div class="year-tools"><select id="lossEntityType" class="year-select" aria-label="Institution category"><option value="financial">Banks &amp; credit unions</option><option value="all">All regulated entities</option></select><select id="lossYear" class="year-select" aria-label="Publication year"></select></div></div>
-      <div class="notice"><strong>Three different measures must not be combined:</strong> customer fraud losses, bank-owned fraud losses, and regulatory AML/consumer protection fines. The table below summarizes <strong>published enforcement penalties</strong>, not each bank's fraud losses. Year reflects the regulator's publication date when the event date is unavailable.</div>
-      <div id="institutionLossRows" class="institution-losses"></div>
-    </div>
-    <div class="panel"><div class="panel-heading"><div><div class="eyebrow">DISCLOSURE COVERAGE</div><h2>Bank-reported annual fraud losses</h2></div></div>
-      <div id="disclosedLossRows" class="method"><p>Loading disclosure records...</p></div>
-    </div>
-  </section>
-  <section id="events" class="tab hidden">
-    <section class="panel regulator-publications-panel">
-      <div class="panel-heading"><div><div class="eyebrow">WORLDWIDE ENFORCEMENT / DIRECT OFFICIAL PUBLISHER LINKS</div><h2>International regulator publications</h2></div><span class="small" id="worldRegulatorHealth">Checking official publication discovery...</span></div>
-      <p class="world-enforcement-notice">These are announcements on recognized regulator websites identified for further review. <strong>They are not yet verified as final orders or fines.</strong> Official enforcement records with assessed legal status remain in the map's Enforcement layer. No announcement implies an institution committed fraud.</p>
-      <div class="world-reporting-toolbar"><label for="worldRegCountry">Country <select id="worldRegCountry" aria-label="Official regulator publication country"><option value="">All countries</option></select></label><label for="worldRegAgency">Agency <select id="worldRegAgency" aria-label="Agency publication filter"><option value="">All agencies</option></select></label><label for="worldRegQuery">Search <input id="worldRegQuery" type="search" placeholder="Find regulator publications..." aria-label="Search regulator publications"></label></div>
-      <div id="worldRegRows" class="world-reporting-rows" aria-live="polite"><div class="empty">Checking published notices...</div></div><div class="world-results-footer"><span id="worldRegShown">No matching publications yet</span><button id="worldRegMore" type="button">Load 50 more</button><button id="worldRegAll" type="button">Show all matches</button></div>
-      <p class="supporting-disclaimer">Country identifies the regulator's jurisdiction, not an alleged crime location. Date shown for newly discovered agency-site publications is when the news index first observed the URL, not necessarily the original decision or publication date.</p>
-    </section>
-    <div class="panel"><div class="panel-heading"><div><div class="eyebrow">CASE EXPLORER</div><h2>Events and enforcement</h2></div><span class="small" id="resultCount">0 records</span></div><div class="filters"><input id="search" type="search" placeholder="Search institution, category or notice..."><select id="sourceFilter"><option value="">All regulators</option></select><select id="provinceFilter"><option value="">All provinces</option></select><select id="statusFilter"><option value="">All legal statuses</option></select></div><div id="eventRows" class="events-list"></div></div>
-  </section>
-  <section id="clients" class="tab hidden">
-    <section class="panel client-panel">
-      <div class="panel-heading"><div><div class="eyebrow">CONSULTING WORKSPACE / LOCAL WATCHLIST</div><h2>Monitor clients and institutions</h2></div><button id="exportWatchlist" type="button" class="map-reset">↓ Export CSV</button></div>
-      <p class="client-explainer">Track banks you advise or want to research. The watchlist links to published penalties, reported customer incidents, and unverified news mentions. A mention never proves wrongdoing or demand for services.</p>
-      <div class="client-builder"><input id="clientName" list="clientSuggestions" autocomplete="off" placeholder="Add a bank, credit union or institution" aria-label="Institution name"><datalist id="clientSuggestions"></datalist><button type="button" id="clientAdd">+ Track institution</button></div>
-      <div class="local-note">Saved only in this browser on this device. Not shared or synchronized to GitHub or Replit.</div>
-      <div id="clientWatchlist" class="client-watchlist"><div class="empty">No tracked institutions yet.</div></div>
-    </section>
-  </section>
-  <section id="connections" class="tab hidden">
-<details class="connections-crossborder"><summary>Cross-border enforcement patterns <span>Open the evidence links ▾</span></summary>    <section class="panel global-pattern-panel"><div class="panel-heading"><div><div class="eyebrow">03 / CONNECT THE PATTERN</div><h2>Cross-border enforcement themes</h2></div><span class="small" id="globalPatternStatus">Loading sources...</span></div><p class="global-pattern-note">Comparable legal topics across jurisdictions, not claims that the same crimes occurred in each country. Select a theme to filter the main map and evidence list.</p><div id="globalPatterns" class="global-patterns"><div class="empty">Checking documented enforcement themes...</div></div><div class="crossborder-heading"><strong>Organizations appearing across regulatory jurisdictions</strong><span>Explicit source-linked references; corporate entities and individual cases remain distinct</span></div><div id="globalOrgThreads" class="global-org-threads"><div class="empty">Checking Canadian and global regulatory notices...</div></div></section>
-</details>
+ <!-- SOURCES -->
+ <div class="view" id="v-sources" hidden>
+  <div class="wrap hero">
+   <div class="kicker">Sources &amp; methods</div>
+   <h1 class="h1s">How Signal North works, and what it can’t tell you.</h1>
+   <div class="two">
+    <div class="prose" id="sMethod"></div>
+    <div><h3 class="h3s">Data freshness</h3><ul class="list" id="sFresh"></ul></div>
+   </div>
+  </div>
+  <section><div class="wrap">
+   <div class="kicker">Official sources</div><h2>Where the data comes from</h2>
+   <div class="tablewrap"><table class="board" id="sTable"></table></div>
+  </div></section>
+  <section><div class="wrap">
+   <div class="kicker">Research library</div><h2>Reports worth citing</h2>
+   <div id="sLib" class="grid2"></div>
+  </div></section>
+  <section><div class="wrap two">
+   <div><div class="kicker">Contribute</div><h2>Help improve it</h2>
+    <p>Suggest a public source or a correction. Contributions are reviewed before anything is published. These routes need a GitHub account and are not anonymous; don’t share personal or confidential information.</p>
+    <p><a class="pill dark" href="https://github.com/khaled-agi/Signal-North/issues/new?template=public-source.yml" target="_blank" rel="noopener">Suggest a source ↗</a> <a class="pill" href="https://github.com/khaled-agi/Signal-North/issues/new?template=correction.yml" target="_blank" rel="noopener">Suggest a correction ↗</a></p>
+   </div>
+   <div><div class="kicker">Everything else</div><h2>The full research workspace</h2>
+    <p>The original detailed views are still available: the evidence map, story grouping, US consumer complaints, OBSI complaint data, review queue and personal research notes.</p>
+    <p><a class="pill" href="./classic/">Open the full workspace →</a></p>
+   </div>
+  </div></section>
+ </div>
+</main>
 
-    <section class="panel connections-shell">
-      <div class="panel-heading"><div><div class="eyebrow">CROSS-SOURCE INTELLIGENCE / INSTITUTION LEVEL</div><h2>Connect the evidence</h2></div><span class="small" id="connectionUpdated">Loading intelligence graph...</span></div>
-      <div class="notice"><strong>Three evidence levels, never conflated:</strong> published regulator decisions, source-reviewed reports involving a customer or institution, and preliminary headline-only mentions. Shared topics are research leads, not proof of causation or institutional wrongdoing.</div>
-      <div class="connection-picker"><input id="connectSearch" type="search" placeholder="Find a bank or credit union..." aria-label="Search institutions"><select id="connectInstitution" aria-label="Choose institution"><option value="">Choose an institution</option></select><button id="connectTrack" type="button" disabled>+ Add to watchlist</button><button id="connectMap" type="button" disabled>View on map</button><button id="connectExport" type="button" disabled>Export research brief ↓</button></div>
-      <div id="connectContent"><div class="empty">Select an institution to see its evidence timeline and potential investigation topics.</div></div>
-    </section>
-    <section class="panel">
-      <div class="panel-heading"><div><div class="eyebrow">ANALYST INBOX / TRIAGE</div><h2>Stories worth verifying</h2></div><span id="reviewCount" class="small">Checking priority queue...</span></div>
-      <div class="notice">This queue is prioritized for research based on headline clues (named bank, victim wording, quoted amount or police source). <strong>Priority is not a fraud-risk score and is not evidence of guilt.</strong></div>
-      <div class="connection-picker"><select id="reviewType" aria-label="Review queue filter"><option value="all">All leads</option><option value="bank">Named bank</option><option value="amount">Quoted amount</option><option value="victim">Possible victim story</option></select><select id="reviewState" aria-label="Analyst review status"><option value="all">All review states</option><option value="New">New</option><option value="In review">In review</option><option value="Documented">Documented</option><option value="Dismissed">Dismissed</option></select><input id="reviewSearch" placeholder="Search review leads..." type="search" aria-label="Search review leads"><button id="reviewExport" type="button">Export review notes ↓</button></div><p class="connection-review-note">Review statuses and notes are saved only in your browser. “Documented” means you examined the story; it does not convert a headline into an independently verified case.</p>
-      <div id="reviewRows" class="review-inbox"><div class="empty">Loading evidence review queue...</div></div>
-    </section>
-  </section>
-  <section id="institutions" class="tab hidden">
-    <section class="panel" id="usInstitutionExplorer">
-      <div class="panel-heading">
-        <div><div class="eyebrow">UNITED STATES / OFFICIAL INSTITUTION INTELLIGENCE</div><h2>U.S. bank and credit union registry · lifecycle signals</h2></div>
-        <span class="small" id="usFdicStatus">Checking published source snapshots…</span>
-      </div>
-      <p class="supporting-disclaimer"><strong>Identity is not an allegation.</strong> FDIC and NCUA registries identify U.S. insured banks and credit unions by separate federal certificate/charter identifiers. Historical failures and FDIC-assisted resolutions are separate institution lifecycle signals; they are not fraud, AML enforcement or customer complaint counts. Canadian institutions are not merged with U.S. banks on name alone.</p>
-      <div class="world-reporting-toolbar">
-        <label for="usFdicDataset">Source <select id="usFdicDataset"><option value="institutions">Active insured banks</option><option value="failures">Historical bank failures / assistance</option><option value="ncua">NCUA federally insured credit unions</option></select></label>
-        <label for="usFdicSearch">Institution <input id="usFdicSearch" type="search" placeholder="Name, state, FDIC certificate…" aria-label="Search U.S. insured institutions"></label>
-      </div>
-      <div id="usFdicRows" class="world-reporting-rows" aria-live="polite"><div class="empty">Loading official FDIC data…</div></div>
-      <p class="supporting-disclaimer" id="usFdicHealth">Each source reports its last successful collection. Unavailable feeds never mean zero institutions.</p>
-    </section>
-    <div class="panel"><div class="panel-heading"><div><div class="eyebrow">ORGANIZATION RESEARCH</div><h2>Institution radar</h2></div></div><div class="notice"><strong>Institutional involvement does not mean institutional fraud.</strong> Records here are published enforcement notices; a count of records does not measure culpability or actual demand for consulting services.</div><div id="institutionRows"></div></div>
-  </section>
-  <section id="sources" class="tab hidden">
-    <section class="panel" id="primaryRegulatorySignals">
-      <div class="panel-heading"><div><div class="eyebrow">ORIGINAL REGULATOR RECORDS / MULTI-SOURCE</div><h2>Enforcement, sanctions and SEC court notices</h2></div><span class="small" id="primarySignalsStatus">Checking original-source datasets…</span></div>
-      <p class="supporting-disclaimer">Sources have different meanings: OCC actions describe institution or individual regulatory proceedings; OFAC and UK FCDO entities are sanctions-list designations, not automatically banks; SEC litigation announcements may include allegations and should not be treated as final judgments. No name-only automatic linkage or fraud culpability inference.</p>
-      <div class="world-reporting-toolbar">
-        <label for="primarySignalType">Source <select id="primarySignalType"><option value="occ">OCC enforcement actions</option><option value="ofac">OFAC sanctions entities</option><option value="uk">UK FCDO sanctions entities</option><option value="sec">SEC litigation publications</option></select></label>
-        <label for="primarySignalSearch">Search original records <input id="primarySignalSearch" type="search" placeholder="Institution, program, subject matter…" aria-label="Search original regulator records"></label>
-      </div>
-      <div id="primarySignalRows" class="world-reporting-rows" aria-live="polite"><div class="empty">Loading official datasets…</div></div>
-      <p class="supporting-disclaimer" id="primarySignalHealth">Each collector reports success or failure independently; unavailable feeds never imply zero enforcement or designations.</p>
-    </section>
-    <section class="panel" id="usAgencySignalHub">
-      <div class="panel-heading"><div><div class="eyebrow">UNITED STATES / MULTI-AGENCY PUBLIC SOURCE FEEDS</div><h2>Official enforcement and closure publications</h2></div><span class="small" id="usAgencySignalStatus">Checking live agency sources…</span></div>
-      <p class="supporting-disclaimer">These are regulator-issued publication links collected from the Federal Reserve, OCC, and NCUA. <strong>Publication is not a final enforcement judgment.</strong> Notices may concern an individual or an institution; closure notices concern bank or credit-union lifecycle events. No institution wrongdoing is inferred by the collector.</p>
-      <div class="world-reporting-toolbar"><label for="usSignalAgency">Regulator <select id="usSignalAgency"><option value="">All official sources</option><option value="Federal Reserve">Federal Reserve</option><option value="OCC">OCC</option><option value="NCUA">NCUA</option></select></label><label for="usSignalSearch">Search <input id="usSignalSearch" type="search" placeholder="Agency statement, topic, institution…" aria-label="Search official US regulatory publications"></label></div>
-      <div id="usSignalRows" class="world-reporting-rows" aria-live="polite"><div class="empty">Loading regulator publications…</div></div>
-      <p class="supporting-disclaimer" id="usAgencySignalHealth">Source statuses will appear after collection.</p>
-    </section>
-
-    <div class="panel"><div class="panel-heading"><div><div class="eyebrow">COLLECTION HEALTH</div><h2>Source monitoring</h2></div></div><div class="notice">Collectors run on a GitHub Actions schedule. The page displays the latest committed snapshot. Refresh snapshot reloads it; a new collection requires GitHub Actions or the next scheduled scan. Google News items are unverified research leads.</div><div id="sourceRows"></div><div id="externalSourceHealth" aria-label="Additional source scan status"></div></div>
-    <div class="panel"><div class="panel-heading"><div><div class="eyebrow">ADDITIONAL CANADIAN SOURCES</div><h2>Expansion priorities</h2></div></div><div id="sourceCatalog" class="source-catalog"></div></div>
-    <div class="panel"><div class="panel-heading"><div><div class="eyebrow">RESEARCH METHOD</div><h2>What the data can and cannot tell you</h2></div></div><div class="method"><p><strong>Sources.</strong> FINTRAC public administrative monetary penalties and FCAC published proceedings. Records are source-linked and subject to the limitations of the originating regulator.</p><p><strong>Identity.</strong> Institutions are grouped by the explicitly named entity; subsidiaries and parents are not automatically merged.</p><p><strong>Geography.</strong> Only explicitly supported institution-location clauses get map markers. Missing locations remain in the list, not assigned to an inferred headquarters.</p><p><strong>Enforcement status.</strong> Imposed, paid, and appealed are distinguished. This dashboard does not publish unverified accusations from general news automatically.</p><p><strong>Coverage.</strong> Regulators can revise or remove notices. Parser changes and access failures can also result in incomplete or stale coverage. Missing records do not imply clean compliance.</p><p><strong>Consulting application.</strong> A publicly documented event may indicate a topic worth researching; it never establishes that a firm currently needs outside consultants.</p></div></div>
-  </section>
-  <footer>Signal North · Public-source research only · <a href="https://github.com/khaled-agi/Signal-North">Source code</a> · All dates and amounts originate from referenced publications.</footer>
-  </main>
-</div>
-</div>
-<div id="overlay" class="overlay hidden"><div class="drawer"><button id="close" class="close" aria-label="Close panel">×</button><div id="drawerBody"></div></div></div>
-<script src="./geography.js?v=__BUILD_SHA__" defer></script>
-<script src="./app.js?v=__BUILD_SHA__" defer></script>
-<script src="./map_upgrade.js?v=__BUILD_SHA__" defer></script>
-<script src="./supporting_intelligence.js?v=__BUILD_SHA__" defer></script>
-<script src="./community_signals.js?v=__BUILD_SHA__" defer></script>
-<script src="./intel.js?v=__BUILD_SHA__" defer></script>
-<script src="./workspace.js?v=__BUILD_SHA__" defer></script>
-<script src="./connections.js?v=__BUILD_SHA__" defer></script>
-<script src="./research.js?v=__BUILD_SHA__" defer></script>
-<script src="./network.js?v=__BUILD_SHA__" defer></script>
-<script src="./global.js?v=__BUILD_SHA__" defer></script>
-<script src="./cfpb.js?v=__BUILD_SHA__" defer></script>
-<script src="./cafc.js?v=__BUILD_SHA__" defer></script>
-<script src="./obsi.js?v=__BUILD_SHA__" defer></script>
-<script src="./obsi_history.js?v=__BUILD_SHA__" defer></script>
-<script src="./obsi_firms.js?v=__BUILD_SHA__" defer></script>
-<script src="./bank_disclosures.js?v=__BUILD_SHA__" defer></script>
-<script src="./canadian_sources.js?v=__BUILD_SHA__" defer></script>
-<script src="./canadian_provincial.js?v=__BUILD_SHA__" defer></script>
-<script src="./ciro_sector.js?v=__BUILD_SHA__" defer></script>
-<script src="./ciro_named.js?v=__BUILD_SHA__" defer></script>
-<script src="./canadian_verified_enforcement.js?v=__BUILD_SHA__" defer></script>
-<script src="./fintrac_official.js?v=__BUILD_SHA__" defer></script>
-<script src="./canadian_regulatory_leads.js?v=__BUILD_SHA__" defer></script>
-<script src="./osfi_register.js?v=__BUILD_SHA__" defer></script>
-<script src="./us_fdic.js?v=__BUILD_SHA__" defer></script>
-<script src="./us_regulatory_signals.js?v=__BUILD_SHA__" defer></script>
-<script src="./primary_regulatory_signals.js?v=__BUILD_SHA__" defer></script>
-<script src="./reviewed.js?v=__BUILD_SHA__" defer></script>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" async crossorigin="" onload="window.dispatchEvent(new Event('signalnorth:mapready'))"></script>
-</body></html>
+<footer><div class="wrap">
+ <span>Signal North · public, source-linked research. Not legal advice; a mention is not a finding of wrongdoing.</span>
+ <span><a href="https://github.com/khaled-agi/Signal-North">Code</a> · <a href="https://khaled-agi.github.io/">Built by Khaled Abughoush</a></span>
+</div></footer>
+<div class="tip" id="tip" role="tooltip"></div>
+<script src="./sn.js?v=__BUILD_SHA__"></script>
+</body>
+</html>

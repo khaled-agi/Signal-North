@@ -56,14 +56,14 @@
  }
  async function boot(){
   try{
-   const res=await fetch("./data/institution_intelligence.json?t="+Date.now(),{cache:"no-store"});
+   const res=await fetch("../data/institution_intelligence.json?t="+Date.now(),{cache:"no-store"});
    if(!res.ok)throw Error("Graph not published yet");
    const d=await res.json();graph=d.institutions||[];
   }catch(e){
    console.warn("Source-linked graph unavailable, using legacy source snapshot",e);
    try{
     const files=["events.json","incidents.json","article_index.json"];
-    const results=await Promise.all(files.map(async file=>{const res=await fetch("./data/"+file+"?t="+Date.now());return res.ok?res.json():{}}));
+    const results=await Promise.all(files.map(async file=>{const res=await fetch("../data/"+file+"?t="+Date.now());return res.ok?res.json():{}}));
     records=results[0].events||[];cases=results[1].incidents||[];leads=results[2].articles||[];
    }catch(err){console.warn("Source snapshot unavailable",err)}
   }

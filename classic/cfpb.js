@@ -106,7 +106,7 @@
   if(!$("cfpbComplaints"))return;
   const paths=["cfpb_complaints.json","cfpb_complaints_status.json","cfpb_monthly_history.json","cfpb_monthly_history_status.json"];
   const results=await Promise.allSettled(paths.map(async file=>{
-   const resp=await fetch("./data/"+file+"?v="+Date.now(),{cache:"no-store"});
+   const resp=await fetch("../data/"+file+"?v="+Date.now(),{cache:"no-store"});
    if(!resp.ok)throw new Error(file+" HTTP "+resp.status);
    return resp.json();
   }));

@@ -26,7 +26,7 @@
  }
  async function boot(){
   try{
-   const r=await fetch("./data/research_library.json?v="+Date.now(),{cache:"no-store"});
+   const r=await fetch("../data/research_library.json?v="+Date.now(),{cache:"no-store"});
    if(!r.ok)throw Error("HTTP "+r.status);
    const d=await r.json();
    all=d.reports||[];losses=d.victim_loss_series||[];

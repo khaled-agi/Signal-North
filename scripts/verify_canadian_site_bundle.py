@@ -5,9 +5,12 @@ import json
 import re
 
 root = Path("_site")
-page = (root / "index.html").read_text(encoding="utf-8")
-scripts = re.findall(r'<script[^>]+src="\./([^"?]+)', page)
-missing = [src for src in scripts if not (root / src).is_file()]
+scripts, missing = [], []
+for base in (root, root / "classic"):
+    page = (base / "index.html").read_text(encoding="utf-8")
+    found = re.findall(r'<(?:script[^>]+src|link[^>]+href)="\./([^"?]+)', page)
+    scripts += found
+    missing += [str((base / src).relative_to(root)) for src in found if not (base / src).is_file()]
 required = [
     "data/bank_complaint_disclosures.json",
     "data/canadian_source_registry.json",
@@ -16,6 +19,8 @@ required = [
     "data/cafc_source_status.json",
     "data/obsi_annual_banking.json",
     "data/obsi_firm_complaints.json",
+    "data/insights.json",
+    "data/enforcement_unified.json",
 ]
 missing += [p for p in required if not (root / p).is_file()]
 if missing:

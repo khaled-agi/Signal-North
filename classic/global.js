@@ -285,7 +285,7 @@
  async function load(){
   const paths=["world_jurisdictions.json","global_enforcement.json","global_source_status.json","events.json","world_reporting.json","world_reporting_status.json","global_regulator_publications.json","global_regulator_publications_status.json","world_local_unattributed.json","world_coverage_counterexamples.json","direct_country_sources.json","direct_country_source_status.json","direct_country_source_catalog.json"];
   const results=await Promise.allSettled(paths.map(async x=>{
-    const r=await fetch("./data/"+x+"?ts="+Date.now(),{cache:"no-store"});
+    const r=await fetch("../data/"+x+"?ts="+Date.now(),{cache:"no-store"});
     if(!r.ok)throw Error(x+": "+r.status);
     return r.json();
   }));

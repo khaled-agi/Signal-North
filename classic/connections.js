@@ -221,7 +221,7 @@
  async function boot(){
   try{
    const urls=["institution_intelligence.json","review_queue.json"];
-   const results=await Promise.all(urls.map(async x=>{const r=await fetch("./data/"+x+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error(x+": HTTP "+r.status);return r.json()}));
+   const results=await Promise.all(urls.map(async x=>{const r=await fetch("../data/"+x+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error(x+": HTTP "+r.status);return r.json()}));
    state.institutions=results[0].institutions||[];state.queue=results[1].items||[];
    el("connectionUpdated").textContent="Updated "+date(results[0].generated_at)+" · "+state.institutions.length+" linked entities";
    render();

@@ -134,7 +134,7 @@
  async function boot(){
   const promises=await Promise.allSettled(
     ["reviewed_events.json","event_review_candidates.json"].map(async file=>{
-      const r=await fetch("./data/"+file+"?v="+Date.now(),{cache:"no-store"});
+      const r=await fetch("../data/"+file+"?v="+Date.now(),{cache:"no-store"});
       if(!r.ok)throw Error(file+": HTTP "+r.status);
       return r.json();
     }));

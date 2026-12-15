@@ -7,6 +7,8 @@ on:
       - '*.js'
       - 'index.html'
       - '*.css'
+      - 'classic/**'
+      - 'scripts/build_insights.py'
       - 'scripts/build_intelligence_graph.py'
       - 'scripts/build_article_index.py'
       - 'scripts/build_story_groups.py'
@@ -43,6 +45,9 @@ jobs:
           python scripts/build_reviewed_events.py
           python scripts/build_intelligence_graph.py
           python scripts/build_theme_trends.py
+          python scripts/build_insights.py
           python -m unittest discover -s tests -p 'test_logic.py'
       - name: Test actual rendered dashboard
-        run: python tests/smoke_site.py
+        run: |
+          python tests/smoke_site.py
+          python tests/smoke_brief.py

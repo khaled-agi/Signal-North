@@ -5,9 +5,9 @@
  if (!out) return;
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const urls={
-  institutions:"./data/us_fdic_institutions.json",
-  failures:"./data/us_fdic_failures.json",
-  ncua:"./data/us_ncua_credit_unions.json",
+  institutions:"../data/us_fdic_institutions.json",
+  failures:"../data/us_fdic_failures.json",
+  ncua:"../data/us_ncua_credit_unions.json",
  };
  const state={snapshots:{},health:null};
  function render(){
@@ -38,12 +38,12 @@
    .then(d=>{if(!Array.isArray(d.records)||d.records.length<2500)throw Error("Invalid FDIC snapshot");state.snapshots[dataset]=d;render()})
    .catch(()=>{if(dataset===el("usFdicDataset").value)render()});
  }
- fetch("./data/us_fdic_source_health.json?v="+Date.now(),{cache:"no-store"})
+ fetch("../data/us_fdic_source_health.json?v="+Date.now(),{cache:"no-store"})
   .then(r=>{if(!r.ok)throw Error("No collector health");return r.json()})
   .then(d=>{state.health=d;el("usFdicHealth").textContent=Object.entries(d.sources||{})
    .map(([k,v])=>k+": "+v.status+" · "+(v.last_success||v.last_attempt||"not collected")).join(" | ")})
   .catch(()=>{el("usFdicHealth").textContent="FDIC source health has not yet been published.";});
- fetch("./data/us_ncua_source_health.json?v="+Date.now(),{cache:"no-store"})
+ fetch("../data/us_ncua_source_health.json?v="+Date.now(),{cache:"no-store"})
   .then(r=>{if(!r.ok)throw Error("NCUA health missing");return r.json()})
   .then(d=>{el("usFdicHealth").textContent+=" | NCUA "+d.status+" · "+(d.last_success||d.last_attempt||"unverified")})
   .catch(()=>{el("usFdicHealth").textContent+=" | NCUA health not yet available";});

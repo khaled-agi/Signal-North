@@ -2,7 +2,7 @@
 (() => {
  const el=id=>document.getElementById(id),root=el("obsiFirmRows");if(!root)return;
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- fetch("./data/obsi_firm_complaints.json?v="+Date.now(),{cache:"no-store"})
+ fetch("../data/obsi_firm_complaints.json?v="+Date.now(),{cache:"no-store"})
   .then(r=>{if(!r.ok)throw Error("no published institution data");return r.json()})
   .then(d=>{
    const rows=d.records||[];

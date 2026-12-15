@@ -1,7 +1,7 @@
 "use strict";
 (()=>{const el=id=>document.getElementById(id),target=el("osfiInstitutionRows");if(!target)return;
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-fetch("./data/osfi_institutions.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("No collected register");return r.json()}).then(d=>{
+fetch("../data/osfi_institutions.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("No collected register");return r.json()}).then(d=>{
 if(!Array.isArray(d.records)||d.records.length<20)throw Error("No validated register");
 const cols=d.source_columns||[];
 const nameCol=cols.find(k=>/institution.*name|name.*institution|legal.*name|^name$|entity.*name/i.test(k))||cols.find(k=>/name/i.test(k));

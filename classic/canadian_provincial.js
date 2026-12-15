@@ -18,7 +18,7 @@
    '<p class="supporting-disclaimer">Showing up to 80 matching rows. Public data are not proof of wrongdoing.</p>';
  }
  for(const [name,file] of Object.entries(files)){
-  fetch("./data/"+file+"?v="+Date.now(),{cache:"no-store"})
+  fetch("../data/"+file+"?v="+Date.now(),{cache:"no-store"})
    .then(r=>{if(!r.ok)throw Error("No source snapshot");return r.json()})
    .then(d=>{if(!Array.isArray(d.records)||d.records.length===0)throw Error("Empty");datasets[name]=d;if(type.value===name)render();})
    .catch(()=>{health[name]="unavailable";if(type.value===name)render();});

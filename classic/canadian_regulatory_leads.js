@@ -1,7 +1,7 @@
 "use strict";
 (()=>{const get=id=>document.getElementById(id),out=get("canRegRows");if(!out)return;
 const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-fetch("./data/canadian_regulatory_leads.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("No published snapshot");return r.json()}).then(d=>{
+fetch("../data/canadian_regulatory_leads.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("No published snapshot");return r.json()}).then(d=>{
 const a=Array.isArray(d.leads)?d.leads:[],health=d.sources||{},picker=get("canRegAgency");
 picker.innerHTML='<option value="">All collected agencies</option>'+[...new Set(a.map(x=>x.agency))].sort().map(x=>'<option>'+esc(x)+'</option>').join("");
 const ok=Object.values(health).filter(x=>x.status==="success").length;

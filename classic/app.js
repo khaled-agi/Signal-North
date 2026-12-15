@@ -415,8 +415,8 @@ function institutionDetail(name){
 async function load(){
  try{
   const [a,b]=await Promise.all([
-   fetch("./data/events.json?ts="+Date.now(),{cache:"no-store"}),
-   fetch("./data/status.json?ts="+Date.now(),{cache:"no-store"})
+   fetch("../data/events.json?ts="+Date.now(),{cache:"no-store"}),
+   fetch("../data/status.json?ts="+Date.now(),{cache:"no-store"})
   ]);
   if(!a.ok||!b.ok)throw new Error("Source snapshot not yet available ("+a.status+", "+b.status+")");
   const events=await a.json();state.events=Array.isArray(events)?events:(events.events||[]);

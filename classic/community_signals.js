@@ -45,7 +45,7 @@
   async function load(){
     const names=["community_signals.json","community_status.json"];
     const data=await Promise.allSettled(names.map(async name=>{
-      const r=await fetch("./data/"+name+"?v="+Date.now(),{cache:"no-store"});
+      const r=await fetch("../data/"+name+"?v="+Date.now(),{cache:"no-store"});
       if(!r.ok)throw new Error(name+" returned "+r.status);
       return r.json();
     }));

@@ -57,7 +57,7 @@
  selector.addEventListener("change",render);
  query.addEventListener("input",render);
  for(const [kind,path] of Object.entries(FILES)){
-   fetch("./data/"+path+"?v="+Date.now(),{cache:"no-store"})
+   fetch("../data/"+path+"?v="+Date.now(),{cache:"no-store"})
      .then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()})
      .then(d=>{if(!Array.isArray(d.records)||!d.records.length)throw Error("Missing parsed records");data[kind]=d;if(selector.value===kind)render()})
      .catch(()=>{status[kind]="unavailable";if(selector.value===kind)render()});
@@ -65,7 +65,7 @@
  const healthPaths=[
   ["OCC","us_occ_enforcement_health.json"],["OFAC","us_ofac_source_health.json"],["UK FCDO","uk_sanctions_source_health.json"],["SEC","us_sec_source_health.json"],
  ];
- Promise.all(healthPaths.map(([name,path])=>fetch("./data/"+path+"?v="+Date.now(),{cache:"no-store"})
+ Promise.all(healthPaths.map(([name,path])=>fetch("../data/"+path+"?v="+Date.now(),{cache:"no-store"})
    .then(r=>{if(!r.ok)throw Error("not published");return r.json()})
    .then(d=>name+": "+(d.status||"pending")+" · "+(d.last_success||d.updated_at||d.checked_at||"unknown"))
    .catch(()=>name+": no health report")))

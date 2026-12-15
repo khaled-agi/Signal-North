@@ -47,7 +47,7 @@
   if(!el("cafcOpenData"))return;
   const paths=["cafc_aggregates.json","cafc_source_status.json"];
   const results=await Promise.allSettled(paths.map(async file=>{
-   const response=await fetch("./data/"+file+"?v="+Date.now(),{cache:"no-store"});
+   const response=await fetch("../data/"+file+"?v="+Date.now(),{cache:"no-store"});
    if(!response.ok)throw new Error(file+" HTTP "+response.status);
    return response.json();
   }));

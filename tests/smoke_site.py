@@ -21,7 +21,7 @@ server = http.server.ThreadingHTTPServer(
 )
 thread = threading.Thread(target=server.serve_forever, daemon=True)
 thread.start()
-url = f"http://127.0.0.1:{server.server_port}/"
+url = f"http://127.0.0.1:{server.server_port}/classic/"
 
 try:
     with sync_playwright() as p:

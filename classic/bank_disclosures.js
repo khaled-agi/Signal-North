@@ -2,7 +2,7 @@
 (() => {
 const el=id=>document.getElementById(id), safe=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 if(!el("bankDisclosureRows"))return;
-fetch("./data/bank_complaint_disclosures.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(payload=>{
+fetch("../data/bank_complaint_disclosures.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(payload=>{
 const rows=payload.records||[],picker=el("bankDisclosureFilter");
 picker.innerHTML='<option value="">All available banks</option>'+rows.map(x=>x.institution).filter((x,i,a)=>a.indexOf(x)===i).sort().map(x=>'<option value="'+safe(x)+'">'+safe(x)+'</option>').join("");
 function render(){const filter=picker.value,items=rows.filter(x=>!filter||x.institution===filter);

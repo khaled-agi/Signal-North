@@ -4,7 +4,7 @@ import os
 import sys
 from playwright.sync_api import sync_playwright
 
-TARGET = os.environ.get("SIGNAL_NORTH_URL", "https://khaled-agi.github.io/Signal-North/")
+TARGET = os.environ.get("SIGNAL_NORTH_URL", "https://khaled-agi.github.io/Signal-North/classic/")
 with sync_playwright() as p:
     browser_type = p.webkit if os.environ.get("BROWSER_ENGINE") == "webkit" else p.chromium
     browser = browser_type.launch(headless=True, args=["--no-sandbox"] if browser_type.name == "chromium" else [])
