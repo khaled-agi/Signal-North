@@ -1,5 +1,5 @@
 {
-  "last_completed_at": "2026-12-15T00:55:47+00:00",
+  "last_completed_at": "2026-12-15T02:24:55+00:00",
   "regulators_configured": 30,
   "regulators_attempted": 30,
   "countries_with_publication_leads": 0,
@@ -152,7 +152,7 @@
     "US:CFPB": {
       "status": "error",
       "error_type": "HTTPError",
-      "checked_at": "2026-12-12T10:28:49+00:00",
+      "checked_at": "2026-12-15T02:24:37+00:00",
       "source_domain": "consumerfinance.gov",
       "country_code": "US",
       "regulator": "CFPB"
@@ -160,7 +160,7 @@
     "US:Federal Reserve": {
       "status": "error",
       "error_type": "HTTPError",
-      "checked_at": "2026-12-12T10:28:49+00:00",
+      "checked_at": "2026-12-15T02:24:36+00:00",
       "source_domain": "federalreserve.gov",
       "country_code": "US",
       "regulator": "Federal Reserve"
@@ -168,15 +168,15 @@
     "US:SEC": {
       "status": "error",
       "error_type": "HTTPError",
-      "checked_at": "2026-12-12T10:28:49+00:00",
+      "checked_at": "2026-12-15T02:24:37+00:00",
       "source_domain": "sec.gov",
       "country_code": "US",
       "regulator": "SEC"
     },
     "US:OFAC": {
-      "status": "error",
-      "error_type": "HTTPError",
-      "checked_at": "2026-12-12T10:28:56+00:00",
+      "status": "empty",
+      "accepted": 0,
+      "checked_at": "2026-12-15T02:24:55+00:00",
       "source_domain": "ofac.treasury.gov",
       "country_code": "US",
       "regulator": "OFAC"
@@ -184,7 +184,7 @@
     "BR:Banco Central do Brasil": {
       "status": "error",
       "error_type": "HTTPError",
-      "checked_at": "2026-12-12T10:28:56+00:00",
+      "checked_at": "2026-12-15T02:24:49+00:00",
       "source_domain": "bcb.gov.br",
       "country_code": "BR",
       "regulator": "Banco Central do Brasil"
@@ -192,7 +192,7 @@
     "BR:CVM": {
       "status": "error",
       "error_type": "HTTPError",
-      "checked_at": "2026-12-12T10:28:56+00:00",
+      "checked_at": "2026-12-15T02:24:48+00:00",
       "source_domain": "gov.br",
       "country_code": "BR",
       "regulator": "CVM"
