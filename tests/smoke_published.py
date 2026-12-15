@@ -10,6 +10,8 @@ with sync_playwright() as p:
     browser = browser_type.launch(headless=True, args=["--no-sandbox"] if browser_type.name == "chromium" else [])
     page = browser.new_page()
     failures, responses = [], []
+    missing = []
+    page.on("response", lambda r: missing.append(f"{r.status} {r.url}") if r.status >= 400 else None)
     page.on("pageerror", lambda err: failures.append("JS: " + str(err)))
     page.on("console", lambda msg: failures.append("CONSOLE: " + msg.text) if msg.type == "error" else None)
     page.on("response", lambda r: responses.append({
@@ -40,7 +42,7 @@ with sync_playwright() as p:
             print("WARNING: Map tiles did not visibly load in this test browser.")
         print("Browser app.js resource:", page.evaluate("""() => Array.from(document.scripts).map(x => x.src)"""))
         if page.locator(".metric").count() != 4 or failures:
-            print("FAIL: metrics =", page.locator(".metric").count(), "errors =", failures)
+            print("FAIL: metrics =", page.locator(".metric").count(), "errors =", failures, "missing =", missing)
             sys.exit(1)
         print("PUBLIC SITE SMOKE TEST: PASS")
     finally:
