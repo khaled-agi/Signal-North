@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T06:43:36+00:00",
+  "generated_at": "2026-12-15T00:58:20+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 98,
     "reviewed_incidents": 6,
-    "unverified_report_groups": 3508,
+    "unverified_report_groups": 3511,
     "osfi_institution_rows": 345,
     "fintrac_index_notices": 90,
     "bank_disclosure_records": 15,
@@ -19,7 +19,7 @@
     "us_occ_enforcement_actions": 2311,
     "us_ofac_sdn_entity_designations": 0,
     "us_sec_litigation_publications": 0,
-    "uk_sanctions_entity_designations": 1701
+    "uk_sanctions_entity_designations": 1702
   },
   "sector_context": {
     "obsi_banking": [
@@ -87,9 +87,36 @@
       "counts": {
         "enforcement": 3,
         "incidents": 1,
-        "headlines": 19
+        "headlines": 20
       },
       "evidence": [
+        {
+          "kind": "headline",
+          "id": "report-5c94ec1c4b8c6def299a",
+          "date": "2026-12-14T11:50:00+00:00",
+          "title": "WHAT Will TD Bank's U.S. Anti-Money-Laundering Remediation Cost in 2027? - kalkine.ca",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRWlub1VELUtEejN5RG90bW9XQnVTWTl4SGJKNU4tWlhIM2E1WHF6TjQ0akhTdmIyeHc2MXY1R3V3RGhzWUhpTXI2NUkzWEUtRTRITV9UT0xZd1ZMUlVETnMzMjJNNi1rV0RKNU1fU2pMdkFJaEJYQ2xUQ2M2RFdWQkRGVUFaNnltOVhLLVJIQmF4WUQ5TFRXcVBRbi1UOFpoQ1JaRg?oc=5",
+          "source": "kalkine.ca",
+          "category": "Financial crime watch",
+          "source_count": 1,
+          "source_channels": [
+            "recent"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "WHAT Will TD Bank's U.S. Anti-Money-Laundering Remediation Cost in 2027? - kalkine.ca",
+              "publisher": "kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRWlub1VELUtEejN5RG90bW9XQnVTWTl4SGJKNU4tWlhIM2E1WHF6TjQ0akhTdmIyeHc2MXY1R3V3RGhzWUhpTXI2NUkzWEUtRTRITV9UT0xZd1ZMUlVETnMzMjJNNi1rV0RKNU1fU2pMdkFJaEJYQ2xUQ2M2RFdWQkRGVUFaNnltOVhLLVJIQmF4WUQ5TFRXcVBRbi1UOFpoQ1JaRg?oc=5",
+              "published_at": "2026-12-14T11:50:00+00:00",
+              "discovery_channel": "recent"
+            }
+          ],
+          "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
         {
           "kind": "headline",
           "id": "report-2713a75a39948f314f5f",
@@ -727,7 +754,7 @@
         "2025": 5500000.0,
         "2024": 15685000.0
       },
-      "recent_activity": "2026-12-02T11:54:22+00:00",
+      "recent_activity": "2026-12-14T11:50:00+00:00",
       "official_data": {
         "obsi_firm_complaints": [
           {
@@ -843,7 +870,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 23
+      "evidence_count_shown": 24
     },
     {
       "id": "rbc",
