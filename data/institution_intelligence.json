@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:39:54+00:00",
+  "generated_at": "2026-12-17T23:31:11+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 98,
@@ -16,7 +16,7 @@
     "us_fdic_active_entities": 4193,
     "us_fdic_failure_events": 4120,
     "us_ncua_credit_union_entities": 4186,
-    "us_occ_enforcement_actions": 2311,
+    "us_occ_enforcement_actions": 2312,
     "us_ofac_sdn_entity_designations": 0,
     "us_sec_litigation_publications": 0,
     "uk_sanctions_entity_designations": 1702
@@ -643949,6 +643949,72 @@
           "fdic_failures": 0,
           "occ_institution_actions": 0,
           "occ_individual_matters": 1
+        }
+      },
+      "evidence_count_shown": 0
+    },
+    {
+      "id": "us-occ-21527",
+      "name": "Comerica Bank & Trust, National Association (OCC charter 21527)",
+      "legal_name": "Comerica Bank & Trust, National Association",
+      "jurisdiction": "US",
+      "country": "US",
+      "aliases": [
+        "Comerica Bank & Trust, National Association OCC 21527"
+      ],
+      "counts": {
+        "enforcement": 0,
+        "incidents": 0,
+        "headlines": 0
+      },
+      "evidence": [],
+      "themes": [],
+      "annual_penalties_cad": {},
+      "recent_activity": null,
+      "official_data": {
+        "occ_institution_actions": [
+          {
+            "id": "57a457121fef16376b3a7a87",
+            "start_date": "2024-04-04",
+            "case_type": "FA",
+            "type_description": "Formal Agreement",
+            "amount_usd": 0.0,
+            "amount_raw": "0.00",
+            "docket": "AA-NE-2024-39",
+            "subject_matters": [
+              "Audit",
+              "Board / Management Oversight",
+              "Enterprise Governance / Internal Controls / General Risk Management",
+              "General IT Controls",
+              "Inaccurate / Incomplete / False Books and Records",
+              "Information Technology",
+              "Internal Audit",
+              "Third Party Risk Management"
+            ],
+            "individual_party": null,
+            "termination_date": "2026-02-01",
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "AA-NE-2024-39"
+            ],
+            "source_kind": "OCC_official_case_record"
+          }
+        ],
+        "occ": {
+          "charter": "21527",
+          "legal_name": "Comerica Bank & Trust, National Association",
+          "source_url": "https://apps.occ.gov/EASearch",
+          "note": "OCC charter identifier. No speculative FDIC CERT or Canadian entity merge."
+        },
+        "counts": {
+          "fintrac_public_notices": 0,
+          "fcac_index_notices": 0,
+          "bank_disclosure_years": 0,
+          "obsi_firm_years": 0,
+          "ciro_concluded_cases": 0,
+          "fdic_failures": 0,
+          "occ_institution_actions": 1,
+          "occ_individual_matters": 0
         }
       },
       "evidence_count_shown": 0
