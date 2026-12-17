@@ -1,28 +1,30 @@
 {
-  "last_attempt_at": "2026-12-17T15:01:34+00:00",
+  "last_attempt_at": "2026-12-17T19:39:26+00:00",
   "sources": {
     "Bank and customer fraud": {
-      "status": "failed",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22bank%22+%22fraud%22+%22Canada%22+when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
+      "status": "ok",
+      "returned": 25,
+      "accepted": 13
     },
     "Scams and victims": {
       "status": "ok",
-      "returned": 38,
-      "accepted": 10
+      "returned": 40,
+      "accepted": 9
     },
     "Police investigations": {
       "status": "ok",
-      "returned": 52,
-      "accepted": 32
+      "returned": 47,
+      "accepted": 28
     },
     "Money laundering": {
       "status": "ok",
-      "returned": 50,
+      "returned": 49,
       "accepted": 7
     },
     "Investment schemes": {
-      "status": "failed",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22investment+scam%22+%22Canada%22+when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
+      "status": "ok",
+      "returned": 15,
+      "accepted": 2
     },
     "Qu\u00e9bec fraude": {
       "status": "empty_feed",
@@ -36,21 +38,22 @@
     },
     "Fraud research and reports": {
       "status": "ok",
-      "returned": 49,
-      "accepted": 32
+      "returned": 50,
+      "accepted": 35
     },
     "Digital banking and fintech": {
-      "status": "failed",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Wealthsimple%22+%22fraud%22+OR+%22scam%22+when%3A30d&hl=en-CA&gl=CA&ceid=CA%3Aen"
+      "status": "ok",
+      "returned": 9,
+      "accepted": 1
     },
     "Crypto investment and exchange": {
       "status": "ok",
-      "returned": 44,
-      "accepted": 7
+      "returned": 47,
+      "accepted": 6
     },
     "Casino and iGaming AML": {
       "status": "ok",
-      "returned": 29,
+      "returned": 31,
       "accepted": 0
     },
     "Online gambling fraud": {
@@ -65,10 +68,10 @@
     },
     "Social media scam reports": {
       "status": "ok",
-      "returned": 52,
-      "accepted": 26
+      "returned": 50,
+      "accepted": 28
     }
   },
   "stored_leads": 400,
-  "last_completed_at": "2026-12-17T15:01:39+00:00"
+  "last_completed_at": "2026-12-17T19:39:31+00:00"
 }

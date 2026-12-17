@@ -15,7 +15,7 @@
     "2023": 419,
     "2024": 439,
     "2025": 648,
-    "2026": 1270
+    "2026": 1272
   },
   "themes": [
     {
@@ -591,11 +591,22 @@
         "2023": 36,
         "2024": 24,
         "2025": 16,
-        "2026": 51
+        "2026": 52
       },
-      "total_headlines": 153,
-      "publisher_count": 50,
+      "total_headlines": 154,
+      "publisher_count": 51,
       "examples": [
+        {
+          "id": "4c2a71b8132a1c78866d",
+          "title": "Nova Scotia says alleged ransomware group behind cyberattack has made contact",
+          "date": "2026-12-17T19:36:54+00:00",
+          "publisher": "Global News Canada",
+          "url": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/",
+          "geography": null,
+          "source_channels": [
+            "publisher_rss"
+          ]
+        },
         {
           "id": "8d63e094ef6675cc8af2",
           "title": "Canada Bank CEOs Meet Finance Minister as Cyberattacks Surge - Bloomberg",
@@ -845,17 +856,6 @@
           "date": "2026-08-12T07:00:00+00:00",
           "publisher": "CP24",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPalAwSUd3amRQUGRQSkNodmhKVzN0WVNSS1RHOHBGNEFUR0VLUVJMV0hSU0hCeElCWWh5UkJrMS1fRVotQnBrUVdZa2ZQakxlZm1RRFBhSTU1aTlxMWtoRlVjaE9RdW4yM3BzaDYwc2syQTRnVUJfd0k0YUIzNXZwcldITGJoZmhlMTd3M3daOTBOMDh4aTRtRzV4OG82Zm5Wb1AycEZKV2FSemVHb0RwZlllVi1WeFBBZldJWE9rQXR3VzhiWnNv?oc=5",
-          "geography": null,
-          "source_channels": [
-            "historical"
-          ]
-        },
-        {
-          "id": "e3353dbbdd7316429f80",
-          "title": "Ransomware Attack Disrupts Hospital Doors, Elevators & HVAC Canada - Cybersecurity Insiders",
-          "date": "2026-08-11T07:00:00+00:00",
-          "publisher": "Cybersecurity Insiders",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdUh6UVBFUWYxRkVCUkZ0N21Oc0laeDRfaENGYUM0bmpTOTF0cHQ3emVWYlZDbVpDVFBocXdJWHRaWWpEb21GRml6bDg2TkQwUWhwRDlQR2I5VTBQUXlLbEl3X2ktSTNuRlNKRHBrU0lFbzRuOGFsNU91T3A3RWwzcXJuLVVjeTJLZjl3Z0wyZWswcm5yUWJzMU1tbDhCdmdib0dpUGYwUHJZU01ERUhvT0lNNVN2cWZJMncybW9NdW5xT2xjTERJaGdHYmJOSTg?oc=5",
           "geography": null,
           "source_channels": [
             "historical"
@@ -3350,8 +3350,8 @@
       }
     }
   ],
-  "generated_at": "2026-12-17T15:02:02+00:00",
-  "articles_analyzed": 3553,
+  "generated_at": "2026-12-17T19:39:53+00:00",
+  "articles_analyzed": 3555,
   "methodology": "MULTI-LABEL keyword classification of unique article TITLES by publication year; multiple theme counts can arise from one headline. Year-to-year article counts reflect discovery methods, changing news coverage, and archived source availability, NOT measured changes in fraud incidence. Bank/platform mentions are not accusations and never counted as confirmed enforcement.",
   "scope": "Canadian financial-crime news discovery",
   "data_quality": "Headlines only; no full-article automated fact checking. Counts can change as the archive expands."
