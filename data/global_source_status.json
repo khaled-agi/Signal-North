@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-18T09:20:47+00:00",
+  "started_at": "2026-12-18T15:55:05+00:00",
   "sources": {
     "FinCEN": {
       "status": "ok",
@@ -8,7 +8,7 @@
     },
     "FCA": {
       "status": "ok",
-      "new_snapshot_rows": 83,
+      "new_snapshot_rows": 84,
       "kind": "official_decision_index"
     },
     "MAS": {
@@ -43,6 +43,6 @@
     }
   },
   "warning": "No collector reports complete worldwide coverage. FinCEN, FCA and MAS have primary-source index collectors; other authorities currently have manually verified seed entries.",
-  "completed_at": "2026-12-18T09:20:49+00:00",
-  "total_global_events": 119
+  "completed_at": "2026-12-18T15:55:08+00:00",
+  "total_global_events": 120
 }
