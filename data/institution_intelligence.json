@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:17:56+00:00",
+  "generated_at": "2026-12-19T22:30:23+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 98,
@@ -16,7 +16,7 @@
     "us_fdic_active_entities": 4191,
     "us_fdic_failure_events": 4120,
     "us_ncua_credit_union_entities": 4186,
-    "us_occ_enforcement_actions": 2312,
+    "us_occ_enforcement_actions": 2322,
     "us_ofac_sdn_entity_designations": 0,
     "us_sec_litigation_publications": 0,
     "uk_sanctions_entity_designations": 1702
@@ -643927,6 +643927,315 @@
           "ciro_concluded_cases": 0,
           "fdic_failures": 0,
           "occ_institution_actions": 1,
+          "occ_individual_matters": 0
+        }
+      },
+      "evidence_count_shown": 0
+    },
+    {
+      "id": "us-occ-715648",
+      "name": "American Express Bank, FSB (OCC charter 715648)",
+      "legal_name": "American Express Bank, FSB",
+      "jurisdiction": "US",
+      "country": "US",
+      "aliases": [
+        "American Express Bank, FSB OCC 715648"
+      ],
+      "counts": {
+        "enforcement": 0,
+        "incidents": 0,
+        "headlines": 0
+      },
+      "evidence": [],
+      "themes": [],
+      "annual_penalties_cad": {},
+      "recent_activity": null,
+      "official_data": {
+        "occ_institution_actions": [
+          {
+            "id": "ed65d7dc83de37b7c65736cf",
+            "start_date": "2013-12-19",
+            "case_type": "C&D",
+            "type_description": "Cease-and-Desist Order (C&D) or Personal Cease-and-Desist Order (PC&D)",
+            "amount_usd": 0.0,
+            "amount_raw": "0.00",
+            "docket": "AA-EC-2013-68",
+            "subject_matters": [
+              "Compliance Risk Management",
+              "Consumer Law",
+              "Third Party Risk Management",
+              "Unfair or Deceptive (UDAP)"
+            ],
+            "individual_party": null,
+            "termination_date": "2017-12-18",
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "2013-189"
+            ],
+            "source_kind": "OCC_official_case_record"
+          },
+          {
+            "id": "6497216145d72a90beffe2b9",
+            "start_date": "2013-12-19",
+            "case_type": "CMP",
+            "type_description": "Civil Money Penalty (CMP)",
+            "amount_usd": 3000000.0,
+            "amount_raw": "3000000.00",
+            "docket": "AA-EC-2013-69",
+            "subject_matters": [
+              "Consumer Law",
+              "Unfair or Deceptive (UDAP)"
+            ],
+            "individual_party": null,
+            "termination_date": null,
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "2013-190"
+            ],
+            "source_kind": "OCC_official_case_record"
+          },
+          {
+            "id": "02fe3041704b46242b9e57e8",
+            "start_date": "2013-12-19",
+            "case_type": "REST",
+            "type_description": "C&D or PC&D Requiring Restitution",
+            "amount_usd": null,
+            "amount_raw": "See Order",
+            "docket": "AA-EC-2013-68",
+            "subject_matters": [
+              "Compliance Risk Management",
+              "Consumer Law",
+              "Third Party Risk Management",
+              "Unfair or Deceptive (UDAP)"
+            ],
+            "individual_party": null,
+            "termination_date": null,
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "2013-189"
+            ],
+            "source_kind": "OCC_official_case_record"
+          },
+          {
+            "id": "61d8981815c2b3f8dc1ec7aa",
+            "start_date": "2012-10-01",
+            "case_type": "C&D",
+            "type_description": "Cease-and-Desist Order (C&D) or Personal Cease-and-Desist Order (PC&D)",
+            "amount_usd": 0.0,
+            "amount_raw": "0.00",
+            "docket": "AA-EC-12-116",
+            "subject_matters": [
+              "Consumer Law",
+              "Lending Issues",
+              "Other Lending Deficiencies",
+              "Third Party Risk Management",
+              "Unfair or Deceptive (UDAP)"
+            ],
+            "individual_party": null,
+            "termination_date": "2013-12-19",
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "2012-212"
+            ],
+            "source_kind": "OCC_official_case_record"
+          },
+          {
+            "id": "bca51fc9255bafe331c12b4a",
+            "start_date": "2012-10-01",
+            "case_type": "CMP",
+            "type_description": "Civil Money Penalty (CMP)",
+            "amount_usd": 500000.0,
+            "amount_raw": "500000.00",
+            "docket": "AA-EC-12-117",
+            "subject_matters": [
+              "Consumer Law",
+              "Lending Issues",
+              "Other Lending Deficiencies",
+              "Unfair or Deceptive (UDAP)"
+            ],
+            "individual_party": null,
+            "termination_date": null,
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "2012-213"
+            ],
+            "source_kind": "OCC_official_case_record"
+          },
+          {
+            "id": "7990de076184705e565d6ac3",
+            "start_date": "2012-10-01",
+            "case_type": "REST",
+            "type_description": "C&D or PC&D Requiring Restitution",
+            "amount_usd": 6000000.0,
+            "amount_raw": "6000000.00",
+            "docket": "AA-EC-12-116",
+            "subject_matters": [
+              "Consumer Law",
+              "Lending Issues",
+              "Other Lending Deficiencies",
+              "Third Party Risk Management",
+              "Unfair or Deceptive (UDAP)"
+            ],
+            "individual_party": null,
+            "termination_date": null,
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "2012-212"
+            ],
+            "source_kind": "OCC_official_case_record"
+          },
+          {
+            "id": "e0bf07de0628b8e10e3136c7",
+            "start_date": "2010-08-06",
+            "case_type": "FA",
+            "type_description": "Formal Agreement",
+            "amount_usd": 0.0,
+            "amount_raw": "0.00",
+            "docket": null,
+            "subject_matters": [],
+            "individual_party": null,
+            "termination_date": "2013-12-19",
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "SA"
+            ],
+            "source_kind": "OCC_official_case_record"
+          }
+        ],
+        "occ": {
+          "charter": "715648",
+          "legal_name": "American Express Bank, FSB",
+          "source_url": "https://apps.occ.gov/EASearch",
+          "note": "OCC charter identifier. No speculative FDIC CERT or Canadian entity merge."
+        },
+        "counts": {
+          "fintrac_public_notices": 0,
+          "fcac_index_notices": 0,
+          "bank_disclosure_years": 0,
+          "obsi_firm_years": 0,
+          "ciro_concluded_cases": 0,
+          "fdic_failures": 0,
+          "occ_institution_actions": 7,
+          "occ_individual_matters": 0
+        }
+      },
+      "evidence_count_shown": 0
+    },
+    {
+      "id": "us-occ-25151",
+      "name": "American Express National Bank (OCC charter 25151)",
+      "legal_name": "American Express National Bank",
+      "jurisdiction": "US",
+      "country": "US",
+      "aliases": [
+        "American Express National Bank OCC 25151"
+      ],
+      "counts": {
+        "enforcement": 0,
+        "incidents": 0,
+        "headlines": 0
+      },
+      "evidence": [],
+      "themes": [],
+      "annual_penalties_cad": {},
+      "recent_activity": null,
+      "official_data": {
+        "occ_institution_actions": [
+          {
+            "id": "c6a67057a1e8366cb541b812",
+            "start_date": "2026-10-08",
+            "case_type": "C&D",
+            "type_description": "Cease-and-Desist Order (C&D) or Personal Cease-and-Desist Order (PC&D)",
+            "amount_usd": 0.0,
+            "amount_raw": "0.00",
+            "docket": null,
+            "subject_matters": [
+              "BSA Independent Testing/Audit",
+              "BSA Internal Controls",
+              "BSA Pillar Violation / 12 CFR 21.21(d)",
+              "BSA Program Violation / 12 CFR 21.21",
+              "BSA Risk Assessment",
+              "BSA SAR Violation / 12 CFR 21.11 or 163.180",
+              "BSA Training",
+              "BSA Violation Cited",
+              "BSA/AML",
+              "Customer/Enhanced Due Diligence (CDD/EDD)",
+              "SAR/CTR Monitoring/Filing Issue"
+            ],
+            "individual_party": null,
+            "termination_date": null,
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "AA-ENF-2026-46"
+            ],
+            "source_kind": "OCC_official_case_record"
+          },
+          {
+            "id": "0457f15957ce3e5e87f7d02c",
+            "start_date": "2026-10-08",
+            "case_type": "CMP",
+            "type_description": "Civil Money Penalty (CMP)",
+            "amount_usd": 350000000.0,
+            "amount_raw": "350000000.00",
+            "docket": "AA-ENF-2026-47",
+            "subject_matters": [
+              "BSA Independent Testing/Audit",
+              "BSA Internal Controls",
+              "BSA Pillar Violation / 12 CFR 21.21(d)",
+              "BSA Program Violation / 12 CFR 21.21",
+              "BSA Risk Assessment",
+              "BSA SAR Violation / 12 CFR 21.11 or 163.180",
+              "BSA Training",
+              "BSA Violation Cited",
+              "BSA/AML",
+              "Customer/Enhanced Due Diligence (CDD/EDD)",
+              "SAR/CTR Monitoring/Filing Issue"
+            ],
+            "individual_party": null,
+            "termination_date": null,
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "AA-ENF-2026-47"
+            ],
+            "source_kind": "OCC_official_case_record"
+          },
+          {
+            "id": "240ba5e0c915bf8523c5f555",
+            "start_date": "2023-07-24",
+            "case_type": "CMP",
+            "type_description": "Civil Money Penalty (CMP)",
+            "amount_usd": 15000000.0,
+            "amount_raw": "15000000.00",
+            "docket": "AA-ENF-2023-27",
+            "subject_matters": [
+              "BSA Violation Cited",
+              "BSA/AML",
+              "Customer/Enhanced Due Diligence (CDD/EDD)",
+              "Third Party Risk Management"
+            ],
+            "individual_party": null,
+            "termination_date": null,
+            "source_url": "https://apps.occ.gov/EASearch",
+            "start_documents": [
+              "2023-020"
+            ],
+            "source_kind": "OCC_official_case_record"
+          }
+        ],
+        "occ": {
+          "charter": "25151",
+          "legal_name": "American Express National Bank",
+          "source_url": "https://apps.occ.gov/EASearch",
+          "note": "OCC charter identifier. No speculative FDIC CERT or Canadian entity merge."
+        },
+        "counts": {
+          "fintrac_public_notices": 0,
+          "fcac_index_notices": 0,
+          "bank_disclosure_years": 0,
+          "obsi_firm_years": 0,
+          "ciro_concluded_cases": 0,
+          "fdic_failures": 0,
+          "occ_institution_actions": 3,
           "occ_individual_matters": 0
         }
       },
