@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:54:44+00:00",
+  "generated_at": "2026-12-19T04:46:38+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 98,
@@ -13,7 +13,7 @@
     "obsi_firm_records": 91,
     "ciro_confirmed_cases": 5,
     "amf_quebec_entity_rows": 945,
-    "us_fdic_active_entities": 4193,
+    "us_fdic_active_entities": 4191,
     "us_fdic_failure_events": 4120,
     "us_ncua_credit_union_entities": 4186,
     "us_occ_enforcement_actions": 2312,
@@ -41605,7 +41605,7 @@
     },
     {
       "id": "us-fdic-3182",
-      "name": "MapleMark Bank (US · OK)",
+      "name": "MapleMark Bank (US · TX)",
       "legal_name": "MapleMark Bank",
       "jurisdiction": "US",
       "country": "US",
@@ -41626,8 +41626,8 @@
         "fdic": {
           "cert": "3182",
           "legal_name": "MapleMark Bank",
-          "state": "OK",
-          "city": "Tulsa",
+          "state": "TX",
+          "city": "Dallas",
           "active": true,
           "fed_rssd": "594451",
           "source_url": "https://banks.data.fdic.gov/bankfind-suite/",
@@ -122457,49 +122457,6 @@
       "evidence_count_shown": 0
     },
     {
-      "id": "us-fdic-17160",
-      "name": "Cottonwood Valley Bank (US · KS)",
-      "legal_name": "Cottonwood Valley Bank",
-      "jurisdiction": "US",
-      "country": "US",
-      "aliases": [
-        "Cottonwood Valley Bank",
-        "Cottonwood Valley Bank FDIC 17160"
-      ],
-      "counts": {
-        "enforcement": 0,
-        "incidents": 0,
-        "headlines": 0
-      },
-      "evidence": [],
-      "themes": [],
-      "annual_penalties_cad": {},
-      "recent_activity": null,
-      "official_data": {
-        "fdic": {
-          "cert": "17160",
-          "legal_name": "Cottonwood Valley Bank",
-          "state": "KS",
-          "city": "Cedar Point",
-          "active": true,
-          "fed_rssd": "921655",
-          "source_url": "https://banks.data.fdic.gov/bankfind-suite/",
-          "source_kind": "official_FDIC_active_institution_register"
-        },
-        "counts": {
-          "fintrac_public_notices": 0,
-          "fcac_index_notices": 0,
-          "bank_disclosure_years": 0,
-          "obsi_firm_years": 0,
-          "ciro_concluded_cases": 0,
-          "fdic_failures": 0,
-          "occ_institution_actions": 0,
-          "occ_individual_matters": 0
-        }
-      },
-      "evidence_count_shown": 0
-    },
-    {
       "id": "us-fdic-17162",
       "name": "Dairy State Bank (US · WI)",
       "legal_name": "Dairy State Bank",
@@ -131427,49 +131384,6 @@
           "city": "Everest",
           "active": true,
           "fed_rssd": "736550",
-          "source_url": "https://banks.data.fdic.gov/bankfind-suite/",
-          "source_kind": "official_FDIC_active_institution_register"
-        },
-        "counts": {
-          "fintrac_public_notices": 0,
-          "fcac_index_notices": 0,
-          "bank_disclosure_years": 0,
-          "obsi_firm_years": 0,
-          "ciro_concluded_cases": 0,
-          "fdic_failures": 0,
-          "occ_institution_actions": 0,
-          "occ_individual_matters": 0
-        }
-      },
-      "evidence_count_shown": 0
-    },
-    {
-      "id": "us-fdic-18618",
-      "name": "SMBC MANUBANK (US · CA)",
-      "legal_name": "SMBC MANUBANK",
-      "jurisdiction": "US",
-      "country": "US",
-      "aliases": [
-        "SMBC MANUBANK",
-        "SMBC MANUBANK FDIC 18618"
-      ],
-      "counts": {
-        "enforcement": 0,
-        "incidents": 0,
-        "headlines": 0
-      },
-      "evidence": [],
-      "themes": [],
-      "annual_penalties_cad": {},
-      "recent_activity": null,
-      "official_data": {
-        "fdic": {
-          "cert": "18618",
-          "legal_name": "SMBC MANUBANK",
-          "state": "CA",
-          "city": "Los Angeles",
-          "active": true,
-          "fed_rssd": "930965",
           "source_url": "https://banks.data.fdic.gov/bankfind-suite/",
           "source_kind": "official_FDIC_active_institution_register"
         },
@@ -197320,13 +197234,13 @@
     },
     {
       "id": "us-fdic-58687",
-      "name": "Touchmark National Bank (US · GA)",
-      "legal_name": "Touchmark National Bank",
+      "name": "Touchmark Bank (US · GA)",
+      "legal_name": "Touchmark Bank",
       "jurisdiction": "US",
       "country": "US",
       "aliases": [
-        "Touchmark National Bank",
-        "Touchmark National Bank FDIC 58687"
+        "Touchmark Bank",
+        "Touchmark Bank FDIC 58687"
       ],
       "counts": {
         "enforcement": 0,
@@ -197340,7 +197254,7 @@
       "official_data": {
         "fdic": {
           "cert": "58687",
-          "legal_name": "Touchmark National Bank",
+          "legal_name": "Touchmark Bank",
           "state": "GA",
           "city": "Alpharetta",
           "active": true,

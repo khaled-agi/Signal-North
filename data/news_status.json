@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-18T23:54:10+00:00",
+  "last_attempt_at": "2026-12-19T04:46:05+00:00",
   "sources": {
     "Bank and customer fraud": {
       "status": "ok",
@@ -8,12 +8,12 @@
     },
     "Scams and victims": {
       "status": "ok",
-      "returned": 36,
-      "accepted": 13
+      "returned": 27,
+      "accepted": 11
     },
     "Police investigations": {
       "status": "ok",
-      "returned": 49,
+      "returned": 46,
       "accepted": 26
     },
     "Money laundering": {
@@ -23,8 +23,8 @@
     },
     "Investment schemes": {
       "status": "ok",
-      "returned": 14,
-      "accepted": 3
+      "returned": 17,
+      "accepted": 4
     },
     "Qu\u00e9bec fraude": {
       "status": "empty_feed",
@@ -38,8 +38,8 @@
     },
     "Fraud research and reports": {
       "status": "ok",
-      "returned": 50,
-      "accepted": 38
+      "returned": 51,
+      "accepted": 41
     },
     "Digital banking and fintech": {
       "status": "ok",
@@ -49,16 +49,15 @@
     "Crypto investment and exchange": {
       "status": "ok",
       "returned": 45,
-      "accepted": 5
+      "accepted": 6
     },
     "Casino and iGaming AML": {
-      "status": "ok",
-      "returned": 34,
-      "accepted": 0
+      "status": "failed",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22casino%22+%22money+laundering%22+%22Canada%22+when%3A30d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     "Online gambling fraud": {
       "status": "ok",
-      "returned": 7,
+      "returned": 8,
       "accepted": 0
     },
     "Securities investigations": {
@@ -68,10 +67,10 @@
     },
     "Social media scam reports": {
       "status": "ok",
-      "returned": 49,
-      "accepted": 25
+      "returned": 50,
+      "accepted": 24
     }
   },
   "stored_leads": 400,
-  "last_completed_at": "2026-12-18T23:54:14+00:00"
+  "last_completed_at": "2026-12-19T04:46:10+00:00"
 }
