@@ -1,5 +1,5 @@
 {
-  "last_completed_at": "2026-12-20T01:20:58+00:00",
+  "last_completed_at": "2026-12-20T06:58:41+00:00",
   "regulators_configured": 30,
   "regulators_attempted": 30,
   "countries_with_publication_leads": 0,
@@ -150,25 +150,25 @@
       "regulator": "CFTC"
     },
     "US:CFPB": {
-      "status": "empty",
-      "accepted": 0,
-      "checked_at": "2026-12-19T10:34:17+00:00",
+      "status": "error",
+      "error_type": "HTTPError",
+      "checked_at": "2026-12-20T06:58:25+00:00",
       "source_domain": "consumerfinance.gov",
       "country_code": "US",
       "regulator": "CFPB"
     },
     "US:Federal Reserve": {
-      "status": "empty",
-      "accepted": 0,
-      "checked_at": "2026-12-19T10:34:16+00:00",
+      "status": "error",
+      "error_type": "HTTPError",
+      "checked_at": "2026-12-20T06:58:25+00:00",
       "source_domain": "federalreserve.gov",
       "country_code": "US",
       "regulator": "Federal Reserve"
     },
     "US:SEC": {
-      "status": "empty",
-      "accepted": 0,
-      "checked_at": "2026-12-19T10:34:22+00:00",
+      "status": "error",
+      "error_type": "HTTPError",
+      "checked_at": "2026-12-20T06:58:24+00:00",
       "source_domain": "sec.gov",
       "country_code": "US",
       "regulator": "SEC"
@@ -176,23 +176,23 @@
     "US:OFAC": {
       "status": "empty",
       "accepted": 0,
-      "checked_at": "2026-12-19T10:34:33+00:00",
+      "checked_at": "2026-12-20T06:58:38+00:00",
       "source_domain": "ofac.treasury.gov",
       "country_code": "US",
       "regulator": "OFAC"
     },
     "BR:Banco Central do Brasil": {
-      "status": "error",
-      "error_type": "HTTPError",
-      "checked_at": "2026-12-19T10:34:30+00:00",
+      "status": "empty",
+      "accepted": 0,
+      "checked_at": "2026-12-20T06:58:41+00:00",
       "source_domain": "bcb.gov.br",
       "country_code": "BR",
       "regulator": "Banco Central do Brasil"
     },
     "BR:CVM": {
-      "status": "error",
-      "error_type": "HTTPError",
-      "checked_at": "2026-12-19T10:34:34+00:00",
+      "status": "empty",
+      "accepted": 0,
+      "checked_at": "2026-12-20T06:58:37+00:00",
       "source_domain": "gov.br",
       "country_code": "BR",
       "regulator": "CVM"
