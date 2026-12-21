@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T16:48:41+00:00",
+  "generated_at": "2026-12-21T23:33:15+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 98,
     "reviewed_incidents": 6,
-    "unverified_report_groups": 3579,
+    "unverified_report_groups": 3581,
     "osfi_institution_rows": 345,
     "fintrac_index_notices": 90,
     "bank_disclosure_records": 15,
@@ -87,9 +87,36 @@
       "counts": {
         "enforcement": 3,
         "incidents": 1,
-        "headlines": 20
+        "headlines": 21
       },
       "evidence": [
+        {
+          "kind": "headline",
+          "id": "report-7550c11a2f05ea85e801",
+          "date": "2026-12-21T19:40:14+00:00",
+          "title": "The Toronto-Dominion Bank Stolen Credit Cards: 31,499 Recovered - SOCRadar",
+          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MaEhuZ2p5akRaVzdUbHpIb1hXekJhMzdEWk5iN1RZSm1pYTdvZDYzTmNSZzFGWk95QWgyX0pqQ3Frb3pSNXRBMWlDSkw4QUxVZm4ycnloa0xjVks4Y1ZOa3RMR3Z4SHVubE9zQjA2UGdoR3d5bnJIOUJYZlNNQQ?oc=5",
+          "source": "SOCRadar",
+          "category": "Financial crime watch",
+          "source_count": 1,
+          "source_channels": [
+            "recent"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "The Toronto-Dominion Bank Stolen Credit Cards: 31,499 Recovered - SOCRadar",
+              "publisher": "SOCRadar",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MaEhuZ2p5akRaVzdUbHpIb1hXekJhMzdEWk5iN1RZSm1pYTdvZDYzTmNSZzFGWk95QWgyX0pqQ3Frb3pSNXRBMWlDSkw4QUxVZm4ycnloa0xjVks4Y1ZOa3RMR3Z4SHVubE9zQjA2UGdoR3d5bnJIOUJYZlNNQQ?oc=5",
+              "published_at": "2026-12-21T19:40:14+00:00",
+              "discovery_channel": "recent"
+            }
+          ],
+          "amount_text": [],
+          "location": "Toronto, Ontario",
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
         {
           "kind": "headline",
           "id": "report-5c94ec1c4b8c6def299a",
@@ -754,7 +781,7 @@
         "2025": 5500000.0,
         "2024": 15685000.0
       },
-      "recent_activity": "2026-12-14T11:50:00+00:00",
+      "recent_activity": "2026-12-21T19:40:14+00:00",
       "official_data": {
         "obsi_firm_complaints": [
           {
@@ -870,7 +897,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 24
+      "evidence_count_shown": 25
     },
     {
       "id": "rbc",
@@ -882,9 +909,36 @@
       "counts": {
         "enforcement": 2,
         "incidents": 1,
-        "headlines": 36
+        "headlines": 37
       },
       "evidence": [
+        {
+          "kind": "headline",
+          "id": "report-5f2804183b22de661491",
+          "date": "2026-12-21T19:38:16+00:00",
+          "title": "Royal Bank of Canada Stolen Credit Cards: 90,455 Recovered - SOCRadar",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92d3hYQVB6SE5veTBiMk4yTkhZMFUzOXRsY3VGcTN0VFltOGpXNWFmNEZNdUNNT3BzOFRQMlhkaXVyNWZxdWpPdzVRUklBMG1ScE04bmVmdHdTa0VrR0xmdnRVTldROFRWc3NyaFN6aWwzalg4c0Vz?oc=5",
+          "source": "SOCRadar",
+          "category": "Financial crime watch",
+          "source_count": 1,
+          "source_channels": [
+            "recent"
+          ],
+          "variation_count": 1,
+          "headline_variations": [
+            {
+              "title": "Royal Bank of Canada Stolen Credit Cards: 90,455 Recovered - SOCRadar",
+              "publisher": "SOCRadar",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92d3hYQVB6SE5veTBiMk4yTkhZMFUzOXRsY3VGcTN0VFltOGpXNWFmNEZNdUNNT3BzOFRQMlhkaXVyNWZxdWpPdzVRUklBMG1ScE04bmVmdHdTa0VrR0xmdnRVTldROFRWc3NyaFN6aWwzalg4c0Vz?oc=5",
+              "published_at": "2026-12-21T19:38:16+00:00",
+              "discovery_channel": "recent"
+            }
+          ],
+          "amount_text": [],
+          "location": null,
+          "evidence": "unverified_headline",
+          "role": "mentioned_in_headline_only"
+        },
         {
           "kind": "headline",
           "id": "report-852f57b7f733d2551d38",
@@ -1966,7 +2020,7 @@
         "2026": 4250000.0,
         "2023": 7475000.0
       },
-      "recent_activity": "2026-11-25T05:20:17+00:00",
+      "recent_activity": "2026-12-21T19:38:16+00:00",
       "official_data": {
         "obsi_firm_complaints": [
           {
@@ -2076,7 +2130,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 39
+      "evidence_count_shown": 40
     },
     {
       "id": "scotiabank",
