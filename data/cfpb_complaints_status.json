@@ -1,44 +1,54 @@
 {
-  "last_attempt_at": "2026-12-21T07:02:37+00:00",
+  "last_attempt_at": "2026-12-21T16:46:08+00:00",
   "source": "CFPB public Consumer Complaint Database",
   "endpoint": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/",
-  "status": "error",
+  "status": "ok",
   "sample_limit_per_call": 100,
   "retention_days": 90,
   "methodology": "Bounded rotating published complaint samples, including bank products. NOT a representative sample, findings, or company misconduct rates. No narratives or ZIP codes.",
-  "latest_window_total": null,
-  "total_basis": "not_available",
+  "latest_window_total": 2048914,
+  "total_basis": "CFPB exact all-product query total (if supplied); not sampled bank counts",
   "requested_product_queries": [
-    "Money transfer, virtual currency, or money service",
-    "Mortgage",
-    "Vehicle loan or lease"
+    "Checking or savings account",
+    "Credit card",
+    "Money transfer, virtual currency, or money service"
   ],
   "queries": {
     "all_recent": {
-      "status": "error",
-      "error_type": "ReadTimeout",
-      "filter": "all products"
+      "status": "ok",
+      "returned": 100,
+      "exact_window_total": 2048914,
+      "filter": "all products",
+      "note": "This is one capped search page, NOT all complaints in category"
+    },
+    "Checking or savings account": {
+      "status": "ok",
+      "returned": 100,
+      "exact_window_total": 23276,
+      "filter": "Checking or savings account",
+      "note": "This is one capped search page, NOT all complaints in category"
+    },
+    "Credit card": {
+      "status": "ok",
+      "returned": 100,
+      "exact_window_total": 26607,
+      "filter": "Credit card",
+      "note": "This is one capped search page, NOT all complaints in category"
     },
     "Money transfer, virtual currency, or money service": {
-      "status": "error",
-      "error_type": "ReadTimeout",
-      "filter": "Money transfer, virtual currency, or money service"
-    },
-    "Mortgage": {
-      "status": "error",
-      "error_type": "ReadTimeout",
-      "filter": "Mortgage"
-    },
-    "Vehicle loan or lease": {
-      "status": "error",
-      "error_type": "ReadTimeout",
-      "filter": "Vehicle loan or lease"
+      "status": "ok",
+      "returned": 100,
+      "exact_window_total": 10770,
+      "filter": "Money transfer, virtual currency, or money service",
+      "note": "This is one capped search page, NOT all complaints in category"
     }
   },
-  "returned_in_latest_request": 0,
-  "queries_succeeded": 0,
+  "last_success_at": "2026-12-21T16:46:08+00:00",
+  "query_received_from": "2026-09-22",
+  "returned_in_latest_request": 400,
+  "queries_succeeded": 4,
   "queries_attempted": 4,
   "stored_records": 2500,
-  "companies_in_stored_sample": 135,
-  "banking_product_records_in_sample": 1469
+  "companies_in_stored_sample": 134,
+  "banking_product_records_in_sample": 1402
 }
