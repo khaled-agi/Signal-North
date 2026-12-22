@@ -1,29 +1,29 @@
 {
-  "last_attempt_at": "2026-12-21T23:32:51+00:00",
+  "last_attempt_at": "2026-12-22T04:06:49+00:00",
   "sources": {
     "Bank and customer fraud": {
       "status": "ok",
       "returned": 44,
-      "accepted": 24
+      "accepted": 26
     },
     "Scams and victims": {
       "status": "ok",
-      "returned": 31,
+      "returned": 32,
       "accepted": 14
     },
     "Police investigations": {
       "status": "ok",
-      "returned": 51,
-      "accepted": 25
+      "returned": 49,
+      "accepted": 24
     },
     "Money laundering": {
       "status": "ok",
-      "returned": 39,
+      "returned": 40,
       "accepted": 5
     },
     "Investment schemes": {
       "status": "ok",
-      "returned": 15,
+      "returned": 16,
       "accepted": 4
     },
     "Qu\u00e9bec fraude": {
@@ -33,13 +33,13 @@
     },
     "Credit unions and fintech": {
       "status": "ok",
-      "returned": 3,
+      "returned": 4,
       "accepted": 1
     },
     "Fraud research and reports": {
       "status": "ok",
-      "returned": 56,
-      "accepted": 35
+      "returned": 59,
+      "accepted": 33
     },
     "Digital banking and fintech": {
       "status": "ok",
@@ -52,26 +52,25 @@
       "accepted": 9
     },
     "Casino and iGaming AML": {
-      "status": "ok",
-      "returned": 36,
-      "accepted": 0
+      "status": "failed",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22casino%22+%22money+laundering%22+%22Canada%22+when%3A30d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     "Online gambling fraud": {
       "status": "ok",
-      "returned": 9,
-      "accepted": 0
+      "returned": 10,
+      "accepted": 1
     },
     "Securities investigations": {
       "status": "ok",
-      "returned": 4,
+      "returned": 3,
       "accepted": 0
     },
     "Social media scam reports": {
       "status": "ok",
-      "returned": 43,
-      "accepted": 25
+      "returned": 41,
+      "accepted": 22
     }
   },
   "stored_leads": 400,
-  "last_completed_at": "2026-12-21T23:32:55+00:00"
+  "last_completed_at": "2026-12-22T04:06:54+00:00"
 }
