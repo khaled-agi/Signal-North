@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T10:46:29+00:00",
+  "generated_at": "2026-12-23T17:50:51+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
-    "enforcement": 99,
+    "enforcement": 100,
     "reviewed_incidents": 6,
-    "unverified_report_groups": 3591,
+    "unverified_report_groups": 3593,
     "osfi_institution_rows": 345,
-    "fintrac_index_notices": 91,
+    "fintrac_index_notices": 92,
     "bank_disclosure_records": 15,
     "fcac_manual_sample": 5,
     "obsi_banking_years": 5,
@@ -3634,6 +3634,70 @@
         }
       },
       "evidence_count_shown": 3
+    },
+    {
+      "id": "institution-01fc83eff7d5",
+      "name": "Leede Financial Inc.",
+      "aliases": [
+        "Leede Financial Inc."
+      ],
+      "counts": {
+        "enforcement": 1,
+        "incidents": 0,
+        "headlines": 0
+      },
+      "evidence": [
+        {
+          "kind": "enforcement",
+          "id": "5157757b328d6b37c90a",
+          "date": "2026-12-23",
+          "event_date": null,
+          "title": "Leede Financial Inc.: FINTRAC administrative monetary penalty",
+          "source_url": "https://fintrac-canafe.canada.ca/pen/amps/pen-2026-12-23-eng",
+          "source": "FINTRAC",
+          "category": "AML enforcement",
+          "status": "penalty paid",
+          "penalty_cad": 163762.5,
+          "location": "Calgary, Alberta",
+          "evidence": "regulator_published_action",
+          "role": "subject_of_enforcement"
+        }
+      ],
+      "themes": [
+        {
+          "name": "Money laundering controls",
+          "matching_records": 1,
+          "interpretation": "shared keyword, not established causation"
+        }
+      ],
+      "annual_penalties_cad": {
+        "2026": 163762.5
+      },
+      "recent_activity": "2026-12-23",
+      "official_data": {
+        "fintrac_notices": [
+          {
+            "record_id": "164e594dda88091b1b2c",
+            "date": "2026-12-23",
+            "penalty_cad": 163762.5,
+            "violation_count": 3,
+            "status_summary": "paid_or_proceedings_ended",
+            "source_url": "https://fintrac-canafe.canada.ca/pen/4-eng",
+            "source_kind": "official_FINTRAC_index"
+          }
+        ],
+        "counts": {
+          "fintrac_public_notices": 1,
+          "fcac_index_notices": 0,
+          "bank_disclosure_years": 0,
+          "obsi_firm_years": 0,
+          "ciro_concluded_cases": 0,
+          "fdic_failures": 0,
+          "occ_institution_actions": 0,
+          "occ_individual_matters": 0
+        }
+      },
+      "evidence_count_shown": 1
     },
     {
       "id": "institution-dde4b1d34cc2",
