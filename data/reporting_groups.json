@@ -1,12 +1,78 @@
 {
-  "generated_at": "2026-12-24T03:09:16+00:00",
-  "original_index_headlines": 3644,
-  "reporting_groups": 3597,
+  "generated_at": "2026-12-24T10:10:18+00:00",
+  "original_index_headlines": 3646,
+  "reporting_groups": 3599,
   "multi_report_groups": 43,
   "groups_with_multiple_sources": 52,
   "headline_variation_groups": 62,
   "methodology": "Display-only high-similarity headline grouping within ten days; original article index preserved. Publisher-specific title wording and original links are retained in each detail view. Groups are not independently verified fraud incidents.",
   "groups": [
+    {
+      "id": "report-6450d35a5613493c00fc",
+      "title": "Retired Winnipeg couple loses $26,000 in suspected online banking fraud - Philippine Canadian Inquirer",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPek83bGJsZjNCYlBKaDExWVZGaGJiMmtNbkJfdUlrLTlrUzRWLUNNcl9NbEpQaTdDSGR2Q2RCMGhCZ29Ta1hhWmZvZVd2cV9XXzlQVmtSWWF0OU5NWEJXbWVtUEVTMk0wZ2haUXNPUDBQN2VKZDFPTWhqTVR5QUMta3FHbFF4WkVCNUZxZUtEUy12ZjRuUm1XSExVcHkycXluUHZ5ODBPOVpHbXFTd19R?oc=5",
+      "publisher": "Philippine Canadian Inquirer",
+      "published_at": "2026-12-24T09:45:00+00:00",
+      "first_seen_at": "2026-12-24T10:10:04+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
+      "topics": [
+        "Credit unions and fintech"
+      ],
+      "category": "Reported fraud",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "headline_only",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [
+        "$26,000 "
+      ],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "map_location": "Winnipeg, Manitoba",
+      "map_latitude": 49.8951,
+      "map_longitude": -97.1384,
+      "map_province": "MB",
+      "map_role": "headline city mention only; incident location unverified",
+      "article_links": [
+        {
+          "title": "Retired Winnipeg couple loses $26,000 in suspected online banking fraud - Philippine Canadian Inquirer",
+          "publisher": "Philippine Canadian Inquirer",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPek83bGJsZjNCYlBKaDExWVZGaGJiMmtNbkJfdUlrLTlrUzRWLUNNcl9NbEpQaTdDSGR2Q2RCMGhCZ29Ta1hhWmZvZVd2cV9XXzlQVmtSWWF0OU5NWEJXbWVtUEVTMk0wZ2haUXNPUDBQN2VKZDFPTWhqTVR5QUMta3FHbFF4WkVCNUZxZUtEUy12ZjRuUm1XSExVcHkycXluUHZ5ODBPOVpHbXFTd19R?oc=5",
+          "published_at": "2026-12-24T09:45:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "b382beafb26e6b358852"
+      ],
+      "fraud_themes": [],
+      "headline_variations": [
+        {
+          "title": "Retired Winnipeg couple loses $26,000 in suspected online banking fraud - Philippine Canadian Inquirer",
+          "publisher": "Philippine Canadian Inquirer",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPek83bGJsZjNCYlBKaDExWVZGaGJiMmtNbkJfdUlrLTlrUzRWLUNNcl9NbEpQaTdDSGR2Q2RCMGhCZ29Ta1hhWmZvZVd2cV9XXzlQVmtSWWF0OU5NWEJXbWVtUEVTMk0wZ2haUXNPUDBQN2VKZDFPTWhqTVR5QUMta3FHbFF4WkVCNUZxZUtEUy12ZjRuUm1XSExVcHkycXluUHZ5ODBPOVpHbXFTd19R?oc=5",
+          "published_at": "2026-12-24T09:45:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "canadian_location_or_reference",
+      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
     {
       "id": "report-d0b48ffda5b26906f3ae",
       "title": "Cash Demand Surges in Canada, Fueled by Cyberattack Fears and Confusion Over Deposit Insurance - BigGo Finance",
@@ -74,9 +140,9 @@
       "title": "Canadian Man Loses Funds in Bitcoin Scam as Ottawa Weighs Crypto ATM Limits - Crypto Economy",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVHRqN3NRbGtaZjM3dnRwYmM5WXJHR3AzdWF1Um95TXRCNFhEVFNoQjQyY3FWUUlzVnFkSUhFSDVjWVJxNXYxOEoxV20wSE9kaUlHclh6Ry1kd3N6R05la0cwRHZvVE4zbmttdXBPWEtrZm9NcWtTQ0VhU09rT29iTHU1SEc1RmswV0gwX0pXTnZnUXpqZ3NYQWtYSDI3RERWUi1BVTJ3?oc=5",
       "publisher": "Crypto Economy",
-      "published_at": "2026-12-23T22:37:42+00:00",
+      "published_at": "2026-12-24T01:01:37+00:00",
       "first_seen_at": "2026-12-23T22:47:23+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Crypto investment and exchange"
       ],
@@ -102,7 +168,7 @@
           "title": "Canadian Man Loses Funds in Bitcoin Scam as Ottawa Weighs Crypto ATM Limits - Crypto Economy",
           "publisher": "Crypto Economy",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVHRqN3NRbGtaZjM3dnRwYmM5WXJHR3AzdWF1Um95TXRCNFhEVFNoQjQyY3FWUUlzVnFkSUhFSDVjWVJxNXYxOEoxV20wSE9kaUlHclh6Ry1kd3N6R05la0cwRHZvVE4zbmttdXBPWEtrZm9NcWtTQ0VhU09rT29iTHU1SEc1RmswV0gwX0pXTnZnUXpqZ3NYQWtYSDI3RERWUi1BVTJ3?oc=5",
-          "published_at": "2026-12-23T22:37:42+00:00",
+          "published_at": "2026-12-24T01:01:37+00:00",
           "discovery_channel": "recent"
         }
       ],
@@ -123,7 +189,7 @@
           "title": "Canadian Man Loses Funds in Bitcoin Scam as Ottawa Weighs Crypto ATM Limits - Crypto Economy",
           "publisher": "Crypto Economy",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVHRqN3NRbGtaZjM3dnRwYmM5WXJHR3AzdWF1Um95TXRCNFhEVFNoQjQyY3FWUUlzVnFkSUhFSDVjWVJxNXYxOEoxV20wSE9kaUlHclh6Ry1kd3N6R05la0cwRHZvVE4zbmttdXBPWEtrZm9NcWtTQ0VhU09rT29iTHU1SEc1RmswV0gwX0pXTnZnUXpqZ3NYQWtYSDI3RERWUi1BVTJ3?oc=5",
-          "published_at": "2026-12-23T22:37:42+00:00",
+          "published_at": "2026-12-24T01:01:37+00:00",
           "discovery_channel": "recent"
         }
       ],
@@ -142,7 +208,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-23T22:09:23+00:00",
       "first_seen_at": "2026-12-23T22:47:22+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
       "topics": [
         "Credit unions and fintech"
       ],
@@ -206,7 +272,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-23T21:39:49+00:00",
       "first_seen_at": "2026-12-24T03:09:00+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -265,7 +331,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-23T21:08:01+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -329,7 +395,7 @@
       "publisher": "CFWE",
       "published_at": "2026-12-23T20:46:38+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -382,7 +448,7 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
-      "id": "report-90077edd491ab1f21003",
+      "id": "report-f65a1e56ef494891bea5",
       "title": "2 suspects arrested in fraud probe involving over 13,000 gift cards, police say - CBC",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTRXNhbUMtOFpfdTdFY3d1SS1XbVpqeEtVeVZnR3F2VlRQVnNSQ0o1Y0tuVUJqcVhtZnhWeC14Vm9SQ3JZd0NNYTJqZkp5WWRrb0F3NjN5WTZzeEdHLVZ3R1oxWmJBMzlyOGpscDZ3WEZ2WVZmQkJz?oc=5",
       "publisher": "CBC",
@@ -411,6 +477,13 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTRXNhbUMtOFpfdTdFY3d1SS1XbVpqeEtVeVZnR3F2VlRQVnNSQ0o1Y0tuVUJqcVhtZnhWeC14Vm9SQ3JZd0NNYTJqZkp5WWRrb0F3NjN5WTZzeEdHLVZ3R1oxWmJBMzlyOGpscDZ3WEZ2WVZmQkJz?oc=5",
           "published_at": "2026-12-23T19:50:59+00:00",
           "discovery_channel": "recent"
+        },
+        {
+          "title": "2 arrested in fraud probe involving over 13,000 gift cards, police say - CBC",
+          "publisher": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTRXNhbUMtOFpfdTdFY3d1SS1XbVpqeEtVeVZnR3F2VlRQVnNSQ0o1Y0tuVUJqcVhtZnhWeC14Vm9SQ3JZd0NNYTJqZkp5WWRrb0F3NjN5WTZzeEdHLVZ3R1oxWmJBMzlyOGpscDZ3WEZ2WVZmQkJz?oc=5",
+          "published_at": "2026-12-23T19:50:59+00:00",
+          "discovery_channel": "recent"
         }
       ],
       "number_of_article_links": 1,
@@ -420,7 +493,8 @@
       "review_status": "requires_source_review",
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
       "article_ids": [
-        "454ff53076ceec41aed2"
+        "454ff53076ceec41aed2",
+        "0f05cc470938b0fdac36"
       ],
       "fraud_themes": [],
       "headline_variations": [
@@ -430,11 +504,18 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTRXNhbUMtOFpfdTdFY3d1SS1XbVpqeEtVeVZnR3F2VlRQVnNSQ0o1Y0tuVUJqcVhtZnhWeC14Vm9SQ3JZd0NNYTJqZkp5WWRrb0F3NjN5WTZzeEdHLVZ3R1oxWmJBMzlyOGpscDZ3WEZ2WVZmQkJz?oc=5",
           "published_at": "2026-12-23T19:50:59+00:00",
           "discovery_channel": "recent"
+        },
+        {
+          "title": "2 arrested in fraud probe involving over 13,000 gift cards, police say - CBC",
+          "publisher": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTRXNhbUMtOFpfdTdFY3d1SS1XbVpqeEtVeVZnR3F2VlRQVnNSQ0o1Y0tuVUJqcVhtZnhWeC14Vm9SQ3JZd0NNYTJqZkp5WWRrb0F3NjN5WTZzeEdHLVZ3R1oxWmJBMzlyOGpscDZ3WEZ2WVZmQkJz?oc=5",
+          "published_at": "2026-12-23T19:50:59+00:00",
+          "discovery_channel": "recent"
         }
       ],
-      "variation_count": 1,
+      "variation_count": 2,
       "source_count": 1,
-      "underlying_headline_count": 1,
+      "underlying_headline_count": 2,
       "geographic_relevance": "geography_unresolved",
       "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
       "grouping_basis": "conservative_headline_similarity_within_10_days",
@@ -443,11 +524,11 @@
     {
       "id": "report-b2119d824bd3af477973",
       "title": "4 arrested, 3 charged with murder in 2023 Renfrew shooting death - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1Bwa1IzN2pKZWdGcFFsRnhWdzN6ZDlzd09oUFp4WTdYYTRYRThMNlFka2wtdzl6TkZLeFY0Tm9OdTZoSTBWYmNXdTdHTGIxbXFGUE16eDhLSU5VUk9jUnY5Q21ia2RyNDNnTV82TVcyZGpCOHdZVExSU2U2YnNpOEpybFdYaHdmSnJxZFd1YVJhdkdtOTRGNUxDUjVFa0Y3WXZZOQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYmpRYTItVUJrbHZFRXVKUE5KTW1TNHJ6VTNEcjlVQXNuemQ5aFFuV1VOc1o4bHVjRjNMdnR2ZWRBanJ2RmthdVpiYWF2d3VOVjNhN3ZkMTQ1cnM5U2g0ZjQ2eEwtcmN2MUlIWGxaajJTUURxRXFFT05GaVBxbzBwRWFHR0EzOXYtZktVNzJ2ZHlYTjdXVUJReVZqLV9lREZPYVBVOEw5NWh1eDgyWkJYag?oc=5",
       "publisher": "CTV News",
       "published_at": "2026-12-23T19:50:37+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-23T22:47:21+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -467,7 +548,7 @@
         {
           "title": "4 arrested, 3 charged with murder in 2023 Renfrew shooting death - CTV News",
           "publisher": "CTV News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1Bwa1IzN2pKZWdGcFFsRnhWdzN6ZDlzd09oUFp4WTdYYTRYRThMNlFka2wtdzl6TkZLeFY0Tm9OdTZoSTBWYmNXdTdHTGIxbXFGUE16eDhLSU5VUk9jUnY5Q21ia2RyNDNnTV82TVcyZGpCOHdZVExSU2U2YnNpOEpybFdYaHdmSnJxZFd1YVJhdkdtOTRGNUxDUjVFa0Y3WXZZOQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYmpRYTItVUJrbHZFRXVKUE5KTW1TNHJ6VTNEcjlVQXNuemQ5aFFuV1VOc1o4bHVjRjNMdnR2ZWRBanJ2RmthdVpiYWF2d3VOVjNhN3ZkMTQ1cnM5U2g0ZjQ2eEwtcmN2MUlIWGxaajJTUURxRXFFT05GaVBxbzBwRWFHR0EzOXYtZktVNzJ2ZHlYTjdXVUJReVZqLV9lREZPYVBVOEw5NWh1eDgyWkJYag?oc=5",
           "published_at": "2026-12-23T19:50:37+00:00",
           "discovery_channel": "recent"
         }
@@ -486,7 +567,7 @@
         {
           "title": "4 arrested, 3 charged with murder in 2023 Renfrew shooting death - CTV News",
           "publisher": "CTV News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1Bwa1IzN2pKZWdGcFFsRnhWdzN6ZDlzd09oUFp4WTdYYTRYRThMNlFka2wtdzl6TkZLeFY0Tm9OdTZoSTBWYmNXdTdHTGIxbXFGUE16eDhLSU5VUk9jUnY5Q21ia2RyNDNnTV82TVcyZGpCOHdZVExSU2U2YnNpOEpybFdYaHdmSnJxZFd1YVJhdkdtOTRGNUxDUjVFa0Y3WXZZOQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYmpRYTItVUJrbHZFRXVKUE5KTW1TNHJ6VTNEcjlVQXNuemQ5aFFuV1VOc1o4bHVjRjNMdnR2ZWRBanJ2RmthdVpiYWF2d3VOVjNhN3ZkMTQ1cnM5U2g0ZjQ2eEwtcmN2MUlIWGxaajJTUURxRXFFT05GaVBxbzBwRWFHR0EzOXYtZktVNzJ2ZHlYTjdXVUJReVZqLV9lREZPYVBVOEw5NWh1eDgyWkJYag?oc=5",
           "published_at": "2026-12-23T19:50:37+00:00",
           "discovery_channel": "recent"
         }
@@ -506,7 +587,7 @@
       "publisher": "RED FM Canada",
       "published_at": "2026-12-23T19:26:36+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -640,7 +721,7 @@
       "publisher": "Cryptopolitan",
       "published_at": "2026-12-23T18:45:48+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Crypto investment and exchange",
         "Investment schemes",
@@ -705,7 +786,7 @@
       "publisher": "Travel Industry Today",
       "published_at": "2026-12-23T17:54:29+00:00",
       "first_seen_at": "2026-12-23T10:45:57+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -766,7 +847,7 @@
       "publisher": "CityNews Toronto",
       "published_at": "2026-12-23T17:16:00+00:00",
       "first_seen_at": "2026-12-23T17:50:18+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -832,7 +913,7 @@
       "publisher": "insauga.com",
       "published_at": "2026-12-23T16:33:26+00:00",
       "first_seen_at": "2026-12-23T17:50:18+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -891,9 +972,10 @@
       "publisher": "CTV News",
       "published_at": "2026-12-23T15:40:49+00:00",
       "first_seen_at": "2026-12-23T17:50:18+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
-        "Police investigations"
+        "Police investigations",
+        "Scams and victims"
       ],
       "category": "Reported fraud",
       "evidence_status": "unverified_grouped_reporting",
@@ -950,7 +1032,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-23T14:45:34+00:00",
       "first_seen_at": "2026-12-23T17:50:17+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -1132,8 +1214,9 @@
       "publisher": "South China Morning Post",
       "published_at": "2026-12-23T13:19:28+00:00",
       "first_seen_at": "2026-12-23T17:50:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
+        "Bank and customer fraud",
         "Social media scam reports"
       ],
       "category": "Cyber and account compromise",
@@ -1187,13 +1270,77 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
+      "id": "report-c394ba3e4e928deecb5b",
+      "title": "Fido admits 'fraudulent' account was opened in Ottawa woman's name - CBC",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdVdEM0x0VWlnUFJ2SVNTcUU2dUlWRzhEUUdSdlZCc1l2eUphSVZ6dk1YMFJ1N3BXMTlkcndnTElkRTdJTmFzYWttX3pVV1dtdlFsVG1qXzgwUDI0em1XUzl3MW9uSnNNeF9kOXkxUDNsQ2gtU0FDYldmYi1yWFkxSmVJeWJ4OERWQ2kyVDN1VzZJZw?oc=5",
+      "publisher": "CBC",
+      "published_at": "2026-12-23T09:04:43+00:00",
+      "first_seen_at": "2026-12-24T10:10:05+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
+      "topics": [
+        "Fraud research and reports"
+      ],
+      "category": "Reported fraud",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "headline_only",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "map_location": "Ottawa, Ontario",
+      "map_latitude": 45.4215,
+      "map_longitude": -75.6972,
+      "map_province": "ON",
+      "map_role": "headline city mention only; incident location unverified",
+      "article_links": [
+        {
+          "title": "Fido admits 'fraudulent' account was opened in Ottawa woman's name - CBC",
+          "publisher": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdVdEM0x0VWlnUFJ2SVNTcUU2dUlWRzhEUUdSdlZCc1l2eUphSVZ6dk1YMFJ1N3BXMTlkcndnTElkRTdJTmFzYWttX3pVV1dtdlFsVG1qXzgwUDI0em1XUzl3MW9uSnNNeF9kOXkxUDNsQ2gtU0FDYldmYi1yWFkxSmVJeWJ4OERWQ2kyVDN1VzZJZw?oc=5",
+          "published_at": "2026-12-23T09:04:43+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "240f6264b19cd9457e98"
+      ],
+      "fraud_themes": [],
+      "headline_variations": [
+        {
+          "title": "Fido admits 'fraudulent' account was opened in Ottawa woman's name - CBC",
+          "publisher": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdVdEM0x0VWlnUFJ2SVNTcUU2dUlWRzhEUUdSdlZCc1l2eUphSVZ6dk1YMFJ1N3BXMTlkcndnTElkRTdJTmFzYWttX3pVV1dtdlFsVG1qXzgwUDI0em1XUzl3MW9uSnNNeF9kOXkxUDNsQ2gtU0FDYldmYi1yWFkxSmVJeWJ4OERWQ2kyVDN1VzZJZw?oc=5",
+          "published_at": "2026-12-23T09:04:43+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "canadian_location_or_reference",
+      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
       "id": "report-e44b174ce2404e5a206a",
       "title": "Woman charged with fraud, theft after $140,000 withdrawn under power of attorney - CTV News",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSW9VYk4ycGlYakRRMHpZbl91TV9wZHV3NjhZdThVbVU0WFg4WEY3ZW5nUEg3TzRpUWxFVG9GS21NSVFCX0UwMHhaRER1OHp3OHF5b3JkWDRyaEMzNnJFdy1QaDhnLWdNR005eTZ2ZnVMalI1Rno1RGE5SE1FV2JPdDFQWjlzdkdfMlpMM1V5Mjlmc01tQzlOVlZBeTlPVlRoZmlWMkEzbUVrX1FMUnhKOGRHRi14V1JybE03WjRxUGZacWRF?oc=5",
       "publisher": "CTV News",
       "published_at": "2026-12-22T23:13:00+00:00",
       "first_seen_at": "2026-12-22T23:29:55+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -1315,7 +1462,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-22T22:17:14+00:00",
       "first_seen_at": "2026-12-22T23:29:54+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -1379,7 +1526,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-22T22:05:00+00:00",
       "first_seen_at": "2026-12-23T10:45:58+00:00",
-      "last_observed_at": "2026-12-23T22:47:21+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -1631,7 +1778,7 @@
       "publisher": "CP24",
       "published_at": "2026-12-22T21:38:41+00:00",
       "first_seen_at": "2026-12-23T03:34:28+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -1754,6 +1901,69 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
+      "id": "report-445f0be8ebd318d3309c",
+      "title": "Guelph man loses $12K in Bitcoin scam after callers pose as police - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1JldExGNUo0T3lnUUlQS3BfSk1IYUp4cWZjbXg2TXVGckZBcnh1c2IzaUctLUtrazVCOFczQlVya3dYUFRaS2U4VEhHVUtfaUdkY05yY3NTQ3JXUmplREY3OHY3WENmY3o1cjhwbU9uYjcwYXFUdWw2QkhHaW1SWmNCQnJYVWRlZUVWWTVhcl9uSkdzZlNyX1FfQ09zNWZYTHY4d3dlZDRtVXFmZk1FSld6Uk0zczlDWXZaX2V3?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-22T17:57:19+00:00",
+      "first_seen_at": "2026-12-24T10:10:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
+      "topics": [
+        "Scams and victims"
+      ],
+      "category": "Scam and victim reports",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [
+        "$12K"
+      ],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "title": "Guelph man loses $12K in Bitcoin scam after callers pose as police - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1JldExGNUo0T3lnUUlQS3BfSk1IYUp4cWZjbXg2TXVGckZBcnh1c2IzaUctLUtrazVCOFczQlVya3dYUFRaS2U4VEhHVUtfaUdkY05yY3NTQ3JXUmplREY3OHY3WENmY3o1cjhwbU9uYjcwYXFUdWw2QkhHaW1SWmNCQnJYVWRlZUVWWTVhcl9uSkdzZlNyX1FfQ09zNWZYTHY4d3dlZDRtVXFmZk1FSld6Uk0zczlDWXZaX2V3?oc=5",
+          "published_at": "2026-12-22T17:57:19+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "40f22ea144513c30b4fe"
+      ],
+      "fraud_themes": [
+        "Investment & crypto scams"
+      ],
+      "headline_variations": [
+        {
+          "title": "Guelph man loses $12K in Bitcoin scam after callers pose as police - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1JldExGNUo0T3lnUUlQS3BfSk1IYUp4cWZjbXg2TXVGckZBcnh1c2IzaUctLUtrazVCOFczQlVya3dYUFRaS2U4VEhHVUtfaUdkY05yY3NTQ3JXUmplREY3OHY3WENmY3o1cjhwbU9uYjcwYXFUdWw2QkhHaW1SWmNCQnJYVWRlZUVWWTVhcl9uSkdzZlNyX1FfQ09zNWZYTHY4d3dlZDRtVXFmZk1FSld6Uk0zczlDWXZaX2V3?oc=5",
+          "published_at": "2026-12-22T17:57:19+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "geography_unresolved",
+      "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
       "id": "report-74686d3a8526dc385092",
       "title": "Novice driver charged with impaired driving in Leamington - CTV News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLU9mdWN3dE1pR09EdDdLSXYwYnFiUGVoWW5pUDVHTUc0RkhOZGdrMlJDMmtKaUpUdENxUU5FcGRtRl9nSDh4czVkZnhkYk5Ra3FpT0tSQlBEZHlTTk5RZlNjWmdqb3g0M3pCSDhZOWhNeHZvME5DWjhjTTVwZW5CYTJ5UWkyQy1NSENTZTFYMEdmUlE5S2phUG0zTWhjUQ?oc=5",
@@ -1819,7 +2029,7 @@
       "publisher": "kalkine.ca",
       "published_at": "2026-12-22T16:44:00+00:00",
       "first_seen_at": "2026-12-22T18:13:19+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -1944,7 +2154,7 @@
       "publisher": "Forex Quebec",
       "published_at": "2026-12-22T16:09:55+00:00",
       "first_seen_at": "2026-12-22T23:29:56+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Digital banking and fintech"
       ],
@@ -2005,7 +2215,7 @@
       "publisher": "Turkville",
       "published_at": "2026-12-22T15:51:53+00:00",
       "first_seen_at": "2026-12-22T18:13:17+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -2066,7 +2276,7 @@
       "publisher": "SOCRadar",
       "published_at": "2026-12-22T15:50:30+00:00",
       "first_seen_at": "2026-12-22T18:13:17+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -2257,7 +2467,7 @@
       "publisher": "SOCRadar",
       "published_at": "2026-12-22T12:48:09+00:00",
       "first_seen_at": "2026-12-22T18:13:17+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -2379,7 +2589,7 @@
       "publisher": "Yahoo News Canada",
       "published_at": "2026-12-22T10:00:00+00:00",
       "first_seen_at": "2026-12-22T11:22:34+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -2438,7 +2648,7 @@
       "publisher": "SOCRadar",
       "published_at": "2026-12-22T09:55:49+00:00",
       "first_seen_at": "2026-12-22T18:13:17+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -2497,7 +2707,7 @@
       "publisher": "Dosya Haber",
       "published_at": "2026-12-22T09:49:49+00:00",
       "first_seen_at": "2026-12-22T18:13:17+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -2558,7 +2768,7 @@
       "publisher": "SOCRadar",
       "published_at": "2026-12-22T09:49:48+00:00",
       "first_seen_at": "2026-12-22T11:22:34+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -2806,7 +3016,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-21T23:10:20+00:00",
       "first_seen_at": "2026-12-21T23:32:55+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -3049,7 +3259,7 @@
       "publisher": "Yahoo! Finance Canada",
       "published_at": "2026-12-21T22:03:08+00:00",
       "first_seen_at": "2026-12-22T04:06:49+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -3111,7 +3321,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-21T20:55:00+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -3172,7 +3382,7 @@
       "publisher": "Yahoo! Finance Canada",
       "published_at": "2026-12-21T20:21:18+00:00",
       "first_seen_at": "2026-12-22T18:13:17+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -3232,7 +3442,7 @@
       "publisher": "Startup Fortune",
       "published_at": "2026-12-21T20:21:12+00:00",
       "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -3433,7 +3643,7 @@
       "publisher": "SOCRadar",
       "published_at": "2026-12-21T19:40:14+00:00",
       "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -3499,7 +3709,7 @@
       "publisher": "SOCRadar",
       "published_at": "2026-12-21T19:40:06+00:00",
       "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -3558,7 +3768,7 @@
       "publisher": "SOCRadar",
       "published_at": "2026-12-21T19:38:16+00:00",
       "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -3619,7 +3829,7 @@
       "publisher": "SOCRadar",
       "published_at": "2026-12-21T19:32:04+00:00",
       "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -3678,7 +3888,7 @@
       "publisher": "CityNews Edmonton",
       "published_at": "2026-12-21T19:12:19+00:00",
       "first_seen_at": "2026-12-21T23:32:52+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
       "topics": [
         "Investment schemes"
       ],
@@ -3746,7 +3956,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-21T17:49:13+00:00",
       "first_seen_at": "2026-12-22T04:06:49+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -3865,13 +4075,75 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
+      "id": "report-4b489c5b99b62c4f9053",
+      "title": "CDIC Apologizes After Cyberattack Deposit Post Sparks Backlash - iPhone in Canada",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IU29DLWRsdF93b0dldVhNNFB2SnlNWVd3Wl95MXZpZ1REeFNacG9IZU5jbWpCQXRQNTl4YnZXTGlfT0NSaHdlS3VMSUNvU25tUk90VS1kSG84aDlzdE5NTVlwc05SSkVxUjFTR3kwaFpwa1dpYTBtaWhvZHdsM1E?oc=5",
+      "publisher": "iPhone in Canada",
+      "published_at": "2026-12-21T17:25:03+00:00",
+      "first_seen_at": "2026-12-21T23:32:51+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
+      "topics": [
+        "Bank and customer fraud",
+        "Social media scam reports"
+      ],
+      "category": "Cyber and account compromise",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "title": "CDIC Apologizes After Cyberattack Deposit Post Sparks Backlash - iPhone in Canada",
+          "publisher": "iPhone in Canada",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IU29DLWRsdF93b0dldVhNNFB2SnlNWVd3Wl95MXZpZ1REeFNacG9IZU5jbWpCQXRQNTl4YnZXTGlfT0NSaHdlS3VMSUNvU25tUk90VS1kSG84aDlzdE5NTVlwc05SSkVxUjFTR3kwaFpwa1dpYTBtaWhvZHdsM1E?oc=5",
+          "published_at": "2026-12-21T17:25:03+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "0d4797cc64c39b7d48f2"
+      ],
+      "fraud_themes": [
+        "Digital fraud & cybercrime"
+      ],
+      "headline_variations": [
+        {
+          "title": "CDIC Apologizes After Cyberattack Deposit Post Sparks Backlash - iPhone in Canada",
+          "publisher": "iPhone in Canada",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IU29DLWRsdF93b0dldVhNNFB2SnlNWVd3Wl95MXZpZ1REeFNacG9IZU5jbWpCQXRQNTl4YnZXTGlfT0NSaHdlS3VMSUNvU25tUk90VS1kSG84aDlzdE5NTVlwc05SSkVxUjFTR3kwaFpwa1dpYTBtaWhvZHdsM1E?oc=5",
+          "published_at": "2026-12-21T17:25:03+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "canadian_location_or_reference",
+      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
       "id": "report-bfc70cd3c59329a38af7",
       "title": "Alberta fugitive wanted on Canada-wide warrant arrested in Vancouver - CTV News",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXBnVmc1MC01c3ZfN2FsZ0JIYTdsSDVoQXl5TmNabGJhMHlkM0dzUkgxMVd3cExkUUpLZXhpNzlrS2d4UXRlRnFoY2IzRDdiRXpvd1VYM0RGQ0dfTFVMZmhCaTI0NmZCS0dDUFN5dDN5cEpnS0dOY1lBNlZDcWxUeGZ6SU1feWlnRmxnejR5VHZmN1cwV3BrekZWclBYWlFGTTBFQ0w4dUhsNjBo?oc=5",
       "publisher": "CTV News",
       "published_at": "2026-12-21T17:20:20+00:00",
       "first_seen_at": "2026-12-21T23:32:52+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
       "topics": [
         "Investment schemes",
         "Police investigations",
@@ -3937,7 +4209,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-21T17:11:28+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -4001,7 +4273,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-21T17:05:56+00:00",
       "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -4045,68 +4317,6 @@
           "publisher": "arabcanadanews.ca",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQblhzQUszYUxkWWZyc1kzVkhiamJpWGNiN1lReFhRYUVJeEJYUGNQYXVuQWc1ckVXNHZqMmo0SnZzbzI4dTBfMVNRa2wyYWRuYnFWVTRybG9DbGdBcmItMGJtNm9HN3F1V2dJc0prS0xMNDI0TFk0VUU1NnRaMWdtUWVnZDV3Uk83NmtQbDBVeE5WX01kRGtlVnJQNktMS1Z1THR0MENWcFFJM2FIMHJoLTllRDh0TjhzSnZUQjlDSWFxdVV6djNGcGJYOWk2NTZ5OUVyNzE1cw?oc=5",
           "published_at": "2026-12-21T17:05:56+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "variation_count": 1,
-      "source_count": 1,
-      "underlying_headline_count": 1,
-      "geographic_relevance": "canadian_location_or_reference",
-      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
-      "grouping_basis": "conservative_headline_similarity_within_10_days",
-      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
-    },
-    {
-      "id": "report-4b489c5b99b62c4f9053",
-      "title": "CDIC Apologizes After Cyberattack Deposit Post Sparks Backlash - iPhone in Canada",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IU29DLWRsdF93b0dldVhNNFB2SnlNWVd3Wl95MXZpZ1REeFNacG9IZU5jbWpCQXRQNTl4YnZXTGlfT0NSaHdlS3VMSUNvU25tUk90VS1kSG84aDlzdE5NTVlwc05SSkVxUjFTR3kwaFpwa1dpYTBtaWhvZHdsM1E?oc=5",
-      "publisher": "iPhone in Canada",
-      "published_at": "2026-12-21T17:02:04+00:00",
-      "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
-      "topics": [
-        "Bank and customer fraud",
-        "Social media scam reports"
-      ],
-      "category": "Cyber and account compromise",
-      "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "title": "CDIC Apologizes After Cyberattack Deposit Post Sparks Backlash - iPhone in Canada",
-          "publisher": "iPhone in Canada",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IU29DLWRsdF93b0dldVhNNFB2SnlNWVd3Wl95MXZpZ1REeFNacG9IZU5jbWpCQXRQNTl4YnZXTGlfT0NSaHdlS3VMSUNvU25tUk90VS1kSG84aDlzdE5NTVlwc05SSkVxUjFTR3kwaFpwa1dpYTBtaWhvZHdsM1E?oc=5",
-          "published_at": "2026-12-21T17:02:04+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
-      "article_ids": [
-        "0d4797cc64c39b7d48f2"
-      ],
-      "fraud_themes": [
-        "Digital fraud & cybercrime"
-      ],
-      "headline_variations": [
-        {
-          "title": "CDIC Apologizes After Cyberattack Deposit Post Sparks Backlash - iPhone in Canada",
-          "publisher": "iPhone in Canada",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IU29DLWRsdF93b0dldVhNNFB2SnlNWVd3Wl95MXZpZ1REeFNacG9IZU5jbWpCQXRQNTl4YnZXTGlfT0NSaHdlS3VMSUNvU25tUk90VS1kSG84aDlzdE5NTVlwc05SSkVxUjFTR3kwaFpwa1dpYTBtaWhvZHdsM1E?oc=5",
-          "published_at": "2026-12-21T17:02:04+00:00",
           "discovery_channel": "recent"
         }
       ],
@@ -4191,7 +4401,7 @@
       "publisher": "insauga.com",
       "published_at": "2026-12-21T16:30:20+00:00",
       "first_seen_at": "2026-12-21T16:48:14+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations",
         "Scams and victims"
@@ -4251,7 +4461,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-21T16:01:57+00:00",
       "first_seen_at": "2026-12-24T03:09:00+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -4310,7 +4520,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-21T15:53:36+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -4430,7 +4640,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-21T15:16:54+00:00",
       "first_seen_at": "2026-12-21T23:32:53+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -4489,7 +4699,7 @@
       "publisher": "Bloomberg.com",
       "published_at": "2026-12-21T15:03:18+00:00",
       "first_seen_at": "2026-12-21T07:08:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -4566,7 +4776,7 @@
       "publisher": "Yahoo News Canada",
       "published_at": "2026-12-21T14:16:26+00:00",
       "first_seen_at": "2026-12-22T11:22:36+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -4822,7 +5032,7 @@
       "publisher": "Galaxy Television",
       "published_at": "2026-12-21T11:58:48+00:00",
       "first_seen_at": "2026-12-21T16:48:14+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Crypto investment and exchange",
         "Scams and victims"
@@ -5010,7 +5220,7 @@
       "publisher": "Around Prague",
       "published_at": "2026-12-21T04:55:09+00:00",
       "first_seen_at": "2026-12-21T07:08:25+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Social media scam reports"
       ],
@@ -5198,7 +5408,7 @@
       "publisher": "The Globe and Mail",
       "published_at": "2026-12-21T02:45:51+00:00",
       "first_seen_at": "2026-12-21T07:08:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Bank and customer fraud",
         "Digital banking and fintech",
@@ -5323,7 +5533,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-20T23:55:57+00:00",
       "first_seen_at": "2026-12-20T17:58:40+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -5444,7 +5654,7 @@
       "publisher": "Forex Quebec",
       "published_at": "2026-12-20T19:46:38+00:00",
       "first_seen_at": "2026-12-21T16:48:14+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Bank and customer fraud",
         "Crypto investment and exchange",
@@ -5507,7 +5717,7 @@
       "publisher": "Livemint",
       "published_at": "2026-12-20T17:44:57+00:00",
       "first_seen_at": "2026-12-20T17:58:40+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -5566,7 +5776,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-20T17:33:23+00:00",
       "first_seen_at": "2026-12-20T17:58:40+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -5692,7 +5902,7 @@
       "publisher": "Kingy AI",
       "published_at": "2026-12-20T16:45:56+00:00",
       "first_seen_at": "2026-12-20T17:58:40+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
       "topics": [
         "Bank and customer fraud",
         "Credit unions and fintech",
@@ -5877,7 +6087,7 @@
       "publisher": "NWONewsWatch.com",
       "published_at": "2026-12-20T15:00:00+00:00",
       "first_seen_at": "2026-12-20T17:58:41+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -5995,9 +6205,9 @@
       "title": "About 350,000 Albertans may be affected by cyberattack, province says - CBC",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFNZbnZWSElXQWJWckUtNGp3MUlXd3FoNEJTQWJXSnNab0ZYOGs2Z2ZINnJkSGZIdHc3NjM4SVQ1cy1HbDRraWxyNlRjc2cyU1oyMWxyQWhiZHhKTEVfeVdQdzMwZE01OTZoWEpScElhRHdLMmt1NzJRbURHQmRzMEc5aWhmeTEyUUtFSmVySzBvbkw2Mmc?oc=5",
       "publisher": "CBC",
-      "published_at": "2026-12-19T21:06:16+00:00",
+      "published_at": "2026-12-19T21:22:59+00:00",
       "first_seen_at": "2026-12-20T07:00:14+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports"
@@ -6019,7 +6229,7 @@
           "title": "About 350,000 Albertans may be affected by cyberattack, province says - CBC",
           "publisher": "CBC",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFNZbnZWSElXQWJWckUtNGp3MUlXd3FoNEJTQWJXSnNab0ZYOGs2Z2ZINnJkSGZIdHc3NjM4SVQ1cy1HbDRraWxyNlRjc2cyU1oyMWxyQWhiZHhKTEVfeVdQdzMwZE01OTZoWEpScElhRHdLMmt1NzJRbURHQmRzMEc5aWhmeTEyUUtFSmVySzBvbkw2Mmc?oc=5",
-          "published_at": "2026-12-19T21:06:16+00:00",
+          "published_at": "2026-12-19T21:22:59+00:00",
           "discovery_channel": "recent"
         }
       ],
@@ -6040,7 +6250,7 @@
           "title": "About 350,000 Albertans may be affected by cyberattack, province says - CBC",
           "publisher": "CBC",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFNZbnZWSElXQWJWckUtNGp3MUlXd3FoNEJTQWJXSnNab0ZYOGs2Z2ZINnJkSGZIdHc3NjM4SVQ1cy1HbDRraWxyNlRjc2cyU1oyMWxyQWhiZHhKTEVfeVdQdzMwZE01OTZoWEpScElhRHdLMmt1NzJRbURHQmRzMEc5aWhmeTEyUUtFSmVySzBvbkw2Mmc?oc=5",
-          "published_at": "2026-12-19T21:06:16+00:00",
+          "published_at": "2026-12-19T21:22:59+00:00",
           "discovery_channel": "recent"
         }
       ],
@@ -6173,6 +6383,65 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
+      "id": "report-d43ab1102b3b5eed5200",
+      "title": "Gift card scam warning from Windsor police - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObjJQdkV4R3Ewa1ZHaGNtallqamhaYTNnUE5UbGdNM0VJbXkzRGFkUmJ5RU1tZ2pBbThWSTR4Vlp4OGRON0NzZy1peGNicHMyNElWU19LUnhLbTJTRXRjSlZZTTZJaEhNSFVNeW5qNXFUblBNY2lpUnFNWF9FOXU3SDRhbTBVbVdNcnc?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-18T19:52:05+00:00",
+      "first_seen_at": "2026-12-24T10:10:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
+      "topics": [
+        "Scams and victims"
+      ],
+      "category": "Scam and victim reports",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "title": "Gift card scam warning from Windsor police - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObjJQdkV4R3Ewa1ZHaGNtallqamhaYTNnUE5UbGdNM0VJbXkzRGFkUmJ5RU1tZ2pBbThWSTR4Vlp4OGRON0NzZy1peGNicHMyNElWU19LUnhLbTJTRXRjSlZZTTZJaEhNSFVNeW5qNXFUblBNY2lpUnFNWF9FOXU3SDRhbTBVbVdNcnc?oc=5",
+          "published_at": "2026-12-18T19:52:05+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "4b56e118fb6e96eef815"
+      ],
+      "fraud_themes": [],
+      "headline_variations": [
+        {
+          "title": "Gift card scam warning from Windsor police - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObjJQdkV4R3Ewa1ZHaGNtallqamhaYTNnUE5UbGdNM0VJbXkzRGFkUmJ5RU1tZ2pBbThWSTR4Vlp4OGRON0NzZy1peGNicHMyNElWU19LUnhLbTJTRXRjSlZZTTZJaEhNSFVNeW5qNXFUblBNY2lpUnFNWF9FOXU3SDRhbTBVbVdNcnc?oc=5",
+          "published_at": "2026-12-18T19:52:05+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "geography_unresolved",
+      "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
       "id": "report-b99b3a5437046a47304b",
       "title": "OPP charged Elliot Lake man twice within 3 hours - CTV News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMjVYUWVJeEE3OHBVUk81ZEJUZGlmU0JWdjdVNHd4UmxJNW13Z2dydjNMWnBWUm1ueGNVdTE3bjlweVpsdDQxcWZZSFo3Q2UzdUt3aFNMZGZMbUljdzNlcU9KZllEcFE4MUx6LXZPN0NOOW5YQ1RvbC0xTHdvZVl4NkdfSjB1VTJ4bTVwZ1JBY0Nja2g0eUlVeGxSbk92UQ?oc=5",
@@ -6238,7 +6507,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-18T12:46:03+00:00",
       "first_seen_at": "2026-12-18T15:58:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
       "topics": [
         "Investment schemes",
         "Scams and victims"
@@ -6294,73 +6563,13 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
-      "id": "report-bf118e644d67cf2bda5d",
-      "title": "How a Nigerian student used AI to scam a Canadian man out of thousands of dollars - CBC",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEVXUUVUZ21LWjFUcmdxOGRudUJHM0txMHczMFNIZ1lobzFVLVMtT2hUZ2lEU0tLMWVDSFNKWFR1NXBJSVA5OWVFcktsQ25NdDh3R2hldjFnS1pfQ0g0UmJic0M1bXdVY0M1S3Q1SllyNGlxbFFUV1Y0Q3A5VU11TkNXeGJBcUxkb2Y0ekVWQjlOT3BPMDY4MGVzMA?oc=5",
-      "publisher": "CBC",
-      "published_at": "2026-12-18T11:15:34+00:00",
-      "first_seen_at": "2026-12-18T20:28:15+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
-      "topics": [
-        "Crypto investment and exchange",
-        "Scams and victims"
-      ],
-      "category": "Scam and victim reports",
-      "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": true,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "title": "How a Nigerian student used AI to scam a Canadian man out of thousands of dollars - CBC",
-          "publisher": "CBC",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEVXUUVUZ21LWjFUcmdxOGRudUJHM0txMHczMFNIZ1lobzFVLVMtT2hUZ2lEU0tLMWVDSFNKWFR1NXBJSVA5OWVFcktsQ25NdDh3R2hldjFnS1pfQ0g0UmJic0M1bXdVY0M1S3Q1SllyNGlxbFFUV1Y0Q3A5VU11TkNXeGJBcUxkb2Y0ekVWQjlOT3BPMDY4MGVzMA?oc=5",
-          "published_at": "2026-12-18T11:15:34+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
-      "article_ids": [
-        "a37001169507704f3f1e"
-      ],
-      "fraud_themes": [],
-      "headline_variations": [
-        {
-          "title": "How a Nigerian student used AI to scam a Canadian man out of thousands of dollars - CBC",
-          "publisher": "CBC",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEVXUUVUZ21LWjFUcmdxOGRudUJHM0txMHczMFNIZ1lobzFVLVMtT2hUZ2lEU0tLMWVDSFNKWFR1NXBJSVA5OWVFcktsQ25NdDh3R2hldjFnS1pfQ0g0UmJic0M1bXdVY0M1S3Q1SllyNGlxbFFUV1Y0Q3A5VU11TkNXeGJBcUxkb2Y0ekVWQjlOT3BPMDY4MGVzMA?oc=5",
-          "published_at": "2026-12-18T11:15:34+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "variation_count": 1,
-      "source_count": 1,
-      "underlying_headline_count": 1,
-      "geographic_relevance": "canada_linked_international",
-      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
-      "grouping_basis": "conservative_headline_similarity_within_10_days",
-      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
-    },
-    {
       "id": "report-9aa52c3d4763814d2567",
       "title": "A Nigerian student ‘vibe-coded’ a global crypto scam. We stopped it - CBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HSHdCZmFwWUN4MGIzUUtiUkFfeXE4U0xJODBFa1ZyWkhnRG1mSWxrV2xaMndTajdkTDRaUVR6SlpHVjllNHJ4YXlxUWZ5ekV5aDYtOVJCYXpFdw?oc=5",
       "publisher": "CBC",
       "published_at": "2026-12-18T09:06:22+00:00",
       "first_seen_at": "2026-12-19T22:29:57+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Crypto investment and exchange"
       ],
@@ -6411,6 +6620,66 @@
       "underlying_headline_count": 1,
       "geographic_relevance": "international_context_explicit",
       "geographic_relevance_basis": "Foreign country or locality in headline with no explicit Canadian link; publisher location alone is not an event location.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
+      "id": "report-bf118e644d67cf2bda5d",
+      "title": "How a Nigerian student used AI to scam a Canadian man out of thousands of dollars - CBC",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEVXUUVUZ21LWjFUcmdxOGRudUJHM0txMHczMFNIZ1lobzFVLVMtT2hUZ2lEU0tLMWVDSFNKWFR1NXBJSVA5OWVFcktsQ25NdDh3R2hldjFnS1pfQ0g0UmJic0M1bXdVY0M1S3Q1SllyNGlxbFFUV1Y0Q3A5VU11TkNXeGJBcUxkb2Y0ekVWQjlOT3BPMDY4MGVzMA?oc=5",
+      "publisher": "CBC",
+      "published_at": "2026-12-18T09:03:34+00:00",
+      "first_seen_at": "2026-12-18T20:28:15+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
+      "topics": [
+        "Crypto investment and exchange",
+        "Scams and victims"
+      ],
+      "category": "Scam and victim reports",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "title": "How a Nigerian student used AI to scam a Canadian man out of thousands of dollars - CBC",
+          "publisher": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEVXUUVUZ21LWjFUcmdxOGRudUJHM0txMHczMFNIZ1lobzFVLVMtT2hUZ2lEU0tLMWVDSFNKWFR1NXBJSVA5OWVFcktsQ25NdDh3R2hldjFnS1pfQ0g0UmJic0M1bXdVY0M1S3Q1SllyNGlxbFFUV1Y0Q3A5VU11TkNXeGJBcUxkb2Y0ekVWQjlOT3BPMDY4MGVzMA?oc=5",
+          "published_at": "2026-12-18T09:03:34+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "a37001169507704f3f1e"
+      ],
+      "fraud_themes": [],
+      "headline_variations": [
+        {
+          "title": "How a Nigerian student used AI to scam a Canadian man out of thousands of dollars - CBC",
+          "publisher": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEVXUUVUZ21LWjFUcmdxOGRudUJHM0txMHczMFNIZ1lobzFVLVMtT2hUZ2lEU0tLMWVDSFNKWFR1NXBJSVA5OWVFcktsQ25NdDh3R2hldjFnS1pfQ0g0UmJic0M1bXdVY0M1S3Q1SllyNGlxbFFUV1Y0Q3A5VU11TkNXeGJBcUxkb2Y0ekVWQjlOT3BPMDY4MGVzMA?oc=5",
+          "published_at": "2026-12-18T09:03:34+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "canada_linked_international",
+      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
       "grouping_basis": "conservative_headline_similarity_within_10_days",
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
@@ -6483,7 +6752,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-17T23:01:45+00:00",
       "first_seen_at": "2026-12-23T03:34:28+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -6791,7 +7060,7 @@
       "publisher": "Montreal Gazette",
       "published_at": "2026-12-17T19:29:53+00:00",
       "first_seen_at": "2026-12-16T11:33:28+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -6857,7 +7126,7 @@
       "publisher": "Yahoo News Canada",
       "published_at": "2026-12-17T18:38:59+00:00",
       "first_seen_at": "2026-12-17T19:39:27+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Scams and victims",
         "Social media scam reports"
@@ -7040,7 +7309,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-17T07:46:43+00:00",
       "first_seen_at": "2026-12-17T15:01:35+00:00",
-      "last_observed_at": "2026-12-18T02:39:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -7104,7 +7373,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-17T01:09:00+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -7288,7 +7557,7 @@
       "publisher": "Toronto Life",
       "published_at": "2026-12-16T22:00:50+00:00",
       "first_seen_at": "2026-12-17T07:45:01+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -7535,7 +7804,7 @@
       "publisher": "RED FM Canada",
       "published_at": "2026-12-16T17:52:10+00:00",
       "first_seen_at": "2026-12-16T20:26:17+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -7660,7 +7929,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-16T17:18:57+00:00",
       "first_seen_at": "2026-12-16T20:26:16+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
       "topics": [
         "Bank and customer fraud",
         "Money laundering",
@@ -7787,7 +8056,7 @@
       "publisher": "Toronto Police Service",
       "published_at": "2026-12-16T16:45:12+00:00",
       "first_seen_at": "2026-12-17T15:01:35+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports",
         "Police investigations"
@@ -7854,7 +8123,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-16T16:19:03+00:00",
       "first_seen_at": "2026-12-16T20:26:17+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports",
         "Police investigations",
@@ -7974,7 +8243,7 @@
       "publisher": "Toronto Police Service",
       "published_at": "2026-12-16T15:40:09+00:00",
       "first_seen_at": "2026-12-17T07:45:01+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -8257,7 +8526,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-16T12:39:07+00:00",
       "first_seen_at": "2026-12-16T20:26:17+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
       "topics": [
         "Fraud research and reports",
         "Money laundering",
@@ -8320,9 +8589,9 @@
       "title": "Scammers target Manitoba Hydro customers - CTV News",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmU4NVpVVVNHS1dBU0JBaXZTQUoxZl8wbUs3RXltcmw3bXAtdUpnS185TktSeUR0Ql9rdU9ueW1NQjhuOW9MWU9FWm1mU2lkYXJkM25xOVNEQ1RYNjJPZm5HVjZsV2FMcm5iQmpRVi1jc3RfZ2NpUExPS2x5a1RxdDRtbHl0bFR0?oc=5",
       "publisher": "CTV News",
-      "published_at": "2026-12-16T12:24:22+00:00",
+      "published_at": "2026-12-16T08:00:00+00:00",
       "first_seen_at": "2026-12-16T20:26:17+00:00",
-      "last_observed_at": "2026-12-16T20:26:17+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -8343,7 +8612,7 @@
           "title": "Scammers target Manitoba Hydro customers - CTV News",
           "publisher": "CTV News",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmU4NVpVVVNHS1dBU0JBaXZTQUoxZl8wbUs3RXltcmw3bXAtdUpnS185TktSeUR0Ql9rdU9ueW1NQjhuOW9MWU9FWm1mU2lkYXJkM25xOVNEQ1RYNjJPZm5HVjZsV2FMcm5iQmpRVi1jc3RfZ2NpUExPS2x5a1RxdDRtbHl0bFR0?oc=5",
-          "published_at": "2026-12-16T12:24:22+00:00",
+          "published_at": "2026-12-16T08:00:00+00:00",
           "discovery_channel": "recent"
         }
       ],
@@ -8362,7 +8631,7 @@
           "title": "Scammers target Manitoba Hydro customers - CTV News",
           "publisher": "CTV News",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmU4NVpVVVNHS1dBU0JBaXZTQUoxZl8wbUs3RXltcmw3bXAtdUpnS185TktSeUR0Ql9rdU9ueW1NQjhuOW9MWU9FWm1mU2lkYXJkM25xOVNEQ1RYNjJPZm5HVjZsV2FMcm5iQmpRVi1jc3RfZ2NpUExPS2x5a1RxdDRtbHl0bFR0?oc=5",
-          "published_at": "2026-12-16T12:24:22+00:00",
+          "published_at": "2026-12-16T08:00:00+00:00",
           "discovery_channel": "recent"
         }
       ],
@@ -8381,7 +8650,7 @@
       "publisher": "Indo-Canadian Voice",
       "published_at": "2026-12-16T01:49:28+00:00",
       "first_seen_at": "2026-12-16T11:33:28+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -8624,7 +8893,7 @@
       "publisher": "CityNews Kitchener",
       "published_at": "2026-12-15T17:48:11+00:00",
       "first_seen_at": "2026-12-16T20:26:16+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
       "topics": [
         "Bank and customer fraud",
         "Money laundering",
@@ -9155,7 +9424,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-15T08:00:00+00:00",
       "first_seen_at": "2026-12-16T20:26:16+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
       "topics": [
         "Bank and customer fraud",
         "Money laundering",
@@ -9234,7 +9503,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-15T08:00:00+00:00",
       "first_seen_at": "2026-12-16T20:26:17+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -9288,6 +9557,65 @@
       "underlying_headline_count": 1,
       "geographic_relevance": "canadian_location_or_reference",
       "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
+      "id": "report-0082cad942b4c90a25db",
+      "title": "Two Guelph men targeted by sextortion scam - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVWczSjZPbG9FMzFJTWNIdFpnT2oybHNrRHBhUnFNN2NLSFVyZWpiTmhnblZrUHloMlhENEl0Mm9RRmxrMFVMdXFxTFBUVHlVUUpHNkNsUmJ5VldBWG1IZWlTNnpYeW0zSGRTOEZ6eGtURENfOWFtdlBCcm1FTXBEU1ExaWcyQ3Y2eWhvdkp3bzBtUWNXSkE?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "first_seen_at": "2026-12-24T10:10:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
+      "topics": [
+        "Scams and victims"
+      ],
+      "category": "Scam and victim reports",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "title": "Two Guelph men targeted by sextortion scam - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVWczSjZPbG9FMzFJTWNIdFpnT2oybHNrRHBhUnFNN2NLSFVyZWpiTmhnblZrUHloMlhENEl0Mm9RRmxrMFVMdXFxTFBUVHlVUUpHNkNsUmJ5VldBWG1IZWlTNnpYeW0zSGRTOEZ6eGtURENfOWFtdlBCcm1FTXBEU1ExaWcyQ3Y2eWhvdkp3bzBtUWNXSkE?oc=5",
+          "published_at": "2026-12-15T08:00:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "bda620ea4065697948aa"
+      ],
+      "fraud_themes": [],
+      "headline_variations": [
+        {
+          "title": "Two Guelph men targeted by sextortion scam - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVWczSjZPbG9FMzFJTWNIdFpnT2oybHNrRHBhUnFNN2NLSFVyZWpiTmhnblZrUHloMlhENEl0Mm9RRmxrMFVMdXFxTFBUVHlVUUpHNkNsUmJ5VldBWG1IZWlTNnpYeW0zSGRTOEZ6eGtURENfOWFtdlBCcm1FTXBEU1ExaWcyQ3Y2eWhvdkp3bzBtUWNXSkE?oc=5",
+          "published_at": "2026-12-15T08:00:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "geography_unresolved",
+      "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
       "grouping_basis": "conservative_headline_similarity_within_10_days",
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
@@ -9666,74 +9994,13 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
-      "id": "report-0eb873450cad622a51ab",
-      "title": "Immigration fraud: Alberta man convicted of 22 charges, sentenced to jail time - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDNLaS1fdUY3ODczejhIX2cwcjVUVFlvTWNyNmN0UUJRU1BRdzJEckRBNzJ1d1FCWjFxcDNvSTJWSGo2NWRkdmd0RHJqTi1NM21pRy1OdVRaZW1qTDdhTmlKSnJOWjctME84dGR2ZG9WZjdaeFA1V3VUb29ObVFQS0NlNmdxRVpwdGpWRUxoT2FnMmpyRUFKNFdCYzVBNjMzZWFWMUtnLTJjMUNNdFYwdUFFajNBdTVPRjJN?oc=5",
-      "publisher": "CTV News",
-      "published_at": "2026-12-14T16:25:07+00:00",
-      "first_seen_at": "2026-12-15T00:57:50+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
-      "topics": [
-        "Fraud research and reports",
-        "Police investigations",
-        "Social media scam reports"
-      ],
-      "category": "Reported fraud",
-      "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": true,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "title": "Immigration fraud: Alberta man convicted of 22 charges, sentenced to jail time - CTV News",
-          "publisher": "CTV News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDNLaS1fdUY3ODczejhIX2cwcjVUVFlvTWNyNmN0UUJRU1BRdzJEckRBNzJ1d1FCWjFxcDNvSTJWSGo2NWRkdmd0RHJqTi1NM21pRy1OdVRaZW1qTDdhTmlKSnJOWjctME84dGR2ZG9WZjdaeFA1V3VUb29ObVFQS0NlNmdxRVpwdGpWRUxoT2FnMmpyRUFKNFdCYzVBNjMzZWFWMUtnLTJjMUNNdFYwdUFFajNBdTVPRjJN?oc=5",
-          "published_at": "2026-12-14T16:25:07+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
-      "article_ids": [
-        "e9d37cd43006ddbce45e"
-      ],
-      "fraud_themes": [],
-      "headline_variations": [
-        {
-          "title": "Immigration fraud: Alberta man convicted of 22 charges, sentenced to jail time - CTV News",
-          "publisher": "CTV News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDNLaS1fdUY3ODczejhIX2cwcjVUVFlvTWNyNmN0UUJRU1BRdzJEckRBNzJ1d1FCWjFxcDNvSTJWSGo2NWRkdmd0RHJqTi1NM21pRy1OdVRaZW1qTDdhTmlKSnJOWjctME84dGR2ZG9WZjdaeFA1V3VUb29ObVFQS0NlNmdxRVpwdGpWRUxoT2FnMmpyRUFKNFdCYzVBNjMzZWFWMUtnLTJjMUNNdFYwdUFFajNBdTVPRjJN?oc=5",
-          "published_at": "2026-12-14T16:25:07+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "variation_count": 1,
-      "source_count": 1,
-      "underlying_headline_count": 1,
-      "geographic_relevance": "canadian_location_or_reference",
-      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
-      "grouping_basis": "conservative_headline_similarity_within_10_days",
-      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
-    },
-    {
       "id": "report-168506fa9944916d629c",
       "title": "WhizCrow Launches Reputation Programmes for US and Canadian Businesses as Fraud Losses Put Customer Trust Under Pressure - Detroit Free Press",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOemlFeEdycFlISVQtYjlWeFZuQWg1STY0ajNZaFpVRnRQWDhMdHFESGpzczFpS09QcHVsYXVlSVdKYS1hbzdPdHlPaTlLaEZkSUF6dWhBbVhraGRDZWJvLTF2V2hzV0x0Z1FSc1hJbEtHYmxlR3BFYWMxVW5LdGZCQXZxTzRxVVlPRXJFdUFoRnFtVXNPYldoMGZXdWZHZXVCeU11bW1ZWGlEWnFlaWtmZEFLRnpJWHJpRTJRLXgxdGE1cXlrVDVIbU9vMnAzajg4YUo5VXRsdGdtM3hTODJkckRySlY5and4Zk81dno1T3ZUQ0sySk13anJYTlBRUlU?oc=5",
       "publisher": "Detroit Free Press",
       "published_at": "2026-12-14T15:49:29+00:00",
       "first_seen_at": "2026-12-17T19:39:31+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Social media scam reports"
       ],
@@ -10151,7 +10418,7 @@
       "publisher": "kalkine.ca",
       "published_at": "2026-12-14T11:50:00+00:00",
       "first_seen_at": "2026-12-15T00:57:51+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:04+00:00",
       "topics": [
         "Money laundering"
       ],
@@ -10212,7 +10479,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-14T11:08:22+00:00",
       "first_seen_at": "2026-12-15T00:57:49+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports"
@@ -10333,7 +10600,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T03:26:42+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports",
@@ -10420,13 +10687,74 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
+      "id": "report-0eb873450cad622a51ab",
+      "title": "Immigration fraud: Alberta man convicted of 22 charges, sentenced to jail time - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGpQbEdjWUpCNUZKVXdqbEhUbHB1WWxPMFRYeE13VDdqcWxfbmNiS2xKdEdQQnllM1ctZ3NBUFpWZ2RERktHUzhWVVJUVlB4Y3ZHaFpvSzQ3blYwNF9raWljQW1hTlNQeE1NUjhCQkY5bVhEWGVNTHYyVDBMdGJjZy1laVFyS3Fyajh4Y05KX2VnZmpOSW5pQVRQamVJd3A5cGdBcUVvOGFwTjFudmJxRWw1aDVleW8?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "first_seen_at": "2026-12-15T00:57:50+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
+      "topics": [
+        "Fraud research and reports",
+        "Police investigations",
+        "Social media scam reports"
+      ],
+      "category": "Reported fraud",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "title": "Immigration fraud: Alberta man convicted of 22 charges, sentenced to jail time - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGpQbEdjWUpCNUZKVXdqbEhUbHB1WWxPMFRYeE13VDdqcWxfbmNiS2xKdEdQQnllM1ctZ3NBUFpWZ2RERktHUzhWVVJUVlB4Y3ZHaFpvSzQ3blYwNF9raWljQW1hTlNQeE1NUjhCQkY5bVhEWGVNTHYyVDBMdGJjZy1laVFyS3Fyajh4Y05KX2VnZmpOSW5pQVRQamVJd3A5cGdBcUVvOGFwTjFudmJxRWw1aDVleW8?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "e9d37cd43006ddbce45e"
+      ],
+      "fraud_themes": [],
+      "headline_variations": [
+        {
+          "title": "Immigration fraud: Alberta man convicted of 22 charges, sentenced to jail time - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGpQbEdjWUpCNUZKVXdqbEhUbHB1WWxPMFRYeE13VDdqcWxfbmNiS2xKdEdQQnllM1ctZ3NBUFpWZ2RERktHUzhWVVJUVlB4Y3ZHaFpvSzQ3blYwNF9raWljQW1hTlNQeE1NUjhCQkY5bVhEWGVNTHYyVDBMdGJjZy1laVFyS3Fyajh4Y05KX2VnZmpOSW5pQVRQamVJd3A5cGdBcUVvOGFwTjFudmJxRWw1aDVleW8?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "canadian_location_or_reference",
+      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
       "id": "report-31552eb2ad8010196f56",
       "title": "Emotional scam steals over $4,000 from an Ottawa Valley resident, police warn - arabcanadanews.ca",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd05qdlpuczRBSnAzSTRZRGV5S2ZBVElyUnZVR3ZoTVhRa2dFSW9lRE54TnBXTElZLTRmTWhVc0pDYnZ5eW8tUndMTDFzcGpxYWpHUXlkcGszRlV5dzdIdGtqM00xMG9MMkpOSFBnRWo5Vnd0d0ZsZ1ZoMkpkM1E3S1plbGtHUWpYeVROblFDMk56RjZQdFVfVUxGbldoZUltOVdtd0RTRTltSDhtSFRTTg?oc=5",
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T00:57:50+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Scams and victims",
         "Social media scam reports"
@@ -10666,13 +10994,131 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
+      "id": "report-333cd21751f728c3c2d2",
+      "title": "‘Very scary’: Flair Airlines passenger warns others after receiving convincing scam email - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSVNYNjJkT1FHOWVaV3BybmpERFdieWEyMkpQeS1SQ1k5UjAxS3V5eWpuTWt1OENBZ1VJRHJ6MnRzZWQtVV8xd3dDWU52elJ1eGszV0I1Z1J5blRRX1VCRVJ4cDFYNnE2V0MtRERwZk53dTZQa3lBZ2RWaEFncko3ZEtnT3hTZ0ZrYkxaQzBzbzgxMFRQTTFlZlBPU1FKd2xFeDk3RXl5TDEwTlY4aWRfcWhBNW9Odw?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "first_seen_at": "2026-12-24T10:10:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
+      "topics": [
+        "Scams and victims"
+      ],
+      "category": "Scam and victim reports",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "title": "‘Very scary’: Flair Airlines passenger warns others after receiving convincing scam email - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSVNYNjJkT1FHOWVaV3BybmpERFdieWEyMkpQeS1SQ1k5UjAxS3V5eWpuTWt1OENBZ1VJRHJ6MnRzZWQtVV8xd3dDWU52elJ1eGszV0I1Z1J5blRRX1VCRVJ4cDFYNnE2V0MtRERwZk53dTZQa3lBZ2RWaEFncko3ZEtnT3hTZ0ZrYkxaQzBzbzgxMFRQTTFlZlBPU1FKd2xFeDk3RXl5TDEwTlY4aWRfcWhBNW9Odw?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "4dd2ebc295407a1a0422"
+      ],
+      "fraud_themes": [],
+      "headline_variations": [
+        {
+          "title": "‘Very scary’: Flair Airlines passenger warns others after receiving convincing scam email - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSVNYNjJkT1FHOWVaV3BybmpERFdieWEyMkpQeS1SQ1k5UjAxS3V5eWpuTWt1OENBZ1VJRHJ6MnRzZWQtVV8xd3dDWU52elJ1eGszV0I1Z1J5blRRX1VCRVJ4cDFYNnE2V0MtRERwZk53dTZQa3lBZ2RWaEFncko3ZEtnT3hTZ0ZrYkxaQzBzbzgxMFRQTTFlZlBPU1FKd2xFeDk3RXl5TDEwTlY4aWRfcWhBNW9Odw?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "geography_unresolved",
+      "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
+      "id": "report-e43cf260fca99f152751",
+      "title": "Waterloo man charged with human trafficking, police make appeal to potential victims - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUFFscFMtUWdnazRnbDlHSThzX1daMDhFUFdqdDZKWkRKLXhGSHhaVDl6VWhpc0R5Ukk2UjhiZWlmTEFWemVvNE9iSm5vNjc2VmYwZ3Y2YUVMRXhtbmJxQVhIOEdLaFIwTFhLMEhpUU9BQXNSVU85VHM2WGxzeV9mbmxwZGdsQVduNUJ1UldZcHR6NlJJWDFIVUlXWnlTU18wTU1fZFMzZmZNYWtZdTZpbVJOT2JtODhiWjNwVUNMcmJZSGM?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "first_seen_at": "2026-12-24T10:10:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
+      "topics": [
+        "Police investigations"
+      ],
+      "category": "Financial crime watch",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "title": "Waterloo man charged with human trafficking, police make appeal to potential victims - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUFFscFMtUWdnazRnbDlHSThzX1daMDhFUFdqdDZKWkRKLXhGSHhaVDl6VWhpc0R5Ukk2UjhiZWlmTEFWemVvNE9iSm5vNjc2VmYwZ3Y2YUVMRXhtbmJxQVhIOEdLaFIwTFhLMEhpUU9BQXNSVU85VHM2WGxzeV9mbmxwZGdsQVduNUJ1UldZcHR6NlJJWDFIVUlXWnlTU18wTU1fZFMzZmZNYWtZdTZpbVJOT2JtODhiWjNwVUNMcmJZSGM?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "550b2e9d7554b64c9a91"
+      ],
+      "fraud_themes": [],
+      "headline_variations": [
+        {
+          "title": "Waterloo man charged with human trafficking, police make appeal to potential victims - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUFFscFMtUWdnazRnbDlHSThzX1daMDhFUFdqdDZKWkRKLXhGSHhaVDl6VWhpc0R5Ukk2UjhiZWlmTEFWemVvNE9iSm5vNjc2VmYwZ3Y2YUVMRXhtbmJxQVhIOEdLaFIwTFhLMEhpUU9BQXNSVU85VHM2WGxzeV9mbmxwZGdsQVduNUJ1UldZcHR6NlJJWDFIVUlXWnlTU18wTU1fZFMzZmZNYWtZdTZpbVJOT2JtODhiWjNwVUNMcmJZSGM?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "geography_unresolved",
+      "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
       "id": "report-4b6d8be68c84fe3aefef",
       "title": "Ontario contractor charged after allegedly taking $155,000 for unfinished reno — how to protect your next payment - Money.ca",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUNQVTFzTkd5cjZGQkhHTW9OeTBwOENraVlNa0puZUxWYXdwYldrbi1TTWtPUlZEdzd3WE54YlBfTlFXLTJlbE1Bd1VMRzN3UUdBNGZmLS1OT1UyTHF4c21OcE9GeFRwR3lFRkxjVEphZlNEZWF5TzR6cWNYQ2Vhd3BR?oc=5",
       "publisher": "Money.ca",
       "published_at": "2026-12-13T08:00:00+00:00",
       "first_seen_at": "2026-12-13T16:34:06+00:00",
-      "last_observed_at": "2026-12-24T03:09:00+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -10846,6 +11292,65 @@
       "underlying_headline_count": 1,
       "geographic_relevance": "geography_unresolved",
       "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
+      "id": "report-56480b8753ce301d6f26",
+      "title": "Scam Call Losses Climb Again in the US, UK, Canada and Australia - Issuewire",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWh0OElSMFp4VkJoZDlkSmJ6TlZrRFk2eWdTd1pJYmZkbV8tOVFXOTBDamt4cTdDTEhFRGg4eDFuOFVwRjdTTmZXNTVOdDl5TnU3N0s5LUVVdzIxQ053VTN5T3p2cXlVQjA2a2dlNWtYd2REUXBiOEh5LVZINVhHamEycVB5aG5wVnlxUFgtdXpmX3kxVDZMY1F0SjhuU0VtN2pRYks1eW4?oc=5",
+      "publisher": "Issuewire",
+      "published_at": "2026-12-12T01:50:29+00:00",
+      "first_seen_at": "2026-12-24T10:10:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
+      "topics": [
+        "Bank and customer fraud"
+      ],
+      "category": "Scam and victim reports",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "title": "Scam Call Losses Climb Again in the US, UK, Canada and Australia - Issuewire",
+          "publisher": "Issuewire",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWh0OElSMFp4VkJoZDlkSmJ6TlZrRFk2eWdTd1pJYmZkbV8tOVFXOTBDamt4cTdDTEhFRGg4eDFuOFVwRjdTTmZXNTVOdDl5TnU3N0s5LUVVdzIxQ053VTN5T3p2cXlVQjA2a2dlNWtYd2REUXBiOEh5LVZINVhHamEycVB5aG5wVnlxUFgtdXpmX3kxVDZMY1F0SjhuU0VtN2pRYks1eW4?oc=5",
+          "published_at": "2026-12-12T01:50:29+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "576e23fd7797c1767c2a"
+      ],
+      "fraud_themes": [],
+      "headline_variations": [
+        {
+          "title": "Scam Call Losses Climb Again in the US, UK, Canada and Australia - Issuewire",
+          "publisher": "Issuewire",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWh0OElSMFp4VkJoZDlkSmJ6TlZrRFk2eWdTd1pJYmZkbV8tOVFXOTBDamt4cTdDTEhFRGg4eDFuOFVwRjdTTmZXNTVOdDl5TnU3N0s5LUVVdzIxQ053VTN5T3p2cXlVQjA2a2dlNWtYd2REUXBiOEh5LVZINVhHamEycVB5aG5wVnlxUFgtdXpmX3kxVDZMY1F0SjhuU0VtN2pRYks1eW4?oc=5",
+          "published_at": "2026-12-12T01:50:29+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "canada_linked_international",
+      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
       "grouping_basis": "conservative_headline_similarity_within_10_days",
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
@@ -11102,7 +11607,7 @@
       "publisher": "Inside Halton",
       "published_at": "2026-12-11T17:17:12+00:00",
       "first_seen_at": "2026-12-14T06:42:51+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -11586,7 +12091,7 @@
       "publisher": "Money.ca",
       "published_at": "2026-12-11T08:00:00+00:00",
       "first_seen_at": "2026-12-11T20:01:48+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -11704,7 +12209,7 @@
       "publisher": "Insurance Business",
       "published_at": "2026-12-11T08:00:00+00:00",
       "first_seen_at": "2026-12-12T10:29:58+00:00",
-      "last_observed_at": "2026-12-24T03:08:59+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports"
@@ -11992,6 +12497,65 @@
           "title": "Longueuil pediatrician charged with sexual assault on a minor; police seeking other potential victims - CTV News",
           "publisher": "CTV News",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQldmNEg4Z2FyYXBuMDVoY1hqVkhEZUZiN0k5c0N0RGNQc3VVdHZMZ2llcEhraVNGb1lOMGJhSjNYSDgtRVBST0pucW9YMzF6ZW0yTzdYVkhBUUZ5LVVxcHVldkJNS2lnZ09DTDR0a0Q0NEwwM1VwZFpSR01CQ0FUNk9sdm4yVEt1RGtrM0NzZ3c4Szh4NjV0cmRZNVRaQ05ZOFVYTlcwQjluODRpSHZ2eFc4T3FLQXp2ZDNmd18zV0lDWUo0WXFyVC1JQy05YV96M3hqNUJ5QkQ?oc=5",
+          "published_at": "2026-12-11T08:00:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "variation_count": 1,
+      "source_count": 1,
+      "underlying_headline_count": 1,
+      "geographic_relevance": "geography_unresolved",
+      "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
+      "grouping_basis": "conservative_headline_similarity_within_10_days",
+      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
+    },
+    {
+      "id": "report-7100afff3cb9b4cf9bef",
+      "title": "Three teens charged in Sault bear spray attack - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3oyeDRjYlg2OFhzVHZsdDFib0dNZnNQSkFWcDVHWFpwT25CbzBVcmZra042Rk52RGdCVDJXRXRoaGEwcDNNdjBucXFrMXdleUgtaEJ3ZDZvVXAtVWxRXzIxYXpoY2NPcHpqYVRaUnQ0OEV0ZjV1aTlMM05EcFZ6Y2V4QkhmVVdLQ2lpSEVaT1JXSVd1eGI1RU14QQ?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "first_seen_at": "2026-12-24T10:10:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:03+00:00",
+      "topics": [
+        "Police investigations"
+      ],
+      "category": "Financial crime watch",
+      "evidence_status": "unverified_grouped_reporting",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "title": "Three teens charged in Sault bear spray attack - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3oyeDRjYlg2OFhzVHZsdDFib0dNZnNQSkFWcDVHWFpwT25CbzBVcmZra042Rk52RGdCVDJXRXRoaGEwcDNNdjBucXFrMXdleUgtaEJ3ZDZvVXAtVWxRXzIxYXpoY2NPcHpqYVRaUnQ0OEV0ZjV1aTlMM05EcFZ6Y2V4QkhmVVdLQ2lpSEVaT1JXSVd1eGI1RU14QQ?oc=5",
+          "published_at": "2026-12-11T08:00:00+00:00",
+          "discovery_channel": "recent"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
+      "article_ids": [
+        "b974e37bc8186ed11ff4"
+      ],
+      "fraud_themes": [],
+      "headline_variations": [
+        {
+          "title": "Three teens charged in Sault bear spray attack - CTV News",
+          "publisher": "CTV News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3oyeDRjYlg2OFhzVHZsdDFib0dNZnNQSkFWcDVHWFpwT25CbzBVcmZra042Rk52RGdCVDJXRXRoaGEwcDNNdjBucXFrMXdleUgtaEJ3ZDZvVXAtVWxRXzIxYXpoY2NPcHpqYVRaUnQ0OEV0ZjV1aTlMM05EcFZ6Y2V4QkhmVVdLQ2lpSEVaT1JXSVd1eGI1RU14QQ?oc=5",
           "published_at": "2026-12-11T08:00:00+00:00",
           "discovery_channel": "recent"
         }
@@ -12883,7 +13447,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-10T08:00:00+00:00",
       "first_seen_at": "2026-12-11T03:13:29+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports",
@@ -12947,7 +13511,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-10T08:00:00+00:00",
       "first_seen_at": "2026-12-11T03:13:29+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports"
@@ -14251,7 +14815,7 @@
       "publisher": "Retail Insider",
       "published_at": "2026-12-08T14:08:28+00:00",
       "first_seen_at": "2026-12-08T22:06:18+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -15036,7 +15600,7 @@
       "publisher": "TravelPulse Canada",
       "published_at": "2026-12-07T08:00:00+00:00",
       "first_seen_at": "2026-12-07T23:45:15+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Social media scam reports"
       ],
@@ -15725,7 +16289,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-06T08:00:00+00:00",
       "first_seen_at": "2026-12-06T18:52:27+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports",
@@ -16814,7 +17378,7 @@
       "publisher": "Economic and Financial Crimes Commission - EFCC",
       "published_at": "2026-12-04T08:00:00+00:00",
       "first_seen_at": "2026-12-21T16:48:16+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -18809,7 +19373,7 @@
       "publisher": "Fintech.ca |",
       "published_at": "2026-12-02T12:01:58+00:00",
       "first_seen_at": "2026-12-03T00:15:04+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -19274,7 +19838,7 @@
       "publisher": "Winnipeg Sun",
       "published_at": "2026-12-02T08:00:00+00:00",
       "first_seen_at": "2026-12-08T22:06:17+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Crypto investment and exchange",
         "Police investigations"
@@ -19341,7 +19905,7 @@
       "publisher": "Culture Alberta",
       "published_at": "2026-12-02T08:00:00+00:00",
       "first_seen_at": "2026-12-04T21:38:44+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -19534,7 +20098,7 @@
       "publisher": "Wealth Professional",
       "published_at": "2026-12-02T08:00:00+00:00",
       "first_seen_at": "2026-12-03T00:15:04+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -19716,7 +20280,7 @@
       "publisher": "Yahoo News Canada",
       "published_at": "2026-12-02T08:00:00+00:00",
       "first_seen_at": "2026-12-03T00:15:04+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -21157,7 +21721,7 @@
       "publisher": "Belleville Intelligencer",
       "published_at": "2026-12-01T08:00:00+00:00",
       "first_seen_at": "2026-12-02T01:56:34+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports",
         "Police investigations"
@@ -21217,7 +21781,7 @@
       "publisher": "FinanceX Magazine",
       "published_at": "2026-12-01T08:00:00+00:00",
       "first_seen_at": "2026-12-02T01:56:35+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Crypto investment and exchange",
         "Fraud research and reports"
@@ -21277,7 +21841,7 @@
       "publisher": "Automotive News",
       "published_at": "2026-12-01T08:00:00+00:00",
       "first_seen_at": "2026-12-02T01:56:35+00:00",
-      "last_observed_at": "2026-12-24T03:09:01+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -21336,7 +21900,7 @@
       "publisher": "FourWeekMBA",
       "published_at": "2026-12-01T08:00:00+00:00",
       "first_seen_at": "2026-12-04T21:38:44+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -21395,7 +21959,7 @@
       "publisher": "SAYS",
       "published_at": "2026-12-01T08:00:00+00:00",
       "first_seen_at": "2026-12-02T01:56:34+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Scams and victims",
         "Social media scam reports"
@@ -21455,7 +22019,7 @@
       "publisher": "The Globe and Mail",
       "published_at": "2026-12-01T08:00:00+00:00",
       "first_seen_at": "2026-12-02T01:56:35+00:00",
-      "last_observed_at": "2026-12-24T03:09:02+00:00",
+      "last_observed_at": "2026-12-24T10:10:05+00:00",
       "topics": [
         "Bank and customer fraud",
         "Digital banking and fintech",
@@ -22637,7 +23201,7 @@
       "publisher": "Money.ca",
       "published_at": "2026-11-29T08:00:00+00:00",
       "first_seen_at": "2026-11-29T16:54:17+00:00",
-      "last_observed_at": "2026-12-24T03:09:03+00:00",
+      "last_observed_at": "2026-12-24T10:10:07+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -23062,113 +23626,56 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
-      "id": "report-115a58d21665153e194a",
-      "title": "Chatham-Kent man charged with luring, extortion and sexual assault - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdE55ODE0ZkpDNXI3ZXcwdmdxU3J3X3NodXdnVGZaalRQc1N0VWlTd3VRajZjMjg0MElieVY5U1BtSjZiQ1JKdkxzaFNDbGdQb1dSVGVTWFFDV3lkWUt1R0RWSnVEY2V3Vi1TQ21yLWRZNV92QVR2SXJiR1lUNGZCdWZOM2FVZV9OMFpLRlVzcEJScjNIOEhKcXRUWDJmaUZZR3ZVWEVybmg?oc=5",
-      "publisher": "CTV News",
-      "published_at": "2026-11-27T18:37:34+00:00",
-      "first_seen_at": "2026-12-02T01:56:34+00:00",
-      "last_observed_at": "2026-12-02T01:56:34+00:00",
+      "id": "report-9a303972ea15bfe39791",
+      "title": "Poppy donation box thefts, bank fraud in Ontario region - insauga.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTW5YOW9VQnQ5LU9WYjJid005aWw1VEp4bWdseEQzWnN3aGo1V3l6X0tKY1EyQXF5eFhBdmtlT3M3Z09MaHhFeUl4SWM5UlpJTGhEc0RvRUZYb0kyOWpJNHRSNG1IRUQ1OHI5NjhNWUFtcmh0R2drWGZIWHk2Nzk1Nl9mdWx0QQ?oc=5",
+      "publisher": "insauga.com",
+      "published_at": "2026-11-27T20:21:08+00:00",
+      "first_seen_at": "2026-11-29T14:18:37+00:00",
+      "last_observed_at": "2026-11-29T14:18:38+00:00",
       "topics": [
-        "Police investigations"
-      ],
-      "category": "Financial crime watch",
-      "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": true,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "title": "Chatham-Kent man charged with luring, extortion and sexual assault - CTV News",
-          "publisher": "CTV News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdE55ODE0ZkpDNXI3ZXcwdmdxU3J3X3NodXdnVGZaalRQc1N0VWlTd3VRajZjMjg0MElieVY5U1BtSjZiQ1JKdkxzaFNDbGdQb1dSVGVTWFFDV3lkWUt1R0RWSnVEY2V3Vi1TQ21yLWRZNV92QVR2SXJiR1lUNGZCdWZOM2FVZV9OMFpLRlVzcEJScjNIOEhKcXRUWDJmaUZZR3ZVWEVybmg?oc=5",
-          "published_at": "2026-11-27T18:37:34+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
-      "article_ids": [
-        "b58ad7e6f622545a03a3"
-      ],
-      "fraud_themes": [],
-      "headline_variations": [
-        {
-          "title": "Chatham-Kent man charged with luring, extortion and sexual assault - CTV News",
-          "publisher": "CTV News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdE55ODE0ZkpDNXI3ZXcwdmdxU3J3X3NodXdnVGZaalRQc1N0VWlTd3VRajZjMjg0MElieVY5U1BtSjZiQ1JKdkxzaFNDbGdQb1dSVGVTWFFDV3lkWUt1R0RWSnVEY2V3Vi1TQ21yLWRZNV92QVR2SXJiR1lUNGZCdWZOM2FVZV9OMFpLRlVzcEJScjNIOEhKcXRUWDJmaUZZR3ZVWEVybmg?oc=5",
-          "published_at": "2026-11-27T18:37:34+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "variation_count": 1,
-      "source_count": 1,
-      "underlying_headline_count": 1,
-      "geographic_relevance": "geography_unresolved",
-      "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
-      "grouping_basis": "conservative_headline_similarity_within_10_days",
-      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
-    },
-    {
-      "id": "report-bee7ea8bfb84517cdd8b",
-      "title": "Holiday Cyber Risks: Protecting Identities From AI Attacks And Fraud - Yahoo News Canada",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS0dBZ3k5amE0QmRkVWhmUmNadTMxS3RhRlo4RDVEX3hSMU0zc3lLTFZpcTJxZVZKOVN3V096bkZKVjRJTWZlNmlGdTlIUEc5c1gzTE5SZzZGWE9QRE9LWGUybXZpRHlpbEhOQmRKc1dWUUc3QURFeHJhY1M3aEtWLTVjMW5vbzgxQXc?oc=5",
-      "publisher": "Yahoo News Canada",
-      "published_at": "2026-11-27T17:56:41+00:00",
-      "first_seen_at": "2026-11-27T19:53:40+00:00",
-      "last_observed_at": "2026-12-05T03:04:29+00:00",
-      "topics": [
-        "Social media scam reports"
+        "Bank customer losses",
+        "Police cases"
       ],
       "category": "Reported fraud",
       "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "not_geocoded",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Syndicated headline only; not an independently verified fraud case.",
       "banks_mentioned_in_headline": [],
       "organizations_mentioned_in_headline": [],
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "content_kind": "news_lead",
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "geographic_accuracy": "not_geocoded",
+      "archive_year": 2026,
       "article_links": [
         {
-          "title": "Holiday Cyber Risks: Protecting Identities From AI Attacks And Fraud - Yahoo News Canada",
-          "publisher": "Yahoo News Canada",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS0dBZ3k5amE0QmRkVWhmUmNadTMxS3RhRlo4RDVEX3hSMU0zc3lLTFZpcTJxZVZKOVN3V096bkZKVjRJTWZlNmlGdTlIUEc5c1gzTE5SZzZGWE9QRE9LWGUybXZpRHlpbEhOQmRKc1dWUUc3QURFeHJhY1M3aEtWLTVjMW5vbzgxQXc?oc=5",
-          "published_at": "2026-11-27T17:56:41+00:00",
-          "discovery_channel": "recent"
+          "title": "Poppy donation box thefts, bank fraud in Ontario region - insauga.com",
+          "publisher": "insauga.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTW5YOW9VQnQ5LU9WYjJid005aWw1VEp4bWdseEQzWnN3aGo1V3l6X0tKY1EyQXF5eFhBdmtlT3M3Z09MaHhFeUl4SWM5UlpJTGhEc0RvRUZYb0kyOWpJNHRSNG1IRUQ1OHI5NjhNWUFtcmh0R2drWGZIWHk2Nzk1Nl9mdWx0QQ?oc=5",
+          "published_at": "2026-11-27T20:21:08+00:00",
+          "discovery_channel": "historical"
         }
       ],
       "number_of_article_links": 1,
       "source_channels": [
-        "recent"
+        "historical"
       ],
       "review_status": "requires_source_review",
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
       "article_ids": [
-        "09d8e9ef7b3182537106"
+        "d320ec9f9ded9a001183"
       ],
       "fraud_themes": [],
       "headline_variations": [
         {
-          "title": "Holiday Cyber Risks: Protecting Identities From AI Attacks And Fraud - Yahoo News Canada",
-          "publisher": "Yahoo News Canada",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS0dBZ3k5amE0QmRkVWhmUmNadTMxS3RhRlo4RDVEX3hSMU0zc3lLTFZpcTJxZVZKOVN3V096bkZKVjRJTWZlNmlGdTlIUEc5c1gzTE5SZzZGWE9QRE9LWGUybXZpRHlpbEhOQmRKc1dWUUc3QURFeHJhY1M3aEtWLTVjMW5vbzgxQXc?oc=5",
-          "published_at": "2026-11-27T17:56:41+00:00",
-          "discovery_channel": "recent"
+          "title": "Poppy donation box thefts, bank fraud in Ontario region - insauga.com",
+          "publisher": "insauga.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTW5YOW9VQnQ5LU9WYjJid005aWw1VEp4bWdseEQzWnN3aGo1V3l6X0tKY1EyQXF5eFhBdmtlT3M3Z09MaHhFeUl4SWM5UlpJTGhEc0RvRUZYb0kyOWpJNHRSNG1IRUQ1OHI5NjhNWUFtcmh0R2drWGZIWHk2Nzk1Nl9mdWx0QQ?oc=5",
+          "published_at": "2026-11-27T20:21:08+00:00",
+          "discovery_channel": "historical"
         }
       ],
       "variation_count": 1,
@@ -23240,56 +23747,60 @@
       "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
     },
     {
-      "id": "report-ba27cd53266bbc35dc4c",
-      "title": "AI-Powered Synthetic Identity Fraud Targets Canadian Banks - varindia",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTm1vaHV6enJUcFhKYklMTThHMHk4VkluUGU2OUZJTk84YzZmN2tzd1VGVUt6aEdGZnJlZ0hacVNLWHF5aG54UGozSlE2N21jekZlWnAxUHlaLVNkNWRVRF91clZLQ0h6c0MtdFVZbDVJLUtpWERkckY1UFR3RW95dWRkZUZPOFRmVlJveUxZWlp5UQ?oc=5",
-      "publisher": "varindia",
-      "published_at": "2026-11-27T13:43:03+00:00",
-      "first_seen_at": "2026-12-12T10:30:01+00:00",
-      "last_observed_at": "2026-12-19T19:17:32+00:00",
+      "id": "report-1b85836787a6b1685370",
+      "title": "Toronto Pearson Airport Luggage Tag Scam That Jailed Innocent Travelers May Implicate All Canada Airports In Government’s Latest Update - TheTravel",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQmNvQlRKX1V2ek1FbEt6ZWpKUzdhWmJmUmVvTkJXaHRuNEkwNkI2ZEc2cEtQQ2xRR09ZcXotUENnSjM4cm5kdFZyNUZKTFpsMjNTb0dUUTgwU2xWZHJJeklyenFzWVVfdlRleFA1LVprOU5wYjRRNF9FWnVzMXcxNFFBckJpUDYwVFkyRE9VZUljYm4tTXRSakp4LWR0dFZKU2I1N2I2REhiTHEzWF9JUldvTVRXY3E3SFJRUmtjaFU1RmNvN2FQUVBhaXdJcHRBTEExWHNrVkV6SjU1M213ckdDT0VvM0hjUTN1bE9zeTdUMlE?oc=5",
+      "publisher": "TheTravel",
+      "published_at": "2026-11-27T12:00:22+00:00",
+      "first_seen_at": "2026-11-29T14:18:37+00:00",
+      "last_observed_at": "2026-11-29T14:18:37+00:00",
       "topics": [
-        "Crypto investment and exchange"
+        "Scam victims"
       ],
-      "category": "Reported fraud",
+      "category": "Scam and victim reports",
       "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "not_geocoded",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Syndicated headline only; not an independently verified fraud case.",
       "banks_mentioned_in_headline": [],
       "organizations_mentioned_in_headline": [],
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "content_kind": "news_lead",
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "map_location": "Toronto, Ontario",
+      "map_latitude": 43.6532,
+      "map_longitude": -79.3832,
+      "map_province": "ON",
+      "map_role": "headline city mention only; incident location unverified",
+      "geographic_accuracy": "headline_only",
+      "archive_year": 2026,
       "article_links": [
         {
-          "title": "AI-Powered Synthetic Identity Fraud Targets Canadian Banks - varindia",
-          "publisher": "varindia",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTm1vaHV6enJUcFhKYklMTThHMHk4VkluUGU2OUZJTk84YzZmN2tzd1VGVUt6aEdGZnJlZ0hacVNLWHF5aG54UGozSlE2N21jekZlWnAxUHlaLVNkNWRVRF91clZLQ0h6c0MtdFVZbDVJLUtpWERkckY1UFR3RW95dWRkZUZPOFRmVlJveUxZWlp5UQ?oc=5",
-          "published_at": "2026-11-27T13:43:03+00:00",
-          "discovery_channel": "recent"
+          "title": "Toronto Pearson Airport Luggage Tag Scam That Jailed Innocent Travelers May Implicate All Canada Airports In Government’s Latest Update - TheTravel",
+          "publisher": "TheTravel",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQmNvQlRKX1V2ek1FbEt6ZWpKUzdhWmJmUmVvTkJXaHRuNEkwNkI2ZEc2cEtQQ2xRR09ZcXotUENnSjM4cm5kdFZyNUZKTFpsMjNTb0dUUTgwU2xWZHJJeklyenFzWVVfdlRleFA1LVprOU5wYjRRNF9FWnVzMXcxNFFBckJpUDYwVFkyRE9VZUljYm4tTXRSakp4LWR0dFZKU2I1N2I2REhiTHEzWF9JUldvTVRXY3E3SFJRUmtjaFU1RmNvN2FQUVBhaXdJcHRBTEExWHNrVkV6SjU1M213ckdDT0VvM0hjUTN1bE9zeTdUMlE?oc=5",
+          "published_at": "2026-11-27T12:00:22+00:00",
+          "discovery_channel": "historical"
         }
       ],
       "number_of_article_links": 1,
       "source_channels": [
-        "recent"
+        "historical"
       ],
       "review_status": "requires_source_review",
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
       "article_ids": [
-        "c2515861dd319f750320"
+        "67b2642ad3e926885aa0"
       ],
-      "fraud_themes": [
-        "Account takeover & identity"
-      ],
+      "fraud_themes": [],
       "headline_variations": [
         {
-          "title": "AI-Powered Synthetic Identity Fraud Targets Canadian Banks - varindia",
-          "publisher": "varindia",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTm1vaHV6enJUcFhKYklMTThHMHk4VkluUGU2OUZJTk84YzZmN2tzd1VGVUt6aEdGZnJlZ0hacVNLWHF5aG54UGozSlE2N21jekZlWnAxUHlaLVNkNWRVRF91clZLQ0h6c0MtdFVZbDVJLUtpWERkckY1UFR3RW95dWRkZUZPOFRmVlJveUxZWlp5UQ?oc=5",
-          "published_at": "2026-11-27T13:43:03+00:00",
-          "discovery_channel": "recent"
+          "title": "Toronto Pearson Airport Luggage Tag Scam That Jailed Innocent Travelers May Implicate All Canada Airports In Government’s Latest Update - TheTravel",
+          "publisher": "TheTravel",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQmNvQlRKX1V2ek1FbEt6ZWpKUzdhWmJmUmVvTkJXaHRuNEkwNkI2ZEc2cEtQQ2xRR09ZcXotUENnSjM4cm5kdFZyNUZKTFpsMjNTb0dUUTgwU2xWZHJJeklyenFzWVVfdlRleFA1LVprOU5wYjRRNF9FWnVzMXcxNFFBckJpUDYwVFkyRE9VZUljYm4tTXRSakp4LWR0dFZKU2I1N2I2REhiTHEzWF9JUldvTVRXY3E3SFJRUmtjaFU1RmNvN2FQUVBhaXdJcHRBTEExWHNrVkV6SjU1M213ckdDT0VvM0hjUTN1bE9zeTdUMlE?oc=5",
+          "published_at": "2026-11-27T12:00:22+00:00",
+          "discovery_channel": "historical"
         }
       ],
       "variation_count": 1,
@@ -23413,390 +23924,6 @@
           "publisher": "UrduPoint",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlRORUFQdHFKalpsM2twcEhlN1FfZFZJbF9ITkplYVFOOGZuZjJ5dFpZVVhDcWN6SmZ5X0Ryc0YxV1M5aUNmNXJ4ZnIwczRjUVQ3cXhkUHFyVzJkcGl4S0FVbDJvVEp0S3hmM005VHV1c0tCeTBoTFdIbVdtWWJuTmRyMW1LM20yd0ZvVA?oc=5",
           "published_at": "2026-11-27T08:25:02+00:00",
-          "discovery_channel": "historical"
-        }
-      ],
-      "variation_count": 1,
-      "source_count": 1,
-      "underlying_headline_count": 1,
-      "geographic_relevance": "canadian_location_or_reference",
-      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
-      "grouping_basis": "conservative_headline_similarity_within_10_days",
-      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
-    },
-    {
-      "id": "report-e31dc97adf6d4138f5ab",
-      "title": "Canada Moves to Curb Immigration Fraud - Jamaica Information Service",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80blZFdThhbDNMSFl0SGxqMFE0dW5fVktETXNxUHlRaEJkZEhmNm9BSVVXdVNtLW04d3pUaXhxVVFoSWctVFozQUFmcXhMVWlOX3VtbVIwYm90RlQwaFladkY5ZkJUUXZSTkE?oc=5",
-      "publisher": "Jamaica Information Service",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "first_seen_at": "2026-11-29T23:04:05+00:00",
-      "last_observed_at": "2026-12-20T13:10:35+00:00",
-      "topics": [
-        "Fraud research and reports",
-        "Social media scam reports"
-      ],
-      "category": "Reported fraud",
-      "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "title": "Canada Moves to Curb Immigration Fraud - Jamaica Information Service (JIS)",
-          "publisher": "Jamaica Information Service (JIS)",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80blZFdThhbDNMSFl0SGxqMFE0dW5fVktETXNxUHlRaEJkZEhmNm9BSVVXdVNtLW04d3pUaXhxVVFoSWctVFozQUFmcXhMVWlOX3VtbVIwYm90RlQwaFladkY5ZkJUUXZSTkE?oc=5",
-          "published_at": "2026-11-27T15:18:22+00:00",
-          "discovery_channel": "recent"
-        },
-        {
-          "title": "Canada Moves to Curb Immigration Fraud - Jamaica Information Service",
-          "publisher": "Jamaica Information Service",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80blZFdThhbDNMSFl0SGxqMFE0dW5fVktETXNxUHlRaEJkZEhmNm9BSVVXdVNtLW04d3pUaXhxVVFoSWctVFozQUFmcXhMVWlOX3VtbVIwYm90RlQwaFladkY5ZkJUUXZSTkE?oc=5",
-          "published_at": "2026-11-27T08:00:00+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
-      "article_ids": [
-        "2685ef09d8a52a7f0456",
-        "462a23014a4ffc108c4c"
-      ],
-      "fraud_themes": [],
-      "headline_variations": [
-        {
-          "title": "Canada Moves to Curb Immigration Fraud - Jamaica Information Service (JIS)",
-          "publisher": "Jamaica Information Service (JIS)",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80blZFdThhbDNMSFl0SGxqMFE0dW5fVktETXNxUHlRaEJkZEhmNm9BSVVXdVNtLW04d3pUaXhxVVFoSWctVFozQUFmcXhMVWlOX3VtbVIwYm90RlQwaFladkY5ZkJUUXZSTkE?oc=5",
-          "published_at": "2026-11-27T15:18:22+00:00",
-          "discovery_channel": "recent"
-        },
-        {
-          "title": "Canada Moves to Curb Immigration Fraud - Jamaica Information Service",
-          "publisher": "Jamaica Information Service",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80blZFdThhbDNMSFl0SGxqMFE0dW5fVktETXNxUHlRaEJkZEhmNm9BSVVXdVNtLW04d3pUaXhxVVFoSWctVFozQUFmcXhMVWlOX3VtbVIwYm90RlQwaFladkY5ZkJUUXZSTkE?oc=5",
-          "published_at": "2026-11-27T08:00:00+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "variation_count": 2,
-      "source_count": 1,
-      "underlying_headline_count": 2,
-      "geographic_relevance": "canadian_location_or_reference",
-      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
-      "grouping_basis": "conservative_headline_similarity_within_10_days",
-      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
-    },
-    {
-      "id": "report-9a303972ea15bfe39791",
-      "title": "Poppy donation box thefts, bank fraud in Ontario region - insauga.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTW5YOW9VQnQ5LU9WYjJid005aWw1VEp4bWdseEQzWnN3aGo1V3l6X0tKY1EyQXF5eFhBdmtlT3M3Z09MaHhFeUl4SWM5UlpJTGhEc0RvRUZYb0kyOWpJNHRSNG1IRUQ1OHI5NjhNWUFtcmh0R2drWGZIWHk2Nzk1Nl9mdWx0QQ?oc=5",
-      "publisher": "insauga.com",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "first_seen_at": "2026-11-28T02:36:17+00:00",
-      "last_observed_at": "2026-12-23T03:34:30+00:00",
-      "topics": [
-        "Bank and customer fraud",
-        "Fraud research and reports",
-        "Police investigations"
-      ],
-      "category": "Reported fraud",
-      "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "title": "Poppy donation box thefts, bank fraud in Ontario region - insauga.com",
-          "publisher": "insauga.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTW5YOW9VQnQ5LU9WYjJid005aWw1VEp4bWdseEQzWnN3aGo1V3l6X0tKY1EyQXF5eFhBdmtlT3M3Z09MaHhFeUl4SWM5UlpJTGhEc0RvRUZYb0kyOWpJNHRSNG1IRUQ1OHI5NjhNWUFtcmh0R2drWGZIWHk2Nzk1Nl9mdWx0QQ?oc=5",
-          "published_at": "2026-11-27T20:21:08+00:00",
-          "discovery_channel": "historical"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "historical",
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
-      "article_ids": [
-        "d320ec9f9ded9a001183"
-      ],
-      "fraud_themes": [],
-      "headline_variations": [
-        {
-          "title": "Poppy donation box thefts, bank fraud in Ontario region - insauga.com",
-          "publisher": "insauga.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTW5YOW9VQnQ5LU9WYjJid005aWw1VEp4bWdseEQzWnN3aGo1V3l6X0tKY1EyQXF5eFhBdmtlT3M3Z09MaHhFeUl4SWM5UlpJTGhEc0RvRUZYb0kyOWpJNHRSNG1IRUQ1OHI5NjhNWUFtcmh0R2drWGZIWHk2Nzk1Nl9mdWx0QQ?oc=5",
-          "published_at": "2026-11-27T20:21:08+00:00",
-          "discovery_channel": "historical"
-        }
-      ],
-      "variation_count": 1,
-      "source_count": 1,
-      "underlying_headline_count": 1,
-      "geographic_relevance": "canadian_location_or_reference",
-      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
-      "grouping_basis": "conservative_headline_similarity_within_10_days",
-      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
-    },
-    {
-      "id": "report-edc8d0670e71ca7b8741",
-      "title": "Northumberland OPP – Suspect Charged After Fraud Investigation in Brighton (Name Released) - Today's Northumberland",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVFjMmNWc2xQX29feGtIa3JRd3pwbTZHaXY1SFBWZG5YRUhxaDViaWFaNzU2NHQxM1VFY1pSYm9JUndwbzJZMVZIbTg2VmxyTDdmY2FEWURJa1BtYmhWc1F0eVNITGZabVQ0blpkOHJyZXJLemgzYkp2emcwcmN1ckxtaDlIVWgzZVNaOE9hb1lrZDllREl3S0VBdTJnd3pvT2IwZmtkUU5xSUsyVmhodTJSNTFKZWdEdV9jUTUzVmtuVm9mT1VXTkpB?oc=5",
-      "publisher": "Today's Northumberland",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "first_seen_at": "2026-12-01T06:03:47+00:00",
-      "last_observed_at": "2026-12-11T03:13:29+00:00",
-      "topics": [
-        "Police investigations"
-      ],
-      "category": "Reported fraud",
-      "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "title": "Northumberland OPP – Suspect Charged After Fraud Investigation in Brighton (Name Released) - Today's Northumberland",
-          "publisher": "Today's Northumberland",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVFjMmNWc2xQX29feGtIa3JRd3pwbTZHaXY1SFBWZG5YRUhxaDViaWFaNzU2NHQxM1VFY1pSYm9JUndwbzJZMVZIbTg2VmxyTDdmY2FEWURJa1BtYmhWc1F0eVNITGZabVQ0blpkOHJyZXJLemgzYkp2emcwcmN1ckxtaDlIVWgzZVNaOE9hb1lrZDllREl3S0VBdTJnd3pvT2IwZmtkUU5xSUsyVmhodTJSNTFKZWdEdV9jUTUzVmtuVm9mT1VXTkpB?oc=5",
-          "published_at": "2026-11-27T08:00:00+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
-      "article_ids": [
-        "661e271548c26c739321"
-      ],
-      "fraud_themes": [],
-      "headline_variations": [
-        {
-          "title": "Northumberland OPP – Suspect Charged After Fraud Investigation in Brighton (Name Released) - Today's Northumberland",
-          "publisher": "Today's Northumberland",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVFjMmNWc2xQX29feGtIa3JRd3pwbTZHaXY1SFBWZG5YRUhxaDViaWFaNzU2NHQxM1VFY1pSYm9JUndwbzJZMVZIbTg2VmxyTDdmY2FEWURJa1BtYmhWc1F0eVNITGZabVQ0blpkOHJyZXJLemgzYkp2emcwcmN1ckxtaDlIVWgzZVNaOE9hb1lrZDllREl3S0VBdTJnd3pvT2IwZmtkUU5xSUsyVmhodTJSNTFKZWdEdV9jUTUzVmtuVm9mT1VXTkpB?oc=5",
-          "published_at": "2026-11-27T08:00:00+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "variation_count": 1,
-      "source_count": 1,
-      "underlying_headline_count": 1,
-      "geographic_relevance": "geography_unresolved",
-      "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
-      "grouping_basis": "conservative_headline_similarity_within_10_days",
-      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
-    },
-    {
-      "id": "report-245a4c36f841cd2814e1",
-      "title": "Toronto's Home Invasions Run on the Same Cartel Pipeline That Sends Fentanyl North and Scam Money Abroad, and Doug Ford's Tough Talk Won't Cure Any of It - The Bureau | Sam Cooper",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DbG5fRFJHZFpseGJzWWtjeEMwM29kZ1N3OFB2RFJBRHgtV3J5aWttUHM4WXFCTS12cF9VMWQzalpMcnBPUHU4UVhxRFNaWG84TmwtRThpZFpyYkVjd0pJVmw4blFFVE45cG1SU1FURjI?oc=5",
-      "publisher": "The Bureau | Sam Cooper",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "first_seen_at": "2026-11-30T15:14:10+00:00",
-      "last_observed_at": "2026-12-11T03:13:30+00:00",
-      "topics": [
-        "Money laundering"
-      ],
-      "category": "Scam and victim reports",
-      "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "headline_only",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "map_location": "Toronto, Ontario",
-      "map_latitude": 43.6532,
-      "map_longitude": -79.3832,
-      "map_province": "ON",
-      "map_role": "headline city mention only; incident location unverified",
-      "article_links": [
-        {
-          "title": "Toronto's Home Invasions Run on the Same Cartel Pipeline That Sends Fentanyl North and Scam Money Abroad, and Doug Ford's Tough Talk Won't Cure Any of It - The Bureau | Sam Cooper",
-          "publisher": "The Bureau | Sam Cooper",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DbG5fRFJHZFpseGJzWWtjeEMwM29kZ1N3OFB2RFJBRHgtV3J5aWttUHM4WXFCTS12cF9VMWQzalpMcnBPUHU4UVhxRFNaWG84TmwtRThpZFpyYkVjd0pJVmw4blFFVE45cG1SU1FURjI?oc=5",
-          "published_at": "2026-11-27T08:00:00+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
-      "article_ids": [
-        "953495ec121d26f4dafc"
-      ],
-      "fraud_themes": [],
-      "headline_variations": [
-        {
-          "title": "Toronto's Home Invasions Run on the Same Cartel Pipeline That Sends Fentanyl North and Scam Money Abroad, and Doug Ford's Tough Talk Won't Cure Any of It - The Bureau | Sam Cooper",
-          "publisher": "The Bureau | Sam Cooper",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DbG5fRFJHZFpseGJzWWtjeEMwM29kZ1N3OFB2RFJBRHgtV3J5aWttUHM4WXFCTS12cF9VMWQzalpMcnBPUHU4UVhxRFNaWG84TmwtRThpZFpyYkVjd0pJVmw4blFFVE45cG1SU1FURjI?oc=5",
-          "published_at": "2026-11-27T08:00:00+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "variation_count": 1,
-      "source_count": 1,
-      "underlying_headline_count": 1,
-      "geographic_relevance": "canadian_location_or_reference",
-      "geographic_relevance_basis": "Canadian geographic clue in title or curated headline city reference; not verified incident location.",
-      "grouping_basis": "conservative_headline_similarity_within_10_days",
-      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
-    },
-    {
-      "id": "report-8ec6f05ceba9a8d6d294",
-      "title": "Newmarket, Ont. woman charged in household theft investigation - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmhXclNzNWkxMWQybFlsaWxtYzZkODFmaV9UQWI1c2V5Nl9MX1lhTVUweF92RHVha0pLZkRrNVdOMkhySWdhakZmS0lLRFVhN240a0M5TjdTQm5ubUJnZmdTTnhlclgxUTdlaXowR2ZLU1QwSll4OERiNUt1LXlXMVBfUC1VVW9qbGY2YnBDLXNLM1U0MU9QSmtRU0ZyX3B6?oc=5",
-      "publisher": "CTV News",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "first_seen_at": "2026-12-03T00:15:03+00:00",
-      "last_observed_at": "2026-12-11T03:13:29+00:00",
-      "topics": [
-        "Police investigations"
-      ],
-      "category": "Financial crime watch",
-      "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": true,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "title": "Newmarket, Ont. woman charged in household theft investigation - CTV News",
-          "publisher": "CTV News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmhXclNzNWkxMWQybFlsaWxtYzZkODFmaV9UQWI1c2V5Nl9MX1lhTVUweF92RHVha0pLZkRrNVdOMkhySWdhakZmS0lLRFVhN240a0M5TjdTQm5ubUJnZmdTTnhlclgxUTdlaXowR2ZLU1QwSll4OERiNUt1LXlXMVBfUC1VVW9qbGY2YnBDLXNLM1U0MU9QSmtRU0ZyX3B6?oc=5",
-          "published_at": "2026-11-27T08:00:00+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
-      "article_ids": [
-        "b0c767aa072da8066c24"
-      ],
-      "fraud_themes": [],
-      "headline_variations": [
-        {
-          "title": "Newmarket, Ont. woman charged in household theft investigation - CTV News",
-          "publisher": "CTV News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmhXclNzNWkxMWQybFlsaWxtYzZkODFmaV9UQWI1c2V5Nl9MX1lhTVUweF92RHVha0pLZkRrNVdOMkhySWdhakZmS0lLRFVhN240a0M5TjdTQm5ubUJnZmdTTnhlclgxUTdlaXowR2ZLU1QwSll4OERiNUt1LXlXMVBfUC1VVW9qbGY2YnBDLXNLM1U0MU9QSmtRU0ZyX3B6?oc=5",
-          "published_at": "2026-11-27T08:00:00+00:00",
-          "discovery_channel": "recent"
-        }
-      ],
-      "variation_count": 1,
-      "source_count": 1,
-      "underlying_headline_count": 1,
-      "geographic_relevance": "geography_unresolved",
-      "geographic_relevance_basis": "Headline alone does not establish incident geography. No inference from publisher domain.",
-      "grouping_basis": "conservative_headline_similarity_within_10_days",
-      "grouping_disclaimer": "Grouped reporting is not independently verified as one event; similarity does not prove the same underlying victim, incident, loss or misconduct."
-    },
-    {
-      "id": "report-1b85836787a6b1685370",
-      "title": "Toronto Pearson Airport Luggage Tag Scam That Jailed Innocent Travelers May Implicate All Canada Airports In Government’s Latest Update - TheTravel",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQmNvQlRKX1V2ek1FbEt6ZWpKUzdhWmJmUmVvTkJXaHRuNEkwNkI2ZEc2cEtQQ2xRR09ZcXotUENnSjM4cm5kdFZyNUZKTFpsMjNTb0dUUTgwU2xWZHJJeklyenFzWVVfdlRleFA1LVprOU5wYjRRNF9FWnVzMXcxNFFBckJpUDYwVFkyRE9VZUljYm4tTXRSakp4LWR0dFZKU2I1N2I2REhiTHEzWF9JUldvTVRXY3E3SFJRUmtjaFU1RmNvN2FQUVBhaXdJcHRBTEExWHNrVkV6SjU1M213ckdDT0VvM0hjUTN1bE9zeTdUMlE?oc=5",
-      "publisher": "TheTravel",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "first_seen_at": "2026-11-27T19:53:36+00:00",
-      "last_observed_at": "2026-12-11T03:13:29+00:00",
-      "topics": [
-        "Scams and victims"
-      ],
-      "category": "Scam and victim reports",
-      "evidence_status": "unverified_grouped_reporting",
-      "geographic_accuracy": "headline_only",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "map_location": "Toronto, Ontario",
-      "map_latitude": 43.6532,
-      "map_longitude": -79.3832,
-      "map_province": "ON",
-      "map_role": "headline city mention only; incident location unverified",
-      "article_links": [
-        {
-          "title": "Toronto Pearson Airport Luggage Tag Scam That Jailed Innocent Travelers May Implicate All Canada Airports In Government’s Latest Update - TheTravel",
-          "publisher": "TheTravel",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQmNvQlRKX1V2ek1FbEt6ZWpKUzdhWmJmUmVvTkJXaHRuNEkwNkI2ZEc2cEtQQ2xRR09ZcXotUENnSjM4cm5kdFZyNUZKTFpsMjNTb0dUUTgwU2xWZHJJeklyenFzWVVfdlRleFA1LVprOU5wYjRRNF9FWnVzMXcxNFFBckJpUDYwVFkyRE9VZUljYm4tTXRSakp4LWR0dFZKU2I1N2I2REhiTHEzWF9JUldvTVRXY3E3SFJRUmtjaFU1RmNvN2FQUVBhaXdJcHRBTEExWHNrVkV6SjU1M213ckdDT0VvM0hjUTN1bE9zeTdUMlE?oc=5",
-          "published_at": "2026-11-27T12:00:22+00:00",
-          "discovery_channel": "historical"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "historical",
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss.",
-      "article_ids": [
-        "67b2642ad3e926885aa0"
-      ],
-      "fraud_themes": [],
-      "headline_variations": [
-        {
-          "title": "Toronto Pearson Airport Luggage Tag Scam That Jailed Innocent Travelers May Implicate All Canada Airports In Government’s Latest Update - TheTravel",
-          "publisher": "TheTravel",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQmNvQlRKX1V2ek1FbEt6ZWpKUzdhWmJmUmVvTkJXaHRuNEkwNkI2ZEc2cEtQQ2xRR09ZcXotUENnSjM4cm5kdFZyNUZKTFpsMjNTb0dUUTgwU2xWZHJJeklyenFzWVVfdlRleFA1LVprOU5wYjRRNF9FWnVzMXcxNFFBckJpUDYwVFkyRE9VZUljYm4tTXRSakp4LWR0dFZKU2I1N2I2REhiTHEzWF9JUldvTVRXY3E3SFJRUmtjaFU1RmNvN2FQUVBhaXdJcHRBTEExWHNrVkV6SjU1M213ckdDT0VvM0hjUTN1bE9zeTdUMlE?oc=5",
-          "published_at": "2026-11-27T12:00:22+00:00",
           "discovery_channel": "historical"
         }
       ],
@@ -27376,8 +27503,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-24T03:09:08+00:00",
-      "last_observed_at": "2026-12-24T03:09:08+00:00",
+      "first_seen_at": "2026-12-24T10:10:10+00:00",
+      "last_observed_at": "2026-12-24T10:10:10+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
@@ -55279,8 +55406,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-24T03:09:08+00:00",
-      "last_observed_at": "2026-12-24T03:09:08+00:00",
+      "first_seen_at": "2026-12-24T10:10:10+00:00",
+      "last_observed_at": "2026-12-24T10:10:10+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
@@ -59693,8 +59820,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-24T03:09:08+00:00",
-      "last_observed_at": "2026-12-24T03:09:08+00:00",
+      "first_seen_at": "2026-12-24T10:10:10+00:00",
+      "last_observed_at": "2026-12-24T10:10:10+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
@@ -61492,8 +61619,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-24T03:09:08+00:00",
-      "last_observed_at": "2026-12-24T03:09:08+00:00",
+      "first_seen_at": "2026-12-24T10:10:10+00:00",
+      "last_observed_at": "2026-12-24T10:10:10+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
@@ -63552,8 +63679,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-24T03:09:08+00:00",
-      "last_observed_at": "2026-12-24T03:09:08+00:00",
+      "first_seen_at": "2026-12-24T10:10:10+00:00",
+      "last_observed_at": "2026-12-24T10:10:10+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
@@ -63921,8 +64048,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-24T03:09:08+00:00",
-      "last_observed_at": "2026-12-24T03:09:08+00:00",
+      "first_seen_at": "2026-12-24T10:10:10+00:00",
+      "last_observed_at": "2026-12-24T10:10:10+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
