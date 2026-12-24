@@ -1,8 +1,46 @@
 {
-  "generated_at": "2026-12-23T22:47:54+00:00",
-  "candidate_pairs": 203,
+  "generated_at": "2026-12-24T03:09:32+00:00",
+  "candidate_pairs": 201,
   "methodology": "Suggested possible article relationships. These are not verified same incidents and require original-source editorial review.",
   "items": [
+    {
+      "id": "candidate:report-7550c11a2f05ea85e801:report-f346aa555d65e6039ab4",
+      "group_ids": [
+        "report-7550c11a2f05ea85e801",
+        "report-f346aa555d65e6039ab4"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-7550c11a2f05ea85e801",
+          "title": "The Toronto-Dominion Bank Stolen Credit Cards: 31,499 Recovered - SOCRadar",
+          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MaEhuZ2p5akRaVzdUbHpIb1hXekJhMzdEWk5iN1RZSm1pYTdvZDYzTmNSZzFGWk95QWgyX0pqQ3Frb3pSNXRBMWlDSkw4QUxVZm4ycnloa0xjVks4Y1ZOa3RMR3Z4SHVubE9zQjA2UGdoR3d5bnJIOUJYZlNNQQ?oc=5",
+          "publication_date": "2026-12-21T19:40:14+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-f346aa555d65e6039ab4",
+          "title": "Toronto-Dominion Bank Stolen Credit Cards: 8,238 Recovered - SOCRadar",
+          "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yaHNwY1JPdks2bm9jQXZsYllqMGhtM0pHSzFYX0F2M0M4SUtvN1hrT0laaHg1N2lFYzFqUGNyTFRpQVIyaUFvTVF0YXNMSkdVU1UxM1ZsN3dxT3NMbERndUZmUi1fRDNCcGgxbVJpYV9WQlE5UHFZSw?oc=5",
+          "publication_date": "2026-12-22T15:50:30+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "Same organization explicitly named: TD",
+        "7 shared descriptive headline terms",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 12,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
     {
       "id": "candidate:report-5c41d9b21eb0f9cf1cbd:report-65d1bcf7131d2ef33426",
       "group_ids": [
@@ -143,44 +181,6 @@
         "Same organization explicitly named: Desjardins",
         "4 shared descriptive headline terms",
         "Overlapping scam method: Digital fraud & cybercrime",
-        "Published within ten days"
-      ],
-      "priority": 12,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-7550c11a2f05ea85e801:report-f346aa555d65e6039ab4",
-      "group_ids": [
-        "report-7550c11a2f05ea85e801",
-        "report-f346aa555d65e6039ab4"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-7550c11a2f05ea85e801",
-          "title": "The Toronto-Dominion Bank Stolen Credit Cards: 31,499 Recovered - SOCRadar",
-          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MaEhuZ2p5akRaVzdUbHpIb1hXekJhMzdEWk5iN1RZSm1pYTdvZDYzTmNSZzFGWk95QWgyX0pqQ3Frb3pSNXRBMWlDSkw4QUxVZm4ycnloa0xjVks4Y1ZOa3RMR3Z4SHVubE9zQjA2UGdoR3d5bnJIOUJYZlNNQQ?oc=5",
-          "publication_date": "2026-12-21T19:40:14+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-f346aa555d65e6039ab4",
-          "title": "Toronto-Dominion Bank Stolen Credit Cards: 8,238 Recovered - SOCRadar",
-          "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yaHNwY1JPdks2bm9jQXZsYllqMGhtM0pHSzFYX0F2M0M4SUtvN1hrT0laaHg1N2lFYzFqUGNyTFRpQVIyaUFvTVF0YXNMSkdVU1UxM1ZsN3dxT3NMbERndUZmUi1fRDNCcGgxbVJpYV9WQlE5UHFZSw?oc=5",
-          "publication_date": "2026-12-22T15:50:30+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "Same organization explicitly named: TD",
-        "7 shared descriptive headline terms",
-        "Same source-mentioned place",
         "Published within ten days"
       ],
       "priority": 12,
@@ -346,6 +346,44 @@
       ]
     },
     {
+      "id": "candidate:report-4c9790da5c18ce2584a3:report-579330b1bbf149b6ed36",
+      "group_ids": [
+        "report-4c9790da5c18ce2584a3",
+        "report-579330b1bbf149b6ed36"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-4c9790da5c18ce2584a3",
+          "title": "Markham man accused of running fake investment scheme - CityNews Toronto",
+          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcld6VUpDTEpCZzJBSjY0ZEVRbDRMeGRjZ01ZWVRqMTktSXZhclU5Q0FlUHRXLW8xYkI3aWVNa3BtbkRfcElOVXNUcWlGYkJvcHdPNGY0cmFWaWdtaHFGVWtMZ25GZVB0endYa2RIVHcyazBWcExFa2pQOVRFdmJtUFJjQ25nZzZ4UGhCSk9uVk5XR2M?oc=5",
+          "publication_date": "2026-03-16T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-579330b1bbf149b6ed36",
+          "title": "Markham man accused by Toronto police of duping victims out of cash through investment scheme - YorkRegion.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObHdzOEViWXJyREhxV3A4R1NNVUlkeHlPU3M0OGN0eS1iSG8wVlVpNEgtV0pRUzdQMkthSkxVbHVSMGZpTVhKXzN2SU1GcmItRHY0a2oxdnlUOW1yR3o5c1l0Q2M0SGloaDBWTjBRR3NpOTBLYTVObDM5UDhsemhDNFc5MnUwN05taU8wcjE5ajQwNGUtN0lpeDRGTG5IQXhfNjBKb1kybU1fZGFzenNvczFFRWpncHZtUzlVV2J1VDE?oc=5",
+          "publication_date": "2026-03-17T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "6 shared descriptive headline terms",
+        "Overlapping scam method: Investment & crypto scams",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 10,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
       "id": "candidate:report-36ec4dba6b702654f261:report-a7410a43f37e14005c06",
       "group_ids": [
         "report-36ec4dba6b702654f261",
@@ -421,6 +459,44 @@
       ]
     },
     {
+      "id": "candidate:report-076feb7a148e5d6ecffd:report-db2f6f65270f82d3fafa",
+      "group_ids": [
+        "report-076feb7a148e5d6ecffd",
+        "report-db2f6f65270f82d3fafa"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-076feb7a148e5d6ecffd",
+          "title": "2 men charged with fraud in probe of $300M Toronto hospital redevelopment contracts - Global News",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SVk5kR3BoU3RRdUFnTGhNVzY4RS1UR01pWV9Pd1VnLWVJNHd0NHZSUW9LY1d2YTFnU2RXcG1YWmpfUDFiREdPMFM3ZllEbmJDbmdvYk1BWW9BdWRPSUw1UWEzTEdKZXFFQnc?oc=5",
+          "publication_date": "2023-03-09T08:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-db2f6f65270f82d3fafa",
+          "title": "Two men charged with fraud in probe of $300M Toronto hospital redevelopment contracts - MooseJawToday.com",
+          "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMVo1d3BHc1pLWDlJS2JjQ0o3d2VHMmpqdEdGNmd3bmJxczBjQXlBWUpiYksxSHBfWU9pNTJLYXR4S3dqUFZzWXdlNHdpV0NOdDliQm40QUFQd1RKaU40MjRFazRCazR4WkhURXh0cHdqbXd6aVJ0ajNKZ3A0T2Zfd21EVW5PUUJFU3FEUFJZNFJ6SnFnZlE2cklGdzcyeHJVLTRVTjJXdjc2NlhTeHhWMkppeUdlQkMtU1B3bGNPdTVqdG82LUU5ZVVuMVlOM1o2?oc=5",
+          "publication_date": "2023-03-09T08:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "8 shared descriptive headline terms",
+        "Overlapping scam method: Fraud investigations & enforcement",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 10,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
       "id": "candidate:report-a0d4de3430551960c068:report-ef8110fb51e4ef2d570b",
       "group_ids": [
         "report-a0d4de3430551960c068",
@@ -446,6 +522,117 @@
         "5 shared descriptive headline terms",
         "Overlapping scam method: Seniors & vulnerable victims",
         "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 10,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-5c41d9b21eb0f9cf1cbd:report-a1492b370ef50a08cfbd",
+      "group_ids": [
+        "report-5c41d9b21eb0f9cf1cbd",
+        "report-a1492b370ef50a08cfbd"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-5c41d9b21eb0f9cf1cbd",
+          "title": "Laval police arrest three suspects in Desjardins data theft - Montreal Gazette",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzBidVpUTmVmUUdmUGc0c3VaQnlMYmJWWTg3dnlRUFdhMlZCT2htcktyZF9Bbk15d0NLT1czSkZWcmZfWXpXc2MxUC1KbjN1ZEZQX1RnaDNQVHVyNlZ5WWtCNkljVUtROHVabW1BNFRyNmhZTHZUc1lTMklndGpMeHA1dmpKT3BaYjNhcHAwMVNVanFKblBxWQ?oc=5",
+          "publication_date": "2024-06-13T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-a1492b370ef50a08cfbd",
+          "title": "Quebec police arrest three in $8.9-million fraud, data theft case involving Desjardins - The Globe and Mail",
+          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRENDaXlLZlp6MzJ0WEExMEVuUDVDajg3dDBKcVFWMFhza1BCaWlnYjVQRDgwZVJqZDdxVXBOXzBXZkNmS3BzMFBNX2ZnbzVPSUVLbW1yTGZFQ0FiZVFRQklfRkRxQjFLVExXZ3h3SDRZVFlJS3NCX3YxakVnMEpXSXBYdmNaazVrSEhqalQtcEI1ZEY4aWRUNnJNZXNQSXZ0UUFqZWU0NDdWZzRiSHZj?oc=5",
+          "publication_date": "2024-06-12T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "Same organization explicitly named: Desjardins",
+        "5 shared descriptive headline terms",
+        "Published within ten days"
+      ],
+      "priority": 10,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-5c41d9b21eb0f9cf1cbd:report-d85d84e6b6ca06c12d8f",
+      "group_ids": [
+        "report-5c41d9b21eb0f9cf1cbd",
+        "report-d85d84e6b6ca06c12d8f"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-5c41d9b21eb0f9cf1cbd",
+          "title": "Laval police arrest three suspects in Desjardins data theft - Montreal Gazette",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzBidVpUTmVmUUdmUGc0c3VaQnlMYmJWWTg3dnlRUFdhMlZCT2htcktyZF9Bbk15d0NLT1czSkZWcmZfWXpXc2MxUC1KbjN1ZEZQX1RnaDNQVHVyNlZ5WWtCNkljVUtROHVabW1BNFRyNmhZTHZUc1lTMklndGpMeHA1dmpKT3BaYjNhcHAwMVNVanFKblBxWQ?oc=5",
+          "publication_date": "2024-06-13T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-d85d84e6b6ca06c12d8f",
+          "title": "Desjardins data breach: Laval police arrest 3 suspects, fourth one being sought - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdVdzbENWVlJia2lPc2dJQXUtRmVCakIzY0UzYndoREE1TmtjamtxOHFrOHJtMWZRWGo2NElncDUxVWtHTHl6MFZuN3loNUd4RVM4NW9PTExCcEotTmpvLUV2eDZGaWZGUkhPSHBwYzVDeEJEekg3TnJCRUNQQW1SM19FM253SndPRExiSG5Kay1aSXJpdGN2amxtNlM2VUNxaE1MTEVMOG43d2pJQm1qYXhNLTRCdWVzREE?oc=5",
+          "publication_date": "2024-06-12T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "Same organization explicitly named: Desjardins",
+        "5 shared descriptive headline terms",
+        "Published within ten days"
+      ],
+      "priority": 10,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-5c41d9b21eb0f9cf1cbd:report-e32e92ac87c7e93a7216",
+      "group_ids": [
+        "report-5c41d9b21eb0f9cf1cbd",
+        "report-e32e92ac87c7e93a7216"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-5c41d9b21eb0f9cf1cbd",
+          "title": "Laval police arrest three suspects in Desjardins data theft - Montreal Gazette",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzBidVpUTmVmUUdmUGc0c3VaQnlMYmJWWTg3dnlRUFdhMlZCT2htcktyZF9Bbk15d0NLT1czSkZWcmZfWXpXc2MxUC1KbjN1ZEZQX1RnaDNQVHVyNlZ5WWtCNkljVUtROHVabW1BNFRyNmhZTHZUc1lTMklndGpMeHA1dmpKT3BaYjNhcHAwMVNVanFKblBxWQ?oc=5",
+          "publication_date": "2024-06-13T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-e32e92ac87c7e93a7216",
+          "title": "Quebec police arrest three in $9-million fraud, data theft case involving Desjardins - Times Colonist",
+          "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObHRNY1V1b2hVLWQ2cHlla0Z5UVFKbHdlWi1CSWtWeHctNFo0cmd3eS1tVHVQT1k1MUExTFhNYzNPdHJQcnVTV1pwVmNjMWRFUzlCQ0dDaERDUks3NWpxWlJpY1FoRVM5QVBKYnB5cEk2T29VT25OZG9DZi1YZXVKcFRSXzRtNThYMUg1a0pnTDc1TkQ3X1ZRT3lleUNCbWpTNGo0WVJ1WWtMcGhBd0gtRkpnWFpxellEVnhjbFR5R1hIb041cTdTbm9yNGJzOFE?oc=5",
+          "publication_date": "2024-06-12T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "Same organization explicitly named: Desjardins",
+        "5 shared descriptive headline terms",
         "Published within ten days"
       ],
       "priority": 10,
@@ -521,155 +708,6 @@
       "reasons": [
         "Same organization explicitly named: Desjardins",
         "8 shared descriptive headline terms",
-        "Published within ten days"
-      ],
-      "priority": 10,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-5c41d9b21eb0f9cf1cbd:report-a1492b370ef50a08cfbd",
-      "group_ids": [
-        "report-5c41d9b21eb0f9cf1cbd",
-        "report-a1492b370ef50a08cfbd"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-5c41d9b21eb0f9cf1cbd",
-          "title": "Laval police arrest three suspects in Desjardins data theft - Montreal Gazette",
-          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzBidVpUTmVmUUdmUGc0c3VaQnlMYmJWWTg3dnlRUFdhMlZCT2htcktyZF9Bbk15d0NLT1czSkZWcmZfWXpXc2MxUC1KbjN1ZEZQX1RnaDNQVHVyNlZ5WWtCNkljVUtROHVabW1BNFRyNmhZTHZUc1lTMklndGpMeHA1dmpKT3BaYjNhcHAwMVNVanFKblBxWQ?oc=5",
-          "publication_date": "2024-06-13T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-a1492b370ef50a08cfbd",
-          "title": "Quebec police arrest three in $8.9-million fraud, data theft case involving Desjardins - The Globe and Mail",
-          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRENDaXlLZlp6MzJ0WEExMEVuUDVDajg3dDBKcVFWMFhza1BCaWlnYjVQRDgwZVJqZDdxVXBOXzBXZkNmS3BzMFBNX2ZnbzVPSUVLbW1yTGZFQ0FiZVFRQklfRkRxQjFLVExXZ3h3SDRZVFlJS3NCX3YxakVnMEpXSXBYdmNaazVrSEhqalQtcEI1ZEY4aWRUNnJNZXNQSXZ0UUFqZWU0NDdWZzRiSHZj?oc=5",
-          "publication_date": "2024-06-12T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "Same organization explicitly named: Desjardins",
-        "5 shared descriptive headline terms",
-        "Published within ten days"
-      ],
-      "priority": 10,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-5c41d9b21eb0f9cf1cbd:report-e32e92ac87c7e93a7216",
-      "group_ids": [
-        "report-5c41d9b21eb0f9cf1cbd",
-        "report-e32e92ac87c7e93a7216"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-5c41d9b21eb0f9cf1cbd",
-          "title": "Laval police arrest three suspects in Desjardins data theft - Montreal Gazette",
-          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzBidVpUTmVmUUdmUGc0c3VaQnlMYmJWWTg3dnlRUFdhMlZCT2htcktyZF9Bbk15d0NLT1czSkZWcmZfWXpXc2MxUC1KbjN1ZEZQX1RnaDNQVHVyNlZ5WWtCNkljVUtROHVabW1BNFRyNmhZTHZUc1lTMklndGpMeHA1dmpKT3BaYjNhcHAwMVNVanFKblBxWQ?oc=5",
-          "publication_date": "2024-06-13T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-e32e92ac87c7e93a7216",
-          "title": "Quebec police arrest three in $9-million fraud, data theft case involving Desjardins - Times Colonist",
-          "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObHRNY1V1b2hVLWQ2cHlla0Z5UVFKbHdlWi1CSWtWeHctNFo0cmd3eS1tVHVQT1k1MUExTFhNYzNPdHJQcnVTV1pwVmNjMWRFUzlCQ0dDaERDUks3NWpxWlJpY1FoRVM5QVBKYnB5cEk2T29VT25OZG9DZi1YZXVKcFRSXzRtNThYMUg1a0pnTDc1TkQ3X1ZRT3lleUNCbWpTNGo0WVJ1WWtMcGhBd0gtRkpnWFpxellEVnhjbFR5R1hIb041cTdTbm9yNGJzOFE?oc=5",
-          "publication_date": "2024-06-12T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "Same organization explicitly named: Desjardins",
-        "5 shared descriptive headline terms",
-        "Published within ten days"
-      ],
-      "priority": 10,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-076feb7a148e5d6ecffd:report-db2f6f65270f82d3fafa",
-      "group_ids": [
-        "report-076feb7a148e5d6ecffd",
-        "report-db2f6f65270f82d3fafa"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-076feb7a148e5d6ecffd",
-          "title": "2 men charged with fraud in probe of $300M Toronto hospital redevelopment contracts - Global News",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SVk5kR3BoU3RRdUFnTGhNVzY4RS1UR01pWV9Pd1VnLWVJNHd0NHZSUW9LY1d2YTFnU2RXcG1YWmpfUDFiREdPMFM3ZllEbmJDbmdvYk1BWW9BdWRPSUw1UWEzTEdKZXFFQnc?oc=5",
-          "publication_date": "2023-03-09T08:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-db2f6f65270f82d3fafa",
-          "title": "Two men charged with fraud in probe of $300M Toronto hospital redevelopment contracts - MooseJawToday.com",
-          "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMVo1d3BHc1pLWDlJS2JjQ0o3d2VHMmpqdEdGNmd3bmJxczBjQXlBWUpiYksxSHBfWU9pNTJLYXR4S3dqUFZzWXdlNHdpV0NOdDliQm40QUFQd1RKaU40MjRFazRCazR4WkhURXh0cHdqbXd6aVJ0ajNKZ3A0T2Zfd21EVW5PUUJFU3FEUFJZNFJ6SnFnZlE2cklGdzcyeHJVLTRVTjJXdjc2NlhTeHhWMkppeUdlQkMtU1B3bGNPdTVqdG82LUU5ZVVuMVlOM1o2?oc=5",
-          "publication_date": "2023-03-09T08:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "8 shared descriptive headline terms",
-        "Overlapping scam method: Fraud investigations & enforcement",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 10,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-5c41d9b21eb0f9cf1cbd:report-d85d84e6b6ca06c12d8f",
-      "group_ids": [
-        "report-5c41d9b21eb0f9cf1cbd",
-        "report-d85d84e6b6ca06c12d8f"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-5c41d9b21eb0f9cf1cbd",
-          "title": "Laval police arrest three suspects in Desjardins data theft - Montreal Gazette",
-          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzBidVpUTmVmUUdmUGc0c3VaQnlMYmJWWTg3dnlRUFdhMlZCT2htcktyZF9Bbk15d0NLT1czSkZWcmZfWXpXc2MxUC1KbjN1ZEZQX1RnaDNQVHVyNlZ5WWtCNkljVUtROHVabW1BNFRyNmhZTHZUc1lTMklndGpMeHA1dmpKT3BaYjNhcHAwMVNVanFKblBxWQ?oc=5",
-          "publication_date": "2024-06-13T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-d85d84e6b6ca06c12d8f",
-          "title": "Desjardins data breach: Laval police arrest 3 suspects, fourth one being sought - CTV News",
-          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdVdzbENWVlJia2lPc2dJQXUtRmVCakIzY0UzYndoREE1TmtjamtxOHFrOHJtMWZRWGo2NElncDUxVWtHTHl6MFZuN3loNUd4RVM4NW9PTExCcEotTmpvLUV2eDZGaWZGUkhPSHBwYzVDeEJEekg3TnJCRUNQQW1SM19FM253SndPRExiSG5Kay1aSXJpdGN2amxtNlM2VUNxaE1MTEVMOG43d2pJQm1qYXhNLTRCdWVzREE?oc=5",
-          "publication_date": "2024-06-12T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "Same organization explicitly named: Desjardins",
-        "5 shared descriptive headline terms",
         "Published within ten days"
       ],
       "priority": 10,
@@ -783,120 +821,6 @@
       "reasons": [
         "5 shared descriptive headline terms",
         "Overlapping scam method: Seniors & vulnerable victims",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 10,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-4c9790da5c18ce2584a3:report-579330b1bbf149b6ed36",
-      "group_ids": [
-        "report-4c9790da5c18ce2584a3",
-        "report-579330b1bbf149b6ed36"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-4c9790da5c18ce2584a3",
-          "title": "Markham man accused of running fake investment scheme - CityNews Toronto",
-          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcld6VUpDTEpCZzJBSjY0ZEVRbDRMeGRjZ01ZWVRqMTktSXZhclU5Q0FlUHRXLW8xYkI3aWVNa3BtbkRfcElOVXNUcWlGYkJvcHdPNGY0cmFWaWdtaHFGVWtMZ25GZVB0endYa2RIVHcyazBWcExFa2pQOVRFdmJtUFJjQ25nZzZ4UGhCSk9uVk5XR2M?oc=5",
-          "publication_date": "2026-03-16T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-579330b1bbf149b6ed36",
-          "title": "Markham man accused by Toronto police of duping victims out of cash through investment scheme - YorkRegion.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObHdzOEViWXJyREhxV3A4R1NNVUlkeHlPU3M0OGN0eS1iSG8wVlVpNEgtV0pRUzdQMkthSkxVbHVSMGZpTVhKXzN2SU1GcmItRHY0a2oxdnlUOW1yR3o5c1l0Q2M0SGloaDBWTjBRR3NpOTBLYTVObDM5UDhsemhDNFc5MnUwN05taU8wcjE5ajQwNGUtN0lpeDRGTG5IQXhfNjBKb1kybU1fZGFzenNvczFFRWpncHZtUzlVV2J1VDE?oc=5",
-          "publication_date": "2026-03-17T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Overlapping scam method: Investment & crypto scams",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 10,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-114dac84889eb9024014:report-7da9fa3cc0d0d0169e1a",
-      "group_ids": [
-        "report-114dac84889eb9024014",
-        "report-7da9fa3cc0d0d0169e1a"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-114dac84889eb9024014",
-          "title": "Vancouver police officer charged with fraud, theft and breach of trust - Castanet",
-          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0V2RmtmSVZIc3pjaWxBMGszMW1nbERNS0pwSGRpWlFfLTF5ZjZkd2YxYnM5ZEhoWk5pT2djZ01qSWtMdnVxanJuN2dJUFFrQXo4UHJkREdyaHYxTTBXVDZqUjZka2dlR3JBSW1Tbk95N055YjlKZzJvUkZ6VHJiNm9uT3VUcXRwWlZXcEx1dzZraTZfQVRabGRva3BsdjZ2ZkpmblNTTF9UVTRITTdSWlVWZ1NmZl9lbjBlcVlUZw?oc=5",
-          "publication_date": "2026-09-03T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-7da9fa3cc0d0d0169e1a",
-          "title": "Vancouver police officer charged with fraud, theft and breach of trust - Toronto Star",
-          "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0lJVG82aTRUNUtfRGNWNjNVM19rc3lDSzZqVzZwMWxoR3ZVQms3UDJnRjZvbTZsbUh4a0EyWHdjVkZQdnhObW90eHlNcURkZnRkbm8zc2dBRDc1MDk3Qnhjc29VZWlZek1YMmpMY0RIcWkzakNjeGNfWTBXb0tkMHh6VkFQSGZpdmY2VHIwRWdpaHlRUHU0Mm0waXRiZUdWVU5rdVhUNXhJNFVIS3ZZcm1iMmlGNURNRmMxUFpSVTQyTVBJb3U5dURzZ1RxSXFuanJNUk02UURQZW5fVmlYR0h2T0Fza0pySXIw?oc=5",
-          "publication_date": "2026-09-03T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Overlapping scam method: Fraud investigations & enforcement",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 10,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-6a4ddaa419767a7605a4:report-7da9fa3cc0d0d0169e1a",
-      "group_ids": [
-        "report-6a4ddaa419767a7605a4",
-        "report-7da9fa3cc0d0d0169e1a"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-6a4ddaa419767a7605a4",
-          "title": "High-profile Vancouver police officer and anti-gang advocate charged with fraud, theft, breach of trust - CTV News",
-          "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZGRqTW9Zd3VHVDZhcVNaSWdQSll0eDhEWWlPd2pwVkE1TWZZYU9yYUJldnFpdUZVVUg0VTFYeDVINExMckFjTUhHdHhKVlZBTEt1NTdGcnFZTU1wR093M3NWQm5PTWpXMlRIN2QtSE5KWWRsSVZxeko1TF9FVmx2QzNVODNYdUdXOWcxWXkyM0JhZk9uOVBjMV9MaHRQZjZWUnhYaFdteUM2WEpKLUktMDFBM01xTGZIQ2NKTzVTU1FhWXFLY24wX1Uycm9uZlRmU3JV?oc=5",
-          "publication_date": "2026-09-03T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-7da9fa3cc0d0d0169e1a",
-          "title": "Vancouver police officer charged with fraud, theft and breach of trust - Toronto Star",
-          "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0lJVG82aTRUNUtfRGNWNjNVM19rc3lDSzZqVzZwMWxoR3ZVQms3UDJnRjZvbTZsbUh4a0EyWHdjVkZQdnhObW90eHlNcURkZnRkbm8zc2dBRDc1MDk3Qnhjc29VZWlZek1YMmpMY0RIcWkzakNjeGNfWTBXb0tkMHh6VkFQSGZpdmY2VHIwRWdpaHlRUHU0Mm0waXRiZUdWVU5rdVhUNXhJNFVIS3ZZcm1iMmlGNURNRmMxUFpSVTQyTVBJb3U5dURzZ1RxSXFuanJNUk02UURQZW5fVmlYR0h2T0Fza0pySXIw?oc=5",
-          "publication_date": "2026-09-03T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Overlapping scam method: Fraud investigations & enforcement",
         "Same source-mentioned place",
         "Published within ten days"
       ],
@@ -1394,6 +1318,44 @@
       ]
     },
     {
+      "id": "candidate:report-6a4ddaa419767a7605a4:report-7da9fa3cc0d0d0169e1a",
+      "group_ids": [
+        "report-6a4ddaa419767a7605a4",
+        "report-7da9fa3cc0d0d0169e1a"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-6a4ddaa419767a7605a4",
+          "title": "High-profile Vancouver police officer and anti-gang advocate charged with fraud, theft, breach of trust - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZGRqTW9Zd3VHVDZhcVNaSWdQSll0eDhEWWlPd2pwVkE1TWZZYU9yYUJldnFpdUZVVUg0VTFYeDVINExMckFjTUhHdHhKVlZBTEt1NTdGcnFZTU1wR093M3NWQm5PTWpXMlRIN2QtSE5KWWRsSVZxeko1TF9FVmx2QzNVODNYdUdXOWcxWXkyM0JhZk9uOVBjMV9MaHRQZjZWUnhYaFdteUM2WEpKLUktMDFBM01xTGZIQ2NKTzVTU1FhWXFLY24wX1Uycm9uZlRmU3JV?oc=5",
+          "publication_date": "2026-09-03T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-7da9fa3cc0d0d0169e1a",
+          "title": "Vancouver police officer charged with fraud, theft and breach of trust - Toronto Star",
+          "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0lJVG82aTRUNUtfRGNWNjNVM19rc3lDSzZqVzZwMWxoR3ZVQms3UDJnRjZvbTZsbUh4a0EyWHdjVkZQdnhObW90eHlNcURkZnRkbm8zc2dBRDc1MDk3Qnhjc29VZWlZek1YMmpMY0RIcWkzakNjeGNfWTBXb0tkMHh6VkFQSGZpdmY2VHIwRWdpaHlRUHU0Mm0waXRiZUdWVU5rdVhUNXhJNFVIS3ZZcm1iMmlGNURNRmMxUFpSVTQyTVBJb3U5dURzZ1RxSXFuanJNUk02UURQZW5fVmlYR0h2T0Fza0pySXIw?oc=5",
+          "publication_date": "2026-09-03T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "6 shared descriptive headline terms",
+        "Overlapping scam method: Fraud investigations & enforcement",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 10,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
       "id": "candidate:report-021db9535ceaade798d6:report-4c830b89b886b8d35abf",
       "group_ids": [
         "report-021db9535ceaade798d6",
@@ -1529,6 +1491,44 @@
       "reasons": [
         "Same organization explicitly named: RBC",
         "6 shared descriptive headline terms",
+        "Published within ten days"
+      ],
+      "priority": 10,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-114dac84889eb9024014:report-7da9fa3cc0d0d0169e1a",
+      "group_ids": [
+        "report-114dac84889eb9024014",
+        "report-7da9fa3cc0d0d0169e1a"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-114dac84889eb9024014",
+          "title": "Vancouver police officer charged with fraud, theft and breach of trust - Castanet",
+          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0V2RmtmSVZIc3pjaWxBMGszMW1nbERNS0pwSGRpWlFfLTF5ZjZkd2YxYnM5ZEhoWk5pT2djZ01qSWtMdnVxanJuN2dJUFFrQXo4UHJkREdyaHYxTTBXVDZqUjZka2dlR3JBSW1Tbk95N055YjlKZzJvUkZ6VHJiNm9uT3VUcXRwWlZXcEx1dzZraTZfQVRabGRva3BsdjZ2ZkpmblNTTF9UVTRITTdSWlVWZ1NmZl9lbjBlcVlUZw?oc=5",
+          "publication_date": "2026-09-03T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-7da9fa3cc0d0d0169e1a",
+          "title": "Vancouver police officer charged with fraud, theft and breach of trust - Toronto Star",
+          "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0lJVG82aTRUNUtfRGNWNjNVM19rc3lDSzZqVzZwMWxoR3ZVQms3UDJnRjZvbTZsbUh4a0EyWHdjVkZQdnhObW90eHlNcURkZnRkbm8zc2dBRDc1MDk3Qnhjc29VZWlZek1YMmpMY0RIcWkzakNjeGNfWTBXb0tkMHh6VkFQSGZpdmY2VHIwRWdpaHlRUHU0Mm0waXRiZUdWVU5rdVhUNXhJNFVIS3ZZcm1iMmlGNURNRmMxUFpSVTQyTVBJb3U5dURzZ1RxSXFuanJNUk02UURQZW5fVmlYR0h2T0Fza0pySXIw?oc=5",
+          "publication_date": "2026-09-03T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "6 shared descriptive headline terms",
+        "Overlapping scam method: Fraud investigations & enforcement",
+        "Same source-mentioned place",
         "Published within ten days"
       ],
       "priority": 10,
@@ -1732,23 +1732,23 @@
       ]
     },
     {
-      "id": "candidate:report-a1492b370ef50a08cfbd:report-cf6424c64a720319db98",
+      "id": "candidate:report-65d1bcf7131d2ef33426:report-a1492b370ef50a08cfbd",
       "group_ids": [
-        "report-a1492b370ef50a08cfbd",
-        "report-cf6424c64a720319db98"
+        "report-65d1bcf7131d2ef33426",
+        "report-a1492b370ef50a08cfbd"
       ],
       "headlines": [
+        {
+          "group_id": "report-65d1bcf7131d2ef33426",
+          "title": "SQ arrest four more suspects in Desjardins data breach - CityNews Montreal",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkJrOHRaUW9oaThmUlAtM2ZvTkJKZjR2bGFRcllsNHZfSkFybnFVQUxiZVRlZWhWZXBXUTNhWEJIbkIyX05XOXJyVERSS0p3OHp1VlhraVFaT21UWUJDQXNJTWJBLURtcjVjZEJWN1J5Q2ZnNENGd3hkcDAxNkNqa19lSkJWNkdqMjlOUlJ1dkE1ekRmekJlaF9qZEpSMHpfMUE?oc=5",
+          "publication_date": "2024-06-13T07:00:00+00:00",
+          "source_count": 1
+        },
         {
           "group_id": "report-a1492b370ef50a08cfbd",
           "title": "Quebec police arrest three in $8.9-million fraud, data theft case involving Desjardins - The Globe and Mail",
           "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRENDaXlLZlp6MzJ0WEExMEVuUDVDajg3dDBKcVFWMFhza1BCaWlnYjVQRDgwZVJqZDdxVXBOXzBXZkNmS3BzMFBNX2ZnbzVPSUVLbW1yTGZFQ0FiZVFRQklfRkRxQjFLVExXZ3h3SDRZVFlJS3NCX3YxakVnMEpXSXBYdmNaazVrSEhqalQtcEI1ZEY4aWRUNnJNZXNQSXZ0UUFqZWU0NDdWZzRiSHZj?oc=5",
-          "publication_date": "2024-06-12T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-cf6424c64a720319db98",
-          "title": "Police arrest 3 in connection with massive Desjardins data breach - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVcxd0UzSVhsSmVBNmtSdkhJbjIwa1owZ1g1eThqU25VOGhtUVpSYkI2aUotdG9ILTh4dWp6LWN5Q3E0MklHM2xQRmtTX3NKV1ZBbFdzaFJOS0o2YnA4bUFQOHBiZWJEaEZzNWlNZUNoX1dsUUNncmEwOHcxY1EzTWtJT3BBT0U?oc=5",
           "publication_date": "2024-06-12T07:00:00+00:00",
           "source_count": 1
         }
@@ -1786,6 +1786,43 @@
           "group_id": "report-d85d84e6b6ca06c12d8f",
           "title": "Desjardins data breach: Laval police arrest 3 suspects, fourth one being sought - CTV News",
           "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdVdzbENWVlJia2lPc2dJQXUtRmVCakIzY0UzYndoREE1TmtjamtxOHFrOHJtMWZRWGo2NElncDUxVWtHTHl6MFZuN3loNUd4RVM4NW9PTExCcEotTmpvLUV2eDZGaWZGUkhPSHBwYzVDeEJEekg3TnJCRUNQQW1SM19FM253SndPRExiSG5Kay1aSXJpdGN2amxtNlM2VUNxaE1MTEVMOG43d2pJQm1qYXhNLTRCdWVzREE?oc=5",
+          "publication_date": "2024-06-12T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "Same organization explicitly named: Desjardins",
+        "3 shared descriptive headline terms",
+        "Published within ten days"
+      ],
+      "priority": 9,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-a1492b370ef50a08cfbd:report-cf6424c64a720319db98",
+      "group_ids": [
+        "report-a1492b370ef50a08cfbd",
+        "report-cf6424c64a720319db98"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-a1492b370ef50a08cfbd",
+          "title": "Quebec police arrest three in $8.9-million fraud, data theft case involving Desjardins - The Globe and Mail",
+          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRENDaXlLZlp6MzJ0WEExMEVuUDVDajg3dDBKcVFWMFhza1BCaWlnYjVQRDgwZVJqZDdxVXBOXzBXZkNmS3BzMFBNX2ZnbzVPSUVLbW1yTGZFQ0FiZVFRQklfRkRxQjFLVExXZ3h3SDRZVFlJS3NCX3YxakVnMEpXSXBYdmNaazVrSEhqalQtcEI1ZEY4aWRUNnJNZXNQSXZ0UUFqZWU0NDdWZzRiSHZj?oc=5",
+          "publication_date": "2024-06-12T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-cf6424c64a720319db98",
+          "title": "Police arrest 3 in connection with massive Desjardins data breach - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVcxd0UzSVhsSmVBNmtSdkhJbjIwa1owZ1g1eThqU25VOGhtUVpSYkI2aUotdG9ILTh4dWp6LWN5Q3E0MklHM2xQRmtTX3NKV1ZBbFdzaFJOS0o2YnA4bUFQOHBiZWJEaEZzNWlNZUNoX1dsUUNncmEwOHcxY1EzTWtJT3BBT0U?oc=5",
           "publication_date": "2024-06-12T07:00:00+00:00",
           "source_count": 1
         }
@@ -1860,43 +1897,6 @@
           "group_id": "report-e32e92ac87c7e93a7216",
           "title": "Quebec police arrest three in $9-million fraud, data theft case involving Desjardins - Times Colonist",
           "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObHRNY1V1b2hVLWQ2cHlla0Z5UVFKbHdlWi1CSWtWeHctNFo0cmd3eS1tVHVQT1k1MUExTFhNYzNPdHJQcnVTV1pwVmNjMWRFUzlCQ0dDaERDUks3NWpxWlJpY1FoRVM5QVBKYnB5cEk2T29VT25OZG9DZi1YZXVKcFRSXzRtNThYMUg1a0pnTDc1TkQ3X1ZRT3lleUNCbWpTNGo0WVJ1WWtMcGhBd0gtRkpnWFpxellEVnhjbFR5R1hIb041cTdTbm9yNGJzOFE?oc=5",
-          "publication_date": "2024-06-12T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "Same organization explicitly named: Desjardins",
-        "3 shared descriptive headline terms",
-        "Published within ten days"
-      ],
-      "priority": 9,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-65d1bcf7131d2ef33426:report-a1492b370ef50a08cfbd",
-      "group_ids": [
-        "report-65d1bcf7131d2ef33426",
-        "report-a1492b370ef50a08cfbd"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-65d1bcf7131d2ef33426",
-          "title": "SQ arrest four more suspects in Desjardins data breach - CityNews Montreal",
-          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkJrOHRaUW9oaThmUlAtM2ZvTkJKZjR2bGFRcllsNHZfSkFybnFVQUxiZVRlZWhWZXBXUTNhWEJIbkIyX05XOXJyVERSS0p3OHp1VlhraVFaT21UWUJDQXNJTWJBLURtcjVjZEJWN1J5Q2ZnNENGd3hkcDAxNkNqa19lSkJWNkdqMjlOUlJ1dkE1ekRmekJlaF9qZEpSMHpfMUE?oc=5",
-          "publication_date": "2024-06-13T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-a1492b370ef50a08cfbd",
-          "title": "Quebec police arrest three in $8.9-million fraud, data theft case involving Desjardins - The Globe and Mail",
-          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRENDaXlLZlp6MzJ0WEExMEVuUDVDajg3dDBKcVFWMFhza1BCaWlnYjVQRDgwZVJqZDdxVXBOXzBXZkNmS3BzMFBNX2ZnbzVPSUVLbW1yTGZFQ0FiZVFRQklfRkRxQjFLVExXZ3h3SDRZVFlJS3NCX3YxakVnMEpXSXBYdmNaazVrSEhqalQtcEI1ZEY4aWRUNnJNZXNQSXZ0UUFqZWU0NDdWZzRiSHZj?oc=5",
           "publication_date": "2024-06-12T07:00:00+00:00",
           "source_count": 1
         }
@@ -2215,6 +2215,190 @@
       ]
     },
     {
+      "id": "candidate:report-579330b1bbf149b6ed36:report-6bf038f57606a30ef570",
+      "group_ids": [
+        "report-579330b1bbf149b6ed36",
+        "report-6bf038f57606a30ef570"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-579330b1bbf149b6ed36",
+          "title": "Markham man accused by Toronto police of duping victims out of cash through investment scheme - YorkRegion.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObHdzOEViWXJyREhxV3A4R1NNVUlkeHlPU3M0OGN0eS1iSG8wVlVpNEgtV0pRUzdQMkthSkxVbHVSMGZpTVhKXzN2SU1GcmItRHY0a2oxdnlUOW1yR3o5c1l0Q2M0SGloaDBWTjBRR3NpOTBLYTVObDM5UDhsemhDNFc5MnUwN05taU8wcjE5ajQwNGUtN0lpeDRGTG5IQXhfNjBKb1kybU1fZGFzenNvczFFRWpncHZtUzlVV2J1VDE?oc=5",
+          "publication_date": "2026-03-17T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-6bf038f57606a30ef570",
+          "title": "Toronto police accuse Markham woman, 41, of involvement in investment scam that swindled victims out of $3.5M - YorkRegion.com",
+          "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR1hLZ1N1WlhleUhXTmVXVjlKVjRGdTE1VGlKdzBhTW1kNTdRNVpjdVA0b21kc1pRU3pNNTJXcnVBVXlmUzFCOXZ0c3A3czljaUhtdVhxaFZ0MzRBWjI3UzUwTEpVdy1jc3NwZFRicWJrOXczNXlFWWJSRUZnZ2JMTmpCeUNlU2tQVEo3aG5SYVFoWDZmLW80bmplNnNHbjZFQ1djQkNpZkFUWVNtam9XSFNYbFFXVmNNdmZ6bTNZbFoyTUhEQUxDZnhYYVFVWjVqQlEzS2FWY2RKSEJZZVE?oc=5",
+          "publication_date": "2026-09-01T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "7 shared descriptive headline terms",
+        "Overlapping scam method: Investment & crypto scams",
+        "Same source-mentioned place"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-0029f35724755361f2a2:report-fb5b82e1f5408dd917cf",
+      "group_ids": [
+        "report-0029f35724755361f2a2",
+        "report-fb5b82e1f5408dd917cf"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-0029f35724755361f2a2",
+          "title": "'Crypto King' Aiden Pleterski will represent himself at his fraud trial next week - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObFB2RnFUYi1xbUJjRzYzSmhUX2N0U3g0MXRHRzJUTFdqTi15WXQ4dzB1TjNDa0FJdnpkVUF2TVgwd3BwWUJQM3R1MHg5V1gyREIyMEs1WEJzbUhueWllcjJ4c3JfMXBPMlVwTUJKVGRKZTBOSU11MWZOM3dPeDB3aFJZMEJDME95QVZsN3RUMTV3ZGVXMlhKaS1YWDdfeEVSbUdkOEZKcU1KOXpQaWw4T290SHNHbWZySmM3bVhaNE9EM2RKMmk0?oc=5",
+          "publication_date": "2026-09-28T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-fb5b82e1f5408dd917cf",
+          "title": "Investor who gave 'Crypto King' Aiden Pleterski $150K+ testifies at fraud trial — victims got back 7.5 cents per dollar - Yahoo! Finance Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWtpX2hMWUUyaHp5QVpWYkhrcFZZVnVHVTJrX3plN1ZXNkRmQTBLVVp2ZVhZZ0RyMXlLT1NENTJheGFKdkRBWW5McHpJUUtWTVFKQWdtOWRRX0o3OHZjc1pNZXRwQi1EOHdXNU0ybGxJVlhZeFBienBNbVEwQjVhek9sUW52elE?oc=5",
+          "publication_date": "2026-10-08T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Overlapping scam method: Investment & crypto scams",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-d67111cf2ca6723ae2a6:report-fb5b82e1f5408dd917cf",
+      "group_ids": [
+        "report-d67111cf2ca6723ae2a6",
+        "report-fb5b82e1f5408dd917cf"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-d67111cf2ca6723ae2a6",
+          "title": "Canada's 'Crypto King' Aiden Pleterski to Represent Himself at Fraud Trial - Decrypt",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0xzOXUyMFBFMmpZeHI5aGxESjB6dk5TLUZ3VkZGUk00akQzVXZ1YktMUmtxSHJQS2M3OUFzOFpRY3k2N2pKMFRzUUdQZjc0SGU1QVlwTHJYamNrMXBwMlBsQ3pVV0d5LTdPZnFTb1lGY0ZJVFNDZko3aXVvRTYyTDZJMnNySzBqMVlTQ3o3bEd6U0xMN2ZvWkl6ZTJwQQ?oc=5",
+          "publication_date": "2026-09-29T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-fb5b82e1f5408dd917cf",
+          "title": "Investor who gave 'Crypto King' Aiden Pleterski $150K+ testifies at fraud trial — victims got back 7.5 cents per dollar - Yahoo! Finance Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWtpX2hMWUUyaHp5QVpWYkhrcFZZVnVHVTJrX3plN1ZXNkRmQTBLVVp2ZVhZZ0RyMXlLT1NENTJheGFKdkRBWW5McHpJUUtWTVFKQWdtOWRRX0o3OHZjc1pNZXRwQi1EOHdXNU0ybGxJVlhZeFBienBNbVEwQjVhek9sUW52elE?oc=5",
+          "publication_date": "2026-10-08T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Overlapping scam method: Investment & crypto scams",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-428fd9e3aabcfd90c710:report-7a717e9d4474e9cba638",
+      "group_ids": [
+        "report-428fd9e3aabcfd90c710",
+        "report-7a717e9d4474e9cba638"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-428fd9e3aabcfd90c710",
+          "title": "Ontario senior bilked out of $900K after falling victim to crypto scam that used AI deepfake of PM Carney - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVks5QzR5ZnhvaEV3TzJFYkNHQzFZeXlRNThYT1dWVGwteGVKbVB6R3ZDeWdOVEJuRFhLYWUzd0pBeW1LbkIwWjRIWWxiU21rVll4WDY5WWpQTFRnd1FPWnNsa3FpMVlGWE9PanI4NEpHVFJTcUszcVYzLWgyN2RkUW5PVFB3cTVuZFlZT2RFek55bXNNN09nbFMzdWZQaWdlQndiVVNOZlRBd3ZUaEdPSHhVVGVDOGlqbFo5YWthTEQtODJ2U2FnbzlHMkV6OGJoeWhMYjdJMkI?oc=5",
+          "publication_date": "2026-06-26T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-7a717e9d4474e9cba638",
+          "title": "86-year-old Ontario woman loses $900K to an PM Mark Carney AI deepfake scam — and she's speaking out about it - Yahoo! Finance Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkVuZ0NjbFcyNzV1ZlZsZkdrLS0waXVLSjFLZ2NuQ1RERVdmV0FnUWJHeVMtZFM0RFdsQWpGTDA1amlTOWdlYmF4djROZFp4QXBpX1RmM19iUmNhLUswT3hrRi1sVVJvU05mWDJLVFZsaDl5aXZfeGRuc1ZTVDNiVg?oc=5",
+          "publication_date": "2026-07-03T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Overlapping scam method: Digital fraud & cybercrime",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-10f78dea8e7c2be5a809:report-874800d24795df1691c0",
+      "group_ids": [
+        "report-10f78dea8e7c2be5a809",
+        "report-874800d24795df1691c0"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-10f78dea8e7c2be5a809",
+          "title": "RBC and CIBC allow 89-year-old to drain life savings, lose $1.7M to scammers - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13VFFVNG9IUi1GRVZHMmhzRkNqQ1JnM0g3Vl8tVVViQXdPcGx4SzBRbFBmZzlrVGJLNkV1SWg5QW01SHZ0YklqLWhPVS1QbVR6ZFNJSUFiTUFpZFFPVU9oSERYdmRsTlVCMVlzQUtTTGszclUtbFZrbmRvSQ?oc=5",
+          "publication_date": "2025-10-27T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-874800d24795df1691c0",
+          "title": "CIBC, RBC failed to stop $1.7M fraud on B.C. senior - Yahoo! Finance Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sQVM2ZUkwX1JJc29hN18wYmZlbVloc0pDclpjRE9EWGFfb1pjTWh6QUxBRkV4N3ZoVmdiMC1sdFViRDlWUzJWSmNTeHpYbVRBNW1OWFZFdkdHcGtqVFV0aGRaOG1TeUNZWHpzbnVtNmtjaHFteWVBU2VjRQ?oc=5",
+          "publication_date": "2025-11-05T08:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "Same organization explicitly named: CIBC, RBC",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
       "id": "candidate:report-1be93f3e955133d08c47:report-730883977aeeb5474cc7",
       "group_ids": [
         "report-1be93f3e955133d08c47",
@@ -2289,29 +2473,66 @@
       ]
     },
     {
-      "id": "candidate:report-012e316a6ff49c3db905:report-0b930f8c8dde9a614bb0",
+      "id": "candidate:report-8db1fee4d4cb202bf6da:report-ef181122e806824c6b44",
       "group_ids": [
-        "report-012e316a6ff49c3db905",
-        "report-0b930f8c8dde9a614bb0"
+        "report-8db1fee4d4cb202bf6da",
+        "report-ef181122e806824c6b44"
       ],
       "headlines": [
         {
-          "group_id": "report-012e316a6ff49c3db905",
-          "title": "Vancouver cop who runs Surrey foundation for kids denies all fraud & theft ‘allegations’ - Abbotsford News",
-          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUNIeUowR2RMRlBCOE1iZ0VySmxVam1rbVVzUGhPaER6ZDlGSklQNThScTZreHlPZDZkcVNWZnR3N2NCaGpiS2lUbTJrQWVVV3RKcG5BZmphM0VmWVZvb0gtVDJ0ang0U0pqa2I1eXhPVUFBaENsTlNyUzNwMmpWYlNFLUVEQVB6T21uQUNJeDBZUDZoYlQ5aEhSVVpBem02RUNhRHFXV0NBOXZueDVRX1oxTklBLUE?oc=5",
-          "publication_date": "2026-09-08T07:00:00+00:00",
-          "source_count": 2
+          "group_id": "report-8db1fee4d4cb202bf6da",
+          "title": "How fraudsters are using crypto ATMs to launder millions from Canadian scam victims - Radio-Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2NHbHd4eFFrSVcybVpHOFBHYjYxd1dRQXZIdTRabUpULVJndFFtUkdQMTdlT1ZwellSd3lKSFJiVkhqSTVSNEsxOUJBMnZ6WXdCY1BGazdkZ0lwa1hiN1g3VjZYUDRIN25KRVpINGRNdklZSUZzOExtT2lHVGY4V1F3Qk13Q2tXbFM1dkxxMkFvVXM?oc=5",
+          "publication_date": "2025-10-06T07:00:00+00:00",
+          "source_count": 1
         },
         {
-          "group_id": "report-0b930f8c8dde9a614bb0",
-          "title": "Fraud, theft charges for Vancouver cop who runs Surrey foundation for kids - Surrey Now-Leader",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRGVaVGZPLWdUS0RjVVVXOVN3V2F3a0FWSGROaVROb0FtWkJsdER0M0p5blZTOERSSTZMbUF3dXNUdHhPWXdGRkNuZGtiQk05bzdVSmQzVzJBc1c1Q3o5WE1XbVhmUHUwcEFnTmZHWXBpTFJlbW15MVFxaWRCS3pON3NQeHpiNDY4TktFbXYyZTFJOHZuT3BpcU1xM0QtbktodnFRUzJGYk11LXhyQ2FlQlBqSQ?oc=5",
-          "publication_date": "2026-09-03T07:00:00+00:00",
+          "group_id": "report-ef181122e806824c6b44",
+          "title": "How fraudsters use crypto ATMs to launder millions from Canadian scam victims - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3JqSFNDcHpaYy1nOWo5VXZIc3RYbE40cThvSUVra0sweUp1UWdFdVZPem5tMGJqdk5PUUhMb0NON2QzV2lEVllTRG5EMXFYN3ZOSTltdkswdmEwWnJTdDVRTmxpRXJSZThSUVpfcldZdVpLa2NQU1NVajlrUG8yX0NoaEgxNHZlQmRjM1FnaU9JREdS?oc=5",
+          "publication_date": "2025-10-07T07:00:00+00:00",
           "source_count": 1
         }
       ],
       "reasons": [
-        "8 shared descriptive headline terms",
+        "7 shared descriptive headline terms",
+        "Overlapping scam method: Investment & crypto scams",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-2994b6b4b0464e86c059:report-8d5b4f8fdedecb920348",
+      "group_ids": [
+        "report-2994b6b4b0464e86c059",
+        "report-8d5b4f8fdedecb920348"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-2994b6b4b0464e86c059",
+          "title": "Calgary not-for-profit group battles bank after alleged fraud | Watch News Videos Online - Global News",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjY4UVhuQ29CZnJMZkFsVE9BM2FVM3B4Q3hyVUk2cVN2emFYTUExa2xmSW15aHh5ZjhyWGx5V1kxMjBRbkxTXzg0dVVzMDhISzNZRGNBOUhlZ2dVRExORlFFOXg2MWk1U3FRNVNUaTlBbnBJZ0dwZHpUSEtmUzYyRlZ1dFNpZVUxNldqeGxGZUYyY1h4SlltUlZBYkk5c0E?oc=5",
+          "publication_date": "2024-03-25T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-8d5b4f8fdedecb920348",
+          "title": "Calgary not-for-profit battles big bank after fraudsters make off with $50K - Global News",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdE5vQm5BbDlTNmJGU0hrTDZUb1BzOC1mRlFTWlRPaDVDZ19vLVpQZmViUkkzWlFDLUZPaTdpSGgyOWVoeUwtTHE1NWNiVllNelRLTC0yQ0pEMkMyMVVMekhzZUt6cWcwS0JXSHg4eGdTY3hzUDJNOWNYYWIzTnBoU29zejhCVWVKZ2RhcQ?oc=5",
+          "publication_date": "2024-03-25T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
         "Same source-mentioned place",
         "Published within ten days"
       ],
@@ -2511,80 +2732,6 @@
       ]
     },
     {
-      "id": "candidate:report-8db1fee4d4cb202bf6da:report-ef181122e806824c6b44",
-      "group_ids": [
-        "report-8db1fee4d4cb202bf6da",
-        "report-ef181122e806824c6b44"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-8db1fee4d4cb202bf6da",
-          "title": "How fraudsters are using crypto ATMs to launder millions from Canadian scam victims - Radio-Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2NHbHd4eFFrSVcybVpHOFBHYjYxd1dRQXZIdTRabUpULVJndFFtUkdQMTdlT1ZwellSd3lKSFJiVkhqSTVSNEsxOUJBMnZ6WXdCY1BGazdkZ0lwa1hiN1g3VjZYUDRIN25KRVpINGRNdklZSUZzOExtT2lHVGY4V1F3Qk13Q2tXbFM1dkxxMkFvVXM?oc=5",
-          "publication_date": "2025-10-06T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-ef181122e806824c6b44",
-          "title": "How fraudsters use crypto ATMs to launder millions from Canadian scam victims - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3JqSFNDcHpaYy1nOWo5VXZIc3RYbE40cThvSUVra0sweUp1UWdFdVZPem5tMGJqdk5PUUhMb0NON2QzV2lEVllTRG5EMXFYN3ZOSTltdkswdmEwWnJTdDVRTmxpRXJSZThSUVpfcldZdVpLa2NQU1NVajlrUG8yX0NoaEgxNHZlQmRjM1FnaU9JREdS?oc=5",
-          "publication_date": "2025-10-07T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "7 shared descriptive headline terms",
-        "Overlapping scam method: Investment & crypto scams",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-2994b6b4b0464e86c059:report-8d5b4f8fdedecb920348",
-      "group_ids": [
-        "report-2994b6b4b0464e86c059",
-        "report-8d5b4f8fdedecb920348"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-2994b6b4b0464e86c059",
-          "title": "Calgary not-for-profit group battles bank after alleged fraud | Watch News Videos Online - Global News",
-          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjY4UVhuQ29CZnJMZkFsVE9BM2FVM3B4Q3hyVUk2cVN2emFYTUExa2xmSW15aHh5ZjhyWGx5V1kxMjBRbkxTXzg0dVVzMDhISzNZRGNBOUhlZ2dVRExORlFFOXg2MWk1U3FRNVNUaTlBbnBJZ0dwZHpUSEtmUzYyRlZ1dFNpZVUxNldqeGxGZUYyY1h4SlltUlZBYkk5c0E?oc=5",
-          "publication_date": "2024-03-25T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-8d5b4f8fdedecb920348",
-          "title": "Calgary not-for-profit battles big bank after fraudsters make off with $50K - Global News",
-          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdE5vQm5BbDlTNmJGU0hrTDZUb1BzOC1mRlFTWlRPaDVDZ19vLVpQZmViUkkzWlFDLUZPaTdpSGgyOWVoeUwtTHE1NWNiVllNelRLTC0yQ0pEMkMyMVVMekhzZUt6cWcwS0JXSHg4eGdTY3hzUDJNOWNYYWIzTnBoU29zejhCVWVKZ2RhcQ?oc=5",
-          "publication_date": "2024-03-25T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
       "id": "candidate:report-590e9b97cadea18a0df4:report-e9d5fa97bf3d46fb8eb0",
       "group_ids": [
         "report-590e9b97cadea18a0df4",
@@ -2659,140 +2806,67 @@
       ]
     },
     {
-      "id": "candidate:report-10f78dea8e7c2be5a809:report-874800d24795df1691c0",
+      "id": "candidate:report-012e316a6ff49c3db905:report-0b930f8c8dde9a614bb0",
       "group_ids": [
-        "report-10f78dea8e7c2be5a809",
-        "report-874800d24795df1691c0"
+        "report-012e316a6ff49c3db905",
+        "report-0b930f8c8dde9a614bb0"
       ],
       "headlines": [
         {
-          "group_id": "report-10f78dea8e7c2be5a809",
-          "title": "RBC and CIBC allow 89-year-old to drain life savings, lose $1.7M to scammers - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13VFFVNG9IUi1GRVZHMmhzRkNqQ1JnM0g3Vl8tVVViQXdPcGx4SzBRbFBmZzlrVGJLNkV1SWg5QW01SHZ0YklqLWhPVS1QbVR6ZFNJSUFiTUFpZFFPVU9oSERYdmRsTlVCMVlzQUtTTGszclUtbFZrbmRvSQ?oc=5",
-          "publication_date": "2025-10-27T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-874800d24795df1691c0",
-          "title": "CIBC, RBC failed to stop $1.7M fraud on B.C. senior - Yahoo! Finance Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sQVM2ZUkwX1JJc29hN18wYmZlbVloc0pDclpjRE9EWGFfb1pjTWh6QUxBRkV4N3ZoVmdiMC1sdFViRDlWUzJWSmNTeHpYbVRBNW1OWFZFdkdHcGtqVFV0aGRaOG1TeUNZWHpzbnVtNmtjaHFteWVBU2VjRQ?oc=5",
-          "publication_date": "2025-11-05T08:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "Same organization explicitly named: CIBC, RBC",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-12a72c90b6edd3cad931:report-71e509f0e6d46320698c",
-      "group_ids": [
-        "report-12a72c90b6edd3cad931",
-        "report-71e509f0e6d46320698c"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-12a72c90b6edd3cad931",
-          "title": "Vancouver police officer accused of defrauding $3M from 19 victims | RCI - Radio-Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2RDNWFaTnZPMXNhaDZRcnpPdFJkUkxfWEF6MHE5Vk9MV1ppcm9JXy1IQ2xySlBmSU9CazVucm5tbEk3SG5NbGg2cGpEcFVnQTA3WnpvaDNhS0xScTMtUlRUYWdoZ0RBV3lKZVlISXpWZDZkUmZuNEdsa2dvNFB2UU50X3VNZFdpVXllcW1DQWQyN3JLdko2WnBEZThvSHF1QmtUWVVUcEIweVZRNWZkNWIzVQ?oc=5",
-          "publication_date": "2026-09-07T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-71e509f0e6d46320698c",
-          "title": "Vancouver police officer accused of defrauding 19 victims of $3M - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWhFQUlxbFFVbkJjQXdXZFRrSjZqRTNnVXdIdWxtb3JzR0pjQ0tVQ01JemVkZDZPUXRldzlzajRrWFk4b2RuZHJ0dlpKTUJwMFFWNVk3am9xZmJkeEVBRkdmLWxhREt3eWJGM2Fac1h0aUVKX2pfaHNGNFhBYXlFejRyc25BRXlZbkFRMGRUQzE3djNGWmtIZGtrQmRKZXc?oc=5",
-          "publication_date": "2026-09-04T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-296d8756247e2e8a716e:report-ae0d44dafb6f35e61d05",
-      "group_ids": [
-        "report-296d8756247e2e8a716e",
-        "report-ae0d44dafb6f35e61d05"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-296d8756247e2e8a716e",
-          "title": "Toronto man loses $80,000 to romance scam as advocates call for more fraud protection - CTV News",
-          "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGNPMXZRb0VQQkxuRHFMSmZtWVFiZTZrTndPUmpza2lyM0YxdTQzXzFlQmFHRXpHNWw4bjljN1VtZG1oRXlSOEhsRHNVNjJYSWNIQ05zLWZUY1gtVVlxaUFVcVJrbWd4YWxSaU9iRFJRcXpZSmI2NVBzemtlQ1o4SFZUaGI5ei1aTi01T0N3dVg4S0IzMWlvUjdyMnliMlVzcWlkZjN3Nm1FSXVHX2VNUm0zWEc5ZnBIWXBuY3hNall1R0V0YUJxVGpJVzJoQ3BCaklpNw?oc=5",
-          "publication_date": "2025-10-10T07:00:00+00:00",
+          "group_id": "report-012e316a6ff49c3db905",
+          "title": "Vancouver cop who runs Surrey foundation for kids denies all fraud & theft ‘allegations’ - Abbotsford News",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUNIeUowR2RMRlBCOE1iZ0VySmxVam1rbVVzUGhPaER6ZDlGSklQNThScTZreHlPZDZkcVNWZnR3N2NCaGpiS2lUbTJrQWVVV3RKcG5BZmphM0VmWVZvb0gtVDJ0ang0U0pqa2I1eXhPVUFBaENsTlNyUzNwMmpWYlNFLUVEQVB6T21uQUNJeDBZUDZoYlQ5aEhSVVpBem02RUNhRHFXV0NBOXZueDVRX1oxTklBLUE?oc=5",
+          "publication_date": "2026-09-08T07:00:00+00:00",
           "source_count": 2
         },
         {
-          "group_id": "report-ae0d44dafb6f35e61d05",
-          "title": "Toronto man charged after allegedly defrauding victims of more than $600,000 in romance scam - CTV News",
-          "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc0lLbFMzVlQwSnZ5NXRod2dFV0ZaWlYxLW1MVlBsM2YxS1Nmd3lIYXhHMzFncGhQczRUU1dmMDJiMk1OTzFLT3VDVXlPM1dKZ3pzczRFXzRrM0NfUFFkWGpmeWF3T2xXNk5Hb3lVTEI0c1VGcldjM1k5WWVkRGJPN05La2ZiYk45ekF3dWs5cnJKX0wtZGVpUjF5UllSVHBDOHE1anpsclJhVlZIeThmRXJPZDlSdTh0ejV1R2piVnVIVDdPbE5kaDhpMlhMZHplanc?oc=5",
-          "publication_date": "2025-05-02T07:00:00+00:00",
+          "group_id": "report-0b930f8c8dde9a614bb0",
+          "title": "Fraud, theft charges for Vancouver cop who runs Surrey foundation for kids - Surrey Now-Leader",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRGVaVGZPLWdUS0RjVVVXOVN3V2F3a0FWSGROaVROb0FtWkJsdER0M0p5blZTOERSSTZMbUF3dXNUdHhPWXdGRkNuZGtiQk05bzdVSmQzVzJBc1c1Q3o5WE1XbVhmUHUwcEFnTmZHWXBpTFJlbW15MVFxaWRCS3pON3NQeHpiNDY4TktFbXYyZTFJOHZuT3BpcU1xM0QtbktodnFRUzJGYk11LXhyQ2FlQlBqSQ?oc=5",
+          "publication_date": "2026-09-03T07:00:00+00:00",
           "source_count": 1
         }
       ],
       "reasons": [
-        "6 shared descriptive headline terms",
+        "8 shared descriptive headline terms",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-558204c34b26b4af16b7:report-90796be9b2dc244e6dd0",
+      "group_ids": [
+        "report-558204c34b26b4af16b7",
+        "report-90796be9b2dc244e6dd0"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-558204c34b26b4af16b7",
+          "title": "Man faces new charges in $1M romance fraud investigation after more victims step forward: Durham police - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWl9LSmZuZXg1MkNiOTAyeTVYdGlPcHZlRHEyaHZHTVJ4Z1JObDJONXliaFFQUV9LNTZyQmd0ZjVnTTlEUm8zS3oweEY2VUVadmJ2dlBPZzk4UGtia2JJaVphZlh4SEVWc09NakhaeTI4LW9raHF5ekVwQllya0JPSC1UTVVJYTV3M3kwakt0ZW04aVRsRGRrNDFhVHNLZW5TUEJ3M0hR?oc=5",
+          "publication_date": "2026-10-19T18:35:36+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-90796be9b2dc244e6dd0",
+          "title": "Alleged Ontario romance fraud suspect faces new charges after more victims come forward - CityNews Toronto",
+          "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHpoTjNEb1kwM1NvU2xmVVI0WXFZcmxoZ2V2akZrdlhXVE5zWHA1YUZoMkxYZEpta1Z2VHJNcjlMczc1emJMbzMtdldsX25hNnJGbEZ4aDczczdKTnpjMW93Sm5YUWQ0RXc4SnB1eTBUUTF4bEVrbkkyU1RGWkJVYlQ2cmVrc3ZpU0E?oc=5",
+          "publication_date": "2026-10-19T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "7 shared descriptive headline terms",
         "Overlapping scam method: Romance & relationship scams",
-        "Same source-mentioned place"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-7b438c0073ecf4a0c186:report-e7207bd817bac03fdddb",
-      "group_ids": [
-        "report-7b438c0073ecf4a0c186",
-        "report-e7207bd817bac03fdddb"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-7b438c0073ecf4a0c186",
-          "title": "Health-care aide charged with defrauding 2 seniors of $500K - CTV News",
-          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSXhhUEFZMXhMWXVkM0RKdjFPek9Kbk9JRUxCWXBIaDBEMGhIUjREdzN5WmpvY0QycVBjZWl0YVNvaHRNVHZwZ205TnNBTXM3VFJFV2xPYjEyZlNiSWtKUnRCYlhQYkI5TlB1MFU1WjJ6cXJ3clhxLVdMa1dQYUpwZlloR2c0cnJpRTVBVXFXbXRZNlRTOWp3dXU2LUpNQlVZ?oc=5",
-          "publication_date": "2020-07-22T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-e7207bd817bac03fdddb",
-          "title": "Edmonton health-care aide charged with defrauding seniors of $560,000 - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRy03QTVMOFI3aTdqM2stdUVJcEtsaXNyVnFWZDdrSDZ6QlRWNnFCMmNVckctUUpaTTMwVVlzTjFxUmkxYXJsYmh0Ump2NFBRU1lMbmZsM0lKRzJtM0ZLNC1lSFZuOVdwakNCNWpSX19FSG5TNWliOGpIbEo0eTUxN0Fsamp6OV94V0tESk8yRHNJNGs?oc=5",
-          "publication_date": "2020-07-22T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Overlapping scam method: Seniors & vulnerable victims",
         "Published within ten days"
       ],
       "priority": 8,
@@ -2806,30 +2880,30 @@
       ]
     },
     {
-      "id": "candidate:report-54cefdad2833c3b9e047:report-a4f7061387c5f10a7f90",
+      "id": "candidate:report-662b00510eb22181415b:report-e5a09f3dfb9aacf93c96",
       "group_ids": [
-        "report-54cefdad2833c3b9e047",
-        "report-a4f7061387c5f10a7f90"
+        "report-662b00510eb22181415b",
+        "report-e5a09f3dfb9aacf93c96"
       ],
       "headlines": [
         {
-          "group_id": "report-54cefdad2833c3b9e047",
-          "title": "Government to pay $8.7M to Canadians affected by CRA data breach. Here’s how to check if you qualify - Yahoo News Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veHI4WFU5U294V0RfcTNzSjh5WWR5SU81RTRhU2hsaGhCVllhdDN2amFpN0pKeWR0dFR5WVIwNmt2ajZUdWstSUJCQ1R4QkVFdGdOcGV1Q0t0cnN5ZmYzUnFCRU1qU3h5eHJJQzA4NGdSUFBZRk9weFNR?oc=5",
-          "publication_date": "2026-05-08T07:00:00+00:00",
+          "group_id": "report-662b00510eb22181415b",
+          "title": "Two arrested in alleged $1M university admission, immigration, loan and investment fraud - Yahoo News Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNnJVcWNNMllNU185Q3g2VHIyMzJYWE14dGEzNk1yRXhSMVlPU1dWQnNXRlBJTTNPY21hWC1YUzcwbmZxZDFEMVBqME5ad2VaWVNiMlJhSW9fX21uYXRRM0JqU1lhM1RwNmxOeDNpY0xHR3F3MG5EaU1MSDVuN1VzeA?oc=5",
+          "publication_date": "2026-10-05T07:00:00+00:00",
           "source_count": 1
         },
         {
-          "group_id": "report-a4f7061387c5f10a7f90",
-          "title": "Canadian government to pay $8.7M to settle data breach class-action involving CRA accounts - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3FkcXlDOFJmRmxkVURpWTZzeVh0VERxY2RKZjdlQ2JfYkh6Q19VQkpqQWNMZWoycno1MXRWZ3hRaVl6cGNRUmppTzJZLU9PQ0t0Qjl3ZVNTR1I5akRQc2hhaWFXd3JXQmwzbnN0QzZfdGZHVE1ub3JUOVRZd05FaDNIc0FoUmxpdWNPcXNONk1Hcy1EYkJ3?oc=5",
-          "publication_date": "2026-05-07T07:00:00+00:00",
+          "group_id": "report-e5a09f3dfb9aacf93c96",
+          "title": "Two arrested in alleged $1M university admission, immigration, loan and investment fraud - Calgary Herald",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVEtrcHJuNXJJMzNrREJMU3FOck1CSHhMeEo2TXJvOThZdTdySFppX2hmLWNES2ZPZTVCNENRNVpCUURQaUREdUY4dV80WkRXYXl4bm1xY3VuRWFDMnN5Y3cwcllmT1lEQmFfVkdmamozS3NRWmQxdlBGWGpQMDFONENWSjNGd1Nfb2labktmRTh0OFRRUVd1YkVIaEZNR0U4YVBEMm9RNFFnWWxiQ0hlV0Fjaw?oc=5",
+          "publication_date": "2026-10-05T07:00:00+00:00",
           "source_count": 1
         }
       ],
       "reasons": [
-        "5 shared descriptive headline terms",
-        "Overlapping scam method: Digital fraud & cybercrime",
+        "7 shared descriptive headline terms",
+        "Overlapping scam method: Investment & crypto scams",
         "Published within ten days"
       ],
       "priority": 8,
@@ -2843,84 +2917,10 @@
       ]
     },
     {
-      "id": "candidate:report-4adea1caf3c962c51fab:report-682b8c86ff3bbffab2e2",
-      "group_ids": [
-        "report-4adea1caf3c962c51fab",
-        "report-682b8c86ff3bbffab2e2"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-4adea1caf3c962c51fab",
-          "title": "Two suspects arrested in fraud probe involving more than 13,000 gift cards: police - Toronto Star",
-          "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNnpVbEkyOTdXUnkxQjlxMU1PcElXdHNaYXg5YjVlVUdHaGJjU1ZsTjh1NHhCQTJ5YzlWbi1YNU1hQVliNVI2T0F4V3M3cUpwZ3gybXdSanFvQjBqZ2hubEtZZ2RoUlRYR3ZtVWZGWGxCN1BUYmEwUTFmT0VrX3Rfc1ZOSERQb3FNYTJhRl9WMXYwNEM2WXRibmIyb0l3TENnaFZpRTBRTUpKLVI4eE9tenhidWxzQkdCaWwxZUJsOU45SnhkTTNXYXY1MkE4a2lLMHhMbzI5aTN2cUZnQUxIYUlPbkhZOWNqZlk0dnp0azJZMmttYkRaTlNyZ20?oc=5",
-          "publication_date": "2026-12-23T19:18:05+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-682b8c86ff3bbffab2e2",
-          "title": "Toronto-area police charge two in alleged dental benefits fraud involving more than $160,000 in claims - Oral Health Group",
-          "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPX29nYkF4SEFRVkZIeXMtZHZqaVU5N3pTYnpEcUNNTkNaME1ENER4SzlfaUl4dVFVRjByeGg5ZGRJZERsQmJTdlNyVFpVcFlQRVhjVEdLNHFmRi1qUk5QNUFvUnlaWkZlZjF2alpuZENwZk9nSjZDeTNBbTlQX21vekZTOE4yQk1zZUNPandvbjJTTHRpTWg5VGdTS3VSZzlMcnBRanowWVV3S0VrRkhVR0VMS09tVjNRanJfY3JOcTBCU2EwN0VkaDdvMm54a29idDJETFZ6MGNZR2dydkhFYzNTVkN2SS1HUmNLT0FVcWRSeWhjcC1aUkIwOVBMU0RWLTBTUA?oc=5",
-          "publication_date": "2026-12-16T15:06:27+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-4adea1caf3c962c51fab:report-9f4c7887ad067fe8ab91",
-      "group_ids": [
-        "report-4adea1caf3c962c51fab",
-        "report-9f4c7887ad067fe8ab91"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-4adea1caf3c962c51fab",
-          "title": "Two suspects arrested in fraud probe involving more than 13,000 gift cards: police - Toronto Star",
-          "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNnpVbEkyOTdXUnkxQjlxMU1PcElXdHNaYXg5YjVlVUdHaGJjU1ZsTjh1NHhCQTJ5YzlWbi1YNU1hQVliNVI2T0F4V3M3cUpwZ3gybXdSanFvQjBqZ2hubEtZZ2RoUlRYR3ZtVWZGWGxCN1BUYmEwUTFmT0VrX3Rfc1ZOSERQb3FNYTJhRl9WMXYwNEM2WXRibmIyb0l3TENnaFZpRTBRTUpKLVI4eE9tenhidWxzQkdCaWwxZUJsOU45SnhkTTNXYXY1MkE4a2lLMHhMbzI5aTN2cUZnQUxIYUlPbkhZOWNqZlk0dnp0azJZMmttYkRaTlNyZ20?oc=5",
-          "publication_date": "2026-12-23T19:18:05+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-9f4c7887ad067fe8ab91",
-          "title": "Markham men charged in retail fraud probe involving 14,000 fraudulent gift cards worth $1.35M - CityNews Toronto",
-          "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNamlPdDQ1ZTNoMjhGUWIwM1RBSU5EcGZSWG04a0l4MVZ2czZ0YjNsemd3V1BUTVZVZnZsQ0xtSUtkTHBIc2RtVldBOXR2MVBWaVdpemRwNjlHV3ZoY29nSGhFZVh5VEVBOUJETFRreEhEcDBuOV9XOFphM05EeDBWMzVqblVWZ09Vb2wzdGxVNGRxTjdkMHVHS3BFelJfZmptME5WclQ0RHh4ejQ3a0stVWZOZEdCaEdMaFRHaUwzNEtJLXkxWnFmRENkZw?oc=5",
-          "publication_date": "2026-12-23T17:16:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-08e38c6fd8fe945dc640:report-165fcd0c3da973273020",
+      "id": "candidate:report-08e38c6fd8fe945dc640:report-926a0229731fa3a339bf",
       "group_ids": [
         "report-08e38c6fd8fe945dc640",
-        "report-165fcd0c3da973273020"
+        "report-926a0229731fa3a339bf"
       ],
       "headlines": [
         {
@@ -2931,15 +2931,15 @@
           "source_count": 1
         },
         {
-          "group_id": "report-165fcd0c3da973273020",
-          "title": "2 Mississauga residents charged in southern Ontario gift card scam - CP24",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZC1FUVYxbDdLV0FTa0pwb0p2SEplTnFpdU4xYVVvdWxCUzJld05pSHlpN09TV25LV19mZ3pYWVJDekdRQ09yVkpFZDVGZWlqQ0hNSU9MOHFDeDY5VmZjU2VDaC1QSGNmcUtIOFItWjl3dFNXR1dCZnJwX1RFQnJVUThFVnlQcUpfZkVjUnBTaEhYdTNrcmk1QmJ1aDZzWnBSaWpqZ3dBQQ?oc=5",
+          "group_id": "report-926a0229731fa3a339bf",
+          "title": "Two Mississauga men charged in $1 million Ontario gift card fraud scheme - RED FM Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWFBlNVRFT3lfbmtTb3N5YTdkTUZZeFQ0WGNXRktRREk4dHlPVlZSR0xsb1o4TGwxaUdiU1RBd1U1bzRuT0d0X2w2M0xpSVl2b0Y3N1BMUldMQlBSbGFLckZOLTFFYTFZTFVwbmpsRHRmcWRpN21sWW0xS3NTMTEtdjB6LWdCNFcxRkdkUVFtbENVNDFkVzY5M2tpOXZobVB3MnFjRVBBV0VxQWdyV182cWc5YkpDckU?oc=5",
           "publication_date": "2026-05-21T07:00:00+00:00",
           "source_count": 1
         }
       ],
       "reasons": [
-        "5 shared descriptive headline terms",
+        "7 shared descriptive headline terms",
         "Same source-mentioned place",
         "Published within ten days"
       ],
@@ -2991,117 +2991,6 @@
       ]
     },
     {
-      "id": "candidate:report-165fcd0c3da973273020:report-bcf2283af4d5bc54471f",
-      "group_ids": [
-        "report-165fcd0c3da973273020",
-        "report-bcf2283af4d5bc54471f"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-165fcd0c3da973273020",
-          "title": "2 Mississauga residents charged in southern Ontario gift card scam - CP24",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZC1FUVYxbDdLV0FTa0pwb0p2SEplTnFpdU4xYVVvdWxCUzJld05pSHlpN09TV25LV19mZ3pYWVJDekdRQ09yVkpFZDVGZWlqQ0hNSU9MOHFDeDY5VmZjU2VDaC1QSGNmcUtIOFItWjl3dFNXR1dCZnJwX1RFQnJVUThFVnlQcUpfZkVjUnBTaEhYdTNrcmk1QmJ1aDZzWnBSaWpqZ3dBQQ?oc=5",
-          "publication_date": "2026-05-21T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-bcf2283af4d5bc54471f",
-          "title": "2 Mississauga residents charged in southern Ontario gift card scam - CTV News",
-          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQk9XOUFwUTU0Mi1EeF9nYjRoUEdaYkhYUldhVFU4RlVEWHgtODVlUVE4Z1RQZG95RXFqY0c1VmI0clUwbzhsc3NYOGR5RmVqLVBKdE10NzBoUGxBcW5qV1EwR2xFbjRKSWJMOTRlem9nVkI1VS1mT0xrUXQtN1Vyb0VYMUZVOFhlU0toVnJYZGl3d0s3ZW44eDdfWkg5QQ?oc=5",
-          "publication_date": "2026-05-21T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "7 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-08e38c6fd8fe945dc640:report-926a0229731fa3a339bf",
-      "group_ids": [
-        "report-08e38c6fd8fe945dc640",
-        "report-926a0229731fa3a339bf"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-08e38c6fd8fe945dc640",
-          "title": "Mississauga men charged in $1M Ontario gift‑card fraud scheme - CityNews Toronto",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDMybEZaZjh5Ry1fVEVZMHNYMXdiSUdySzBrQ1Byck1fVm5sd0t6Slg3c1VnY3JDY3gycVcwUWJvcUN6cmFfSTFIbWVLODFyMER1cHBQYWdoX2JtRFBDVDIyZU5rX294d1NMYVdvdXpiYkZkUDYtZkU2SnA2TUc0MU5TcU5OX1pjemszV2ZpZ0hmSXUxSnE4M2Nn?oc=5",
-          "publication_date": "2026-05-21T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-926a0229731fa3a339bf",
-          "title": "Two Mississauga men charged in $1 million Ontario gift card fraud scheme - RED FM Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWFBlNVRFT3lfbmtTb3N5YTdkTUZZeFQ0WGNXRktRREk4dHlPVlZSR0xsb1o4TGwxaUdiU1RBd1U1bzRuT0d0X2w2M0xpSVl2b0Y3N1BMUldMQlBSbGFLckZOLTFFYTFZTFVwbmpsRHRmcWRpN21sWW0xS3NTMTEtdjB6LWdCNFcxRkdkUVFtbENVNDFkVzY5M2tpOXZobVB3MnFjRVBBV0VxQWdyV182cWc5YkpDckU?oc=5",
-          "publication_date": "2026-05-21T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "7 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-08e38c6fd8fe945dc640:report-bcf2283af4d5bc54471f",
-      "group_ids": [
-        "report-08e38c6fd8fe945dc640",
-        "report-bcf2283af4d5bc54471f"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-08e38c6fd8fe945dc640",
-          "title": "Mississauga men charged in $1M Ontario gift‑card fraud scheme - CityNews Toronto",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDMybEZaZjh5Ry1fVEVZMHNYMXdiSUdySzBrQ1Byck1fVm5sd0t6Slg3c1VnY3JDY3gycVcwUWJvcUN6cmFfSTFIbWVLODFyMER1cHBQYWdoX2JtRFBDVDIyZU5rX294d1NMYVdvdXpiYkZkUDYtZkU2SnA2TUc0MU5TcU5OX1pjemszV2ZpZ0hmSXUxSnE4M2Nn?oc=5",
-          "publication_date": "2026-05-21T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-bcf2283af4d5bc54471f",
-          "title": "2 Mississauga residents charged in southern Ontario gift card scam - CTV News",
-          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQk9XOUFwUTU0Mi1EeF9nYjRoUEdaYkhYUldhVFU4RlVEWHgtODVlUVE4Z1RQZG95RXFqY0c1VmI0clUwbzhsc3NYOGR5RmVqLVBKdE10NzBoUGxBcW5qV1EwR2xFbjRKSWJMOTRlem9nVkI1VS1mT0xrUXQtN1Vyb0VYMUZVOFhlU0toVnJYZGl3d0s3ZW44eDdfWkg5QQ?oc=5",
-          "publication_date": "2026-05-21T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
       "id": "candidate:report-926a0229731fa3a339bf:report-bcf2283af4d5bc54471f",
       "group_ids": [
         "report-926a0229731fa3a339bf",
@@ -3120,80 +3009,6 @@
           "title": "2 Mississauga residents charged in southern Ontario gift card scam - CTV News",
           "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQk9XOUFwUTU0Mi1EeF9nYjRoUEdaYkhYUldhVFU4RlVEWHgtODVlUVE4Z1RQZG95RXFqY0c1VmI0clUwbzhsc3NYOGR5RmVqLVBKdE10NzBoUGxBcW5qV1EwR2xFbjRKSWJMOTRlem9nVkI1VS1mT0xrUXQtN1Vyb0VYMUZVOFhlU0toVnJYZGl3d0s3ZW44eDdfWkg5QQ?oc=5",
           "publication_date": "2026-05-21T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-076feb7a148e5d6ecffd:report-723af776d0a30e95a947",
-      "group_ids": [
-        "report-076feb7a148e5d6ecffd",
-        "report-723af776d0a30e95a947"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-076feb7a148e5d6ecffd",
-          "title": "2 men charged with fraud in probe of $300M Toronto hospital redevelopment contracts - Global News",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SVk5kR3BoU3RRdUFnTGhNVzY4RS1UR01pWV9Pd1VnLWVJNHd0NHZSUW9LY1d2YTFnU2RXcG1YWmpfUDFiREdPMFM3ZllEbmJDbmdvYk1BWW9BdWRPSUw1UWEzTEdKZXFFQnc?oc=5",
-          "publication_date": "2023-03-09T08:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-723af776d0a30e95a947",
-          "title": "2 men charged with fraud after probe into $300M St. Michael's Hospital redevelopment - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcGcyTFVHWE83TWswOFFWTnNHRlgxRnRqc1ROQVhOQVM2bFoySmdzWVd4eWtPNVJMUFVKZzJBeTJURkgyQk1lYUFKazlNUl90bFFZYUEwa2dUc1lLTm1LSG5IUDRuemJRR25xc01VYUQ0eTd5cnJwd2loV1BNVXZLTnVQOEU5VGJEQ0FSMzRvYUNUaFhLcXpZZTcwVTkxbUJI?oc=5",
-          "publication_date": "2023-03-09T08:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Overlapping scam method: Fraud investigations & enforcement",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-076feb7a148e5d6ecffd:report-8dde1d807a6a822c9894",
-      "group_ids": [
-        "report-076feb7a148e5d6ecffd",
-        "report-8dde1d807a6a822c9894"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-076feb7a148e5d6ecffd",
-          "title": "2 men charged with fraud in probe of $300M Toronto hospital redevelopment contracts - Global News",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SVk5kR3BoU3RRdUFnTGhNVzY4RS1UR01pWV9Pd1VnLWVJNHd0NHZSUW9LY1d2YTFnU2RXcG1YWmpfUDFiREdPMFM3ZllEbmJDbmdvYk1BWW9BdWRPSUw1UWEzTEdKZXFFQnc?oc=5",
-          "publication_date": "2023-03-09T08:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-8dde1d807a6a822c9894",
-          "title": "2 men charged after $300M project at St. Mike's hospital - CityNews Toronto",
-          "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBydjdTSUdKMVlkS1ZQUVhzQmRLMGtwSGJFSWFtaVFEb2IzZTlGcmZ1ODJiR3FqUkxDcUk4WFRmYWU5dnNnaGw3aUZrd1FGZEJKY0g0aTJjbEtrOVNkUVFLX0NXQW5NQk1pMFYtZ1lvODdKODZEWWp0bmladmgyWDJnY3hXWUFjT0t6cV9oRQ?oc=5",
-          "publication_date": "2023-03-09T08:00:00+00:00",
           "source_count": 1
         }
       ],
@@ -3324,31 +3139,327 @@
       ]
     },
     {
-      "id": "candidate:report-579330b1bbf149b6ed36:report-6bf038f57606a30ef570",
+      "id": "candidate:report-08e38c6fd8fe945dc640:report-165fcd0c3da973273020",
       "group_ids": [
-        "report-579330b1bbf149b6ed36",
-        "report-6bf038f57606a30ef570"
+        "report-08e38c6fd8fe945dc640",
+        "report-165fcd0c3da973273020"
       ],
       "headlines": [
         {
-          "group_id": "report-579330b1bbf149b6ed36",
-          "title": "Markham man accused by Toronto police of duping victims out of cash through investment scheme - YorkRegion.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObHdzOEViWXJyREhxV3A4R1NNVUlkeHlPU3M0OGN0eS1iSG8wVlVpNEgtV0pRUzdQMkthSkxVbHVSMGZpTVhKXzN2SU1GcmItRHY0a2oxdnlUOW1yR3o5c1l0Q2M0SGloaDBWTjBRR3NpOTBLYTVObDM5UDhsemhDNFc5MnUwN05taU8wcjE5ajQwNGUtN0lpeDRGTG5IQXhfNjBKb1kybU1fZGFzenNvczFFRWpncHZtUzlVV2J1VDE?oc=5",
-          "publication_date": "2026-03-17T07:00:00+00:00",
+          "group_id": "report-08e38c6fd8fe945dc640",
+          "title": "Mississauga men charged in $1M Ontario gift‑card fraud scheme - CityNews Toronto",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDMybEZaZjh5Ry1fVEVZMHNYMXdiSUdySzBrQ1Byck1fVm5sd0t6Slg3c1VnY3JDY3gycVcwUWJvcUN6cmFfSTFIbWVLODFyMER1cHBQYWdoX2JtRFBDVDIyZU5rX294d1NMYVdvdXpiYkZkUDYtZkU2SnA2TUc0MU5TcU5OX1pjemszV2ZpZ0hmSXUxSnE4M2Nn?oc=5",
+          "publication_date": "2026-05-21T07:00:00+00:00",
           "source_count": 1
         },
         {
-          "group_id": "report-6bf038f57606a30ef570",
-          "title": "Toronto police accuse Markham woman, 41, of involvement in investment scam that swindled victims out of $3.5M - YorkRegion.com",
-          "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR1hLZ1N1WlhleUhXTmVXVjlKVjRGdTE1VGlKdzBhTW1kNTdRNVpjdVA0b21kc1pRU3pNNTJXcnVBVXlmUzFCOXZ0c3A3czljaUhtdVhxaFZ0MzRBWjI3UzUwTEpVdy1jc3NwZFRicWJrOXczNXlFWWJSRUZnZ2JMTmpCeUNlU2tQVEo3aG5SYVFoWDZmLW80bmplNnNHbjZFQ1djQkNpZkFUWVNtam9XSFNYbFFXVmNNdmZ6bTNZbFoyTUhEQUxDZnhYYVFVWjVqQlEzS2FWY2RKSEJZZVE?oc=5",
-          "publication_date": "2026-09-01T07:00:00+00:00",
+          "group_id": "report-165fcd0c3da973273020",
+          "title": "2 Mississauga residents charged in southern Ontario gift card scam - CP24",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZC1FUVYxbDdLV0FTa0pwb0p2SEplTnFpdU4xYVVvdWxCUzJld05pSHlpN09TV25LV19mZ3pYWVJDekdRQ09yVkpFZDVGZWlqQ0hNSU9MOHFDeDY5VmZjU2VDaC1QSGNmcUtIOFItWjl3dFNXR1dCZnJwX1RFQnJVUThFVnlQcUpfZkVjUnBTaEhYdTNrcmk1QmJ1aDZzWnBSaWpqZ3dBQQ?oc=5",
+          "publication_date": "2026-05-21T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-165fcd0c3da973273020:report-bcf2283af4d5bc54471f",
+      "group_ids": [
+        "report-165fcd0c3da973273020",
+        "report-bcf2283af4d5bc54471f"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-165fcd0c3da973273020",
+          "title": "2 Mississauga residents charged in southern Ontario gift card scam - CP24",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZC1FUVYxbDdLV0FTa0pwb0p2SEplTnFpdU4xYVVvdWxCUzJld05pSHlpN09TV25LV19mZ3pYWVJDekdRQ09yVkpFZDVGZWlqQ0hNSU9MOHFDeDY5VmZjU2VDaC1QSGNmcUtIOFItWjl3dFNXR1dCZnJwX1RFQnJVUThFVnlQcUpfZkVjUnBTaEhYdTNrcmk1QmJ1aDZzWnBSaWpqZ3dBQQ?oc=5",
+          "publication_date": "2026-05-21T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-bcf2283af4d5bc54471f",
+          "title": "2 Mississauga residents charged in southern Ontario gift card scam - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQk9XOUFwUTU0Mi1EeF9nYjRoUEdaYkhYUldhVFU4RlVEWHgtODVlUVE4Z1RQZG95RXFqY0c1VmI0clUwbzhsc3NYOGR5RmVqLVBKdE10NzBoUGxBcW5qV1EwR2xFbjRKSWJMOTRlem9nVkI1VS1mT0xrUXQtN1Vyb0VYMUZVOFhlU0toVnJYZGl3d0s3ZW44eDdfWkg5QQ?oc=5",
+          "publication_date": "2026-05-21T07:00:00+00:00",
           "source_count": 1
         }
       ],
       "reasons": [
         "7 shared descriptive headline terms",
-        "Overlapping scam method: Investment & crypto scams",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-08e38c6fd8fe945dc640:report-bcf2283af4d5bc54471f",
+      "group_ids": [
+        "report-08e38c6fd8fe945dc640",
+        "report-bcf2283af4d5bc54471f"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-08e38c6fd8fe945dc640",
+          "title": "Mississauga men charged in $1M Ontario gift‑card fraud scheme - CityNews Toronto",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDMybEZaZjh5Ry1fVEVZMHNYMXdiSUdySzBrQ1Byck1fVm5sd0t6Slg3c1VnY3JDY3gycVcwUWJvcUN6cmFfSTFIbWVLODFyMER1cHBQYWdoX2JtRFBDVDIyZU5rX294d1NMYVdvdXpiYkZkUDYtZkU2SnA2TUc0MU5TcU5OX1pjemszV2ZpZ0hmSXUxSnE4M2Nn?oc=5",
+          "publication_date": "2026-05-21T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-bcf2283af4d5bc54471f",
+          "title": "2 Mississauga residents charged in southern Ontario gift card scam - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQk9XOUFwUTU0Mi1EeF9nYjRoUEdaYkhYUldhVFU4RlVEWHgtODVlUVE4Z1RQZG95RXFqY0c1VmI0clUwbzhsc3NYOGR5RmVqLVBKdE10NzBoUGxBcW5qV1EwR2xFbjRKSWJMOTRlem9nVkI1VS1mT0xrUXQtN1Vyb0VYMUZVOFhlU0toVnJYZGl3d0s3ZW44eDdfWkg5QQ?oc=5",
+          "publication_date": "2026-05-21T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-54cefdad2833c3b9e047:report-a4f7061387c5f10a7f90",
+      "group_ids": [
+        "report-54cefdad2833c3b9e047",
+        "report-a4f7061387c5f10a7f90"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-54cefdad2833c3b9e047",
+          "title": "Government to pay $8.7M to Canadians affected by CRA data breach. Here’s how to check if you qualify - Yahoo News Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veHI4WFU5U294V0RfcTNzSjh5WWR5SU81RTRhU2hsaGhCVllhdDN2amFpN0pKeWR0dFR5WVIwNmt2ajZUdWstSUJCQ1R4QkVFdGdOcGV1Q0t0cnN5ZmYzUnFCRU1qU3h5eHJJQzA4NGdSUFBZRk9weFNR?oc=5",
+          "publication_date": "2026-05-08T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-a4f7061387c5f10a7f90",
+          "title": "Canadian government to pay $8.7M to settle data breach class-action involving CRA accounts - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3FkcXlDOFJmRmxkVURpWTZzeVh0VERxY2RKZjdlQ2JfYkh6Q19VQkpqQWNMZWoycno1MXRWZ3hRaVl6cGNRUmppTzJZLU9PQ0t0Qjl3ZVNTR1I5akRQc2hhaWFXd3JXQmwzbnN0QzZfdGZHVE1ub3JUOVRZd05FaDNIc0FoUmxpdWNPcXNONk1Hcy1EYkJ3?oc=5",
+          "publication_date": "2026-05-07T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Overlapping scam method: Digital fraud & cybercrime",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-12a72c90b6edd3cad931:report-71e509f0e6d46320698c",
+      "group_ids": [
+        "report-12a72c90b6edd3cad931",
+        "report-71e509f0e6d46320698c"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-12a72c90b6edd3cad931",
+          "title": "Vancouver police officer accused of defrauding $3M from 19 victims | RCI - Radio-Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2RDNWFaTnZPMXNhaDZRcnpPdFJkUkxfWEF6MHE5Vk9MV1ppcm9JXy1IQ2xySlBmSU9CazVucm5tbEk3SG5NbGg2cGpEcFVnQTA3WnpvaDNhS0xScTMtUlRUYWdoZ0RBV3lKZVlISXpWZDZkUmZuNEdsa2dvNFB2UU50X3VNZFdpVXllcW1DQWQyN3JLdko2WnBEZThvSHF1QmtUWVVUcEIweVZRNWZkNWIzVQ?oc=5",
+          "publication_date": "2026-09-07T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-71e509f0e6d46320698c",
+          "title": "Vancouver police officer accused of defrauding 19 victims of $3M - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWhFQUlxbFFVbkJjQXdXZFRrSjZqRTNnVXdIdWxtb3JzR0pjQ0tVQ01JemVkZDZPUXRldzlzajRrWFk4b2RuZHJ0dlpKTUJwMFFWNVk3am9xZmJkeEVBRkdmLWxhREt3eWJGM2Fac1h0aUVKX2pfaHNGNFhBYXlFejRyc25BRXlZbkFRMGRUQzE3djNGWmtIZGtrQmRKZXc?oc=5",
+          "publication_date": "2026-09-04T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-296d8756247e2e8a716e:report-ae0d44dafb6f35e61d05",
+      "group_ids": [
+        "report-296d8756247e2e8a716e",
+        "report-ae0d44dafb6f35e61d05"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-296d8756247e2e8a716e",
+          "title": "Toronto man loses $80,000 to romance scam as advocates call for more fraud protection - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGNPMXZRb0VQQkxuRHFMSmZtWVFiZTZrTndPUmpza2lyM0YxdTQzXzFlQmFHRXpHNWw4bjljN1VtZG1oRXlSOEhsRHNVNjJYSWNIQ05zLWZUY1gtVVlxaUFVcVJrbWd4YWxSaU9iRFJRcXpZSmI2NVBzemtlQ1o4SFZUaGI5ei1aTi01T0N3dVg4S0IzMWlvUjdyMnliMlVzcWlkZjN3Nm1FSXVHX2VNUm0zWEc5ZnBIWXBuY3hNall1R0V0YUJxVGpJVzJoQ3BCaklpNw?oc=5",
+          "publication_date": "2025-10-10T07:00:00+00:00",
+          "source_count": 2
+        },
+        {
+          "group_id": "report-ae0d44dafb6f35e61d05",
+          "title": "Toronto man charged after allegedly defrauding victims of more than $600,000 in romance scam - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc0lLbFMzVlQwSnZ5NXRod2dFV0ZaWlYxLW1MVlBsM2YxS1Nmd3lIYXhHMzFncGhQczRUU1dmMDJiMk1OTzFLT3VDVXlPM1dKZ3pzczRFXzRrM0NfUFFkWGpmeWF3T2xXNk5Hb3lVTEI0c1VGcldjM1k5WWVkRGJPN05La2ZiYk45ekF3dWs5cnJKX0wtZGVpUjF5UllSVHBDOHE1anpsclJhVlZIeThmRXJPZDlSdTh0ejV1R2piVnVIVDdPbE5kaDhpMlhMZHplanc?oc=5",
+          "publication_date": "2025-05-02T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "6 shared descriptive headline terms",
+        "Overlapping scam method: Romance & relationship scams",
         "Same source-mentioned place"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-7b438c0073ecf4a0c186:report-e7207bd817bac03fdddb",
+      "group_ids": [
+        "report-7b438c0073ecf4a0c186",
+        "report-e7207bd817bac03fdddb"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-7b438c0073ecf4a0c186",
+          "title": "Health-care aide charged with defrauding 2 seniors of $500K - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSXhhUEFZMXhMWXVkM0RKdjFPek9Kbk9JRUxCWXBIaDBEMGhIUjREdzN5WmpvY0QycVBjZWl0YVNvaHRNVHZwZ205TnNBTXM3VFJFV2xPYjEyZlNiSWtKUnRCYlhQYkI5TlB1MFU1WjJ6cXJ3clhxLVdMa1dQYUpwZlloR2c0cnJpRTVBVXFXbXRZNlRTOWp3dXU2LUpNQlVZ?oc=5",
+          "publication_date": "2020-07-22T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-e7207bd817bac03fdddb",
+          "title": "Edmonton health-care aide charged with defrauding seniors of $560,000 - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRy03QTVMOFI3aTdqM2stdUVJcEtsaXNyVnFWZDdrSDZ6QlRWNnFCMmNVckctUUpaTTMwVVlzTjFxUmkxYXJsYmh0Ump2NFBRU1lMbmZsM0lKRzJtM0ZLNC1lSFZuOVdwakNCNWpSX19FSG5TNWliOGpIbEo0eTUxN0Fsamp6OV94V0tESk8yRHNJNGs?oc=5",
+          "publication_date": "2020-07-22T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "6 shared descriptive headline terms",
+        "Overlapping scam method: Seniors & vulnerable victims",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-076feb7a148e5d6ecffd:report-723af776d0a30e95a947",
+      "group_ids": [
+        "report-076feb7a148e5d6ecffd",
+        "report-723af776d0a30e95a947"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-076feb7a148e5d6ecffd",
+          "title": "2 men charged with fraud in probe of $300M Toronto hospital redevelopment contracts - Global News",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SVk5kR3BoU3RRdUFnTGhNVzY4RS1UR01pWV9Pd1VnLWVJNHd0NHZSUW9LY1d2YTFnU2RXcG1YWmpfUDFiREdPMFM3ZllEbmJDbmdvYk1BWW9BdWRPSUw1UWEzTEdKZXFFQnc?oc=5",
+          "publication_date": "2023-03-09T08:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-723af776d0a30e95a947",
+          "title": "2 men charged with fraud after probe into $300M St. Michael's Hospital redevelopment - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcGcyTFVHWE83TWswOFFWTnNHRlgxRnRqc1ROQVhOQVM2bFoySmdzWVd4eWtPNVJMUFVKZzJBeTJURkgyQk1lYUFKazlNUl90bFFZYUEwa2dUc1lLTm1LSG5IUDRuemJRR25xc01VYUQ0eTd5cnJwd2loV1BNVXZLTnVQOEU5VGJEQ0FSMzRvYUNUaFhLcXpZZTcwVTkxbUJI?oc=5",
+          "publication_date": "2023-03-09T08:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "6 shared descriptive headline terms",
+        "Overlapping scam method: Fraud investigations & enforcement",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-076feb7a148e5d6ecffd:report-8dde1d807a6a822c9894",
+      "group_ids": [
+        "report-076feb7a148e5d6ecffd",
+        "report-8dde1d807a6a822c9894"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-076feb7a148e5d6ecffd",
+          "title": "2 men charged with fraud in probe of $300M Toronto hospital redevelopment contracts - Global News",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SVk5kR3BoU3RRdUFnTGhNVzY4RS1UR01pWV9Pd1VnLWVJNHd0NHZSUW9LY1d2YTFnU2RXcG1YWmpfUDFiREdPMFM3ZllEbmJDbmdvYk1BWW9BdWRPSUw1UWEzTEdKZXFFQnc?oc=5",
+          "publication_date": "2023-03-09T08:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-8dde1d807a6a822c9894",
+          "title": "2 men charged after $300M project at St. Mike's hospital - CityNews Toronto",
+          "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBydjdTSUdKMVlkS1ZQUVhzQmRLMGtwSGJFSWFtaVFEb2IzZTlGcmZ1ODJiR3FqUkxDcUk4WFRmYWU5dnNnaGw3aUZrd1FGZEJKY0g0aTJjbEtrOVNkUVFLX0NXQW5NQk1pMFYtZ1lvODdKODZEWWp0bmladmgyWDJnY3hXWUFjT0t6cV9oRQ?oc=5",
+          "publication_date": "2023-03-09T08:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Same source-mentioned place",
+        "Published within ten days"
       ],
       "priority": 8,
       "status": "unverified_suggested_connection",
@@ -3453,117 +3564,6 @@
           "title": "3 charged after 2 Toronto residents defrauded of nearly $300K in renovation scam - CTV News",
           "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTXVxNFBtaHY0UzJSa0wxRE1aQWpVVXlLR2lUaFVFc05mSkU4dmRhU0FDNzdBQ3dGb3B5X1BUNl91Q0xfWnBSSHVCS295Z2pUNllrWjZNZ2o4b294M2psQlI4S0drVUZPXzJGRGlQWWVaSzJkd05aVnE3d0IzTmR4WmJhbm5oZnZnMlRqejBXZDRKc29KaEw4bm9pWHNZSlFlYmRMaHpra09RZEMyakdlT2huTVpVRkZWSlVN?oc=5",
           "publication_date": "2025-06-24T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-662b00510eb22181415b:report-e5a09f3dfb9aacf93c96",
-      "group_ids": [
-        "report-662b00510eb22181415b",
-        "report-e5a09f3dfb9aacf93c96"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-662b00510eb22181415b",
-          "title": "Two arrested in alleged $1M university admission, immigration, loan and investment fraud - Yahoo News Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNnJVcWNNMllNU185Q3g2VHIyMzJYWE14dGEzNk1yRXhSMVlPU1dWQnNXRlBJTTNPY21hWC1YUzcwbmZxZDFEMVBqME5ad2VaWVNiMlJhSW9fX21uYXRRM0JqU1lhM1RwNmxOeDNpY0xHR3F3MG5EaU1MSDVuN1VzeA?oc=5",
-          "publication_date": "2026-10-05T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-e5a09f3dfb9aacf93c96",
-          "title": "Two arrested in alleged $1M university admission, immigration, loan and investment fraud - Calgary Herald",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVEtrcHJuNXJJMzNrREJMU3FOck1CSHhMeEo2TXJvOThZdTdySFppX2hmLWNES2ZPZTVCNENRNVpCUURQaUREdUY4dV80WkRXYXl4bm1xY3VuRWFDMnN5Y3cwcllmT1lEQmFfVkdmamozS3NRWmQxdlBGWGpQMDFONENWSjNGd1Nfb2labktmRTh0OFRRUVd1YkVIaEZNR0U4YVBEMm9RNFFnWWxiQ0hlV0Fjaw?oc=5",
-          "publication_date": "2026-10-05T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "7 shared descriptive headline terms",
-        "Overlapping scam method: Investment & crypto scams",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-2f3c2282114c57d5e495:report-7da9fa3cc0d0d0169e1a",
-      "group_ids": [
-        "report-2f3c2282114c57d5e495",
-        "report-7da9fa3cc0d0d0169e1a"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-2f3c2282114c57d5e495",
-          "title": "Vancouver police officer arrested, charged with theft, fraud and breach of trust - Vancouver Sun",
-          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmZFY2FtNzFnYXJDNHpDMnBIaTdzaVpUUGJ6NWxBVzhJOXFYOHN1S094eHpQS3M2YUhnRzB1bGxQTzd6cWphb3IyYUVIdU8tcjRFb0k5ZkY2LUhfZWVWaDNraThGSnJWU21jVVhmTUJzV2xLUFR4a0VZT3cybEZ4RmFfTkdMd1lITXFfczlGeVF0ZHRWeDFCX1hhbjBqMmtjQ2xDMFN5bXNTOHVrMmE5dkJ1MnVRUzN6Wklz?oc=5",
-          "publication_date": "2026-09-03T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-7da9fa3cc0d0d0169e1a",
-          "title": "Vancouver police officer charged with fraud, theft and breach of trust - Toronto Star",
-          "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0lJVG82aTRUNUtfRGNWNjNVM19rc3lDSzZqVzZwMWxoR3ZVQms3UDJnRjZvbTZsbUh4a0EyWHdjVkZQdnhObW90eHlNcURkZnRkbm8zc2dBRDc1MDk3Qnhjc29VZWlZek1YMmpMY0RIcWkzakNjeGNfWTBXb0tkMHh6VkFQSGZpdmY2VHIwRWdpaHlRUHU0Mm0waXRiZUdWVU5rdVhUNXhJNFVIS3ZZcm1iMmlGNURNRmMxUFpSVTQyTVBJb3U5dURzZ1RxSXFuanJNUk02UURQZW5fVmlYR0h2T0Fza0pySXIw?oc=5",
-          "publication_date": "2026-09-03T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-7da9fa3cc0d0d0169e1a:report-cb0769fe6ed3b1efad02",
-      "group_ids": [
-        "report-7da9fa3cc0d0d0169e1a",
-        "report-cb0769fe6ed3b1efad02"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-7da9fa3cc0d0d0169e1a",
-          "title": "Vancouver police officer charged with fraud, theft and breach of trust - Toronto Star",
-          "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0lJVG82aTRUNUtfRGNWNjNVM19rc3lDSzZqVzZwMWxoR3ZVQms3UDJnRjZvbTZsbUh4a0EyWHdjVkZQdnhObW90eHlNcURkZnRkbm8zc2dBRDc1MDk3Qnhjc29VZWlZek1YMmpMY0RIcWkzakNjeGNfWTBXb0tkMHh6VkFQSGZpdmY2VHIwRWdpaHlRUHU0Mm0waXRiZUdWVU5rdVhUNXhJNFVIS3ZZcm1iMmlGNURNRmMxUFpSVTQyTVBJb3U5dURzZ1RxSXFuanJNUk02UURQZW5fVmlYR0h2T0Fza0pySXIw?oc=5",
-          "publication_date": "2026-09-03T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-cb0769fe6ed3b1efad02",
-          "title": "Vancouver police officer arrested, charged with theft, fraud and breach of trust - Yahoo News Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZTV2QTgwNU5ScFJHTXlDTXhheXZoYXV6cE45LWVkdURUQUtjNlZRMjV1UVFmZF91QktVMzdTc0xJaU5PNjhSLXVhQi1UalFXbGd5ZzBlXzBtU3ZsSkdhYUc1ZzZsVUNqNXA5bjF6RE1HZ3BwblVfZ3BaZmRGeG1jN0ZCZzNhOG85bUE?oc=5",
-          "publication_date": "2026-09-03T07:00:00+00:00",
           "source_count": 1
         }
       ],
@@ -3953,6 +3953,43 @@
       ]
     },
     {
+      "id": "candidate:report-590aa4744ac4f4fc7f4b:report-b8ddc3733fab0ee3e686",
+      "group_ids": [
+        "report-590aa4744ac4f4fc7f4b",
+        "report-b8ddc3733fab0ee3e686"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-590aa4744ac4f4fc7f4b",
+          "title": "Phishing scam posing as Canadian tax agency before Canada Day - WeLiveSecurity",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemhiNlVBTXltWGNlZnhYY20xbXpWZWhBSTlSVU9oY01ZU3lFQ2FzbDhLSmx5NTlnYkJ3d3B3VUZTMGRrN0M2S1E5WElyWVZ4c1VyaEs0cFJsWjR0T3NYM243ZGRGVEJfWGRjUWpTUmFfZXV5RmlHRVBHSjJoVHlOX3VZbUtOb3VxSHlYbk05RUpVX2N3dU9yaTB3?oc=5",
+          "publication_date": "2022-07-01T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-b8ddc3733fab0ee3e686",
+          "title": "Phishing scam posing as Canadian tax agency before Canada Day - ESET",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGU3a1U0S2NoSUs2RjAyZDlaV2o1UWRWaVEzQ2ZxVzRHejFUMTBlWWhKUzNaRVJLdk43cm14N2ZNanhvbnY2c1FVbDFiVUxBWjI4TUVjU3JEUzEzX21JT3ZBUjN6dGE5NHk2VGJ2TEFmQWRMVDZxbktDRGhzSGtac3d1RmZ6Ni1oZ3Z6SGRRQzhzd19VUFBVcUdOWjNNZnRHYTNlQmZsYmpheDhqcE9RYlFpaFZ1LWNkUXc?oc=5",
+          "publication_date": "2022-07-01T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "6 shared descriptive headline terms",
+        "Overlapping scam method: Bank impersonation & phishing",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
       "id": "candidate:report-5d0f37a1b6bdd2121088:report-d3f16919f7e8820466f0",
       "group_ids": [
         "report-5d0f37a1b6bdd2121088",
@@ -4088,43 +4125,6 @@
       "reasons": [
         "5 shared descriptive headline terms",
         "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-590aa4744ac4f4fc7f4b:report-b8ddc3733fab0ee3e686",
-      "group_ids": [
-        "report-590aa4744ac4f4fc7f4b",
-        "report-b8ddc3733fab0ee3e686"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-590aa4744ac4f4fc7f4b",
-          "title": "Phishing scam posing as Canadian tax agency before Canada Day - WeLiveSecurity",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemhiNlVBTXltWGNlZnhYY20xbXpWZWhBSTlSVU9oY01ZU3lFQ2FzbDhLSmx5NTlnYkJ3d3B3VUZTMGRrN0M2S1E5WElyWVZ4c1VyaEs0cFJsWjR0T3NYM243ZGRGVEJfWGRjUWpTUmFfZXV5RmlHRVBHSjJoVHlOX3VZbUtOb3VxSHlYbk05RUpVX2N3dU9yaTB3?oc=5",
-          "publication_date": "2022-07-01T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-b8ddc3733fab0ee3e686",
-          "title": "Phishing scam posing as Canadian tax agency before Canada Day - ESET",
-          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGU3a1U0S2NoSUs2RjAyZDlaV2o1UWRWaVEzQ2ZxVzRHejFUMTBlWWhKUzNaRVJLdk43cm14N2ZNanhvbnY2c1FVbDFiVUxBWjI4TUVjU3JEUzEzX21JT3ZBUjN6dGE5NHk2VGJ2TEFmQWRMVDZxbktDRGhzSGtac3d1RmZ6Ni1oZ3Z6SGRRQzhzd19VUFBVcUdOWjNNZnRHYTNlQmZsYmpheDhqcE9RYlFpaFZ1LWNkUXc?oc=5",
-          "publication_date": "2022-07-01T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Overlapping scam method: Bank impersonation & phishing",
         "Published within ten days"
       ],
       "priority": 8,
@@ -4285,43 +4285,6 @@
       ]
     },
     {
-      "id": "candidate:report-90a1670649e13a3351f5:report-bec4f854b779436bf127",
-      "group_ids": [
-        "report-90a1670649e13a3351f5",
-        "report-bec4f854b779436bf127"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-90a1670649e13a3351f5",
-          "title": "7 from Ontario charged after 10 cars ‘fraudulently’ sold via Mississauga dealership: police - insauga.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjlLY0VIRUlfcUtoMnNJb1Y2eFlIVkZIc25RdExOY3FBeV9vN3FZZTdLUEhlUThpNWRxN1VGX2VNN09YeDZNY1pLM0VzNDhGSmxRWUhNWnVYYThUUU9ZVU9BamRoYlBIS0tWUThUUzg1ZW41OFlIRVd1UWdsOFB1ZGdtUWpLODNVbmNqcUhPdlQwRHRSVXBvUmc0d0tkZV84N3VrejVnR0ZEbzVtdUlBOUdHUQ?oc=5",
-          "publication_date": "2025-05-08T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-bec4f854b779436bf127",
-          "title": "Mississauga dealership worker charged after 10 vehicles fraudulently sold with intent to ship them out of country - CTV News",
-          "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPelhXRWxUR1NQbEtWeWxkZlhMTE96WWpfaVFVZ3lyNTBmMWF5cFBMQzRGSE90eHRxVGxRTXNMRHlNdUhVcThjQlB6RExoVndmYzRQVEVHTEdGeWZWTDZiMlBjRFRRT29yWjlZeDBDWk9SNG1leXNRTDVyaXlBa3FndkRVYUI4dGctWTZVMXhySWVuZGlmTkluTWlETXdqeDVDck9RWVpBZjBCY1VFMmV6QlVQS05PVkh2WVM1STBLdWVjYUZpZnZiM0pBOE84S1hzYXVWamVLakxNbDR3emZCZ2dqSTdMcXZ0?oc=5",
-          "publication_date": "2025-05-08T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
       "id": "candidate:report-20c9d5fa4081fe467bd9:report-e298e6fe744ba0afd3b8",
       "group_ids": [
         "report-20c9d5fa4081fe467bd9",
@@ -4346,6 +4309,43 @@
       "reasons": [
         "5 shared descriptive headline terms",
         "Overlapping scam method: Bank impersonation & phishing",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-90a1670649e13a3351f5:report-bec4f854b779436bf127",
+      "group_ids": [
+        "report-90a1670649e13a3351f5",
+        "report-bec4f854b779436bf127"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-90a1670649e13a3351f5",
+          "title": "7 from Ontario charged after 10 cars ‘fraudulently’ sold via Mississauga dealership: police - insauga.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjlLY0VIRUlfcUtoMnNJb1Y2eFlIVkZIc25RdExOY3FBeV9vN3FZZTdLUEhlUThpNWRxN1VGX2VNN09YeDZNY1pLM0VzNDhGSmxRWUhNWnVYYThUUU9ZVU9BamRoYlBIS0tWUThUUzg1ZW41OFlIRVd1UWdsOFB1ZGdtUWpLODNVbmNqcUhPdlQwRHRSVXBvUmc0d0tkZV84N3VrejVnR0ZEbzVtdUlBOUdHUQ?oc=5",
+          "publication_date": "2025-05-08T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-bec4f854b779436bf127",
+          "title": "Mississauga dealership worker charged after 10 vehicles fraudulently sold with intent to ship them out of country - CTV News",
+          "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPelhXRWxUR1NQbEtWeWxkZlhMTE96WWpfaVFVZ3lyNTBmMWF5cFBMQzRGSE90eHRxVGxRTXNMRHlNdUhVcThjQlB6RExoVndmYzRQVEVHTEdGeWZWTDZiMlBjRFRRT29yWjlZeDBDWk9SNG1leXNRTDVyaXlBa3FndkRVYUI4dGctWTZVMXhySWVuZGlmTkluTWlETXdqeDVDck9RWVpBZjBCY1VFMmV6QlVQS05PVkh2WVM1STBLdWVjYUZpZnZiM0pBOE84S1hzYXVWamVLakxNbDR3emZCZ2dqSTdMcXZ0?oc=5",
+          "publication_date": "2025-05-08T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Same source-mentioned place",
         "Published within ten days"
       ],
       "priority": 8,
@@ -4433,30 +4433,30 @@
       ]
     },
     {
-      "id": "candidate:report-558204c34b26b4af16b7:report-90796be9b2dc244e6dd0",
+      "id": "candidate:report-2443ccbe8615a2b9ab20:report-4b386cc2f80b03ec34d0",
       "group_ids": [
-        "report-558204c34b26b4af16b7",
-        "report-90796be9b2dc244e6dd0"
+        "report-2443ccbe8615a2b9ab20",
+        "report-4b386cc2f80b03ec34d0"
       ],
       "headlines": [
         {
-          "group_id": "report-558204c34b26b4af16b7",
-          "title": "Man faces new charges in $1M romance fraud investigation after more victims step forward: Durham police - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWl9LSmZuZXg1MkNiOTAyeTVYdGlPcHZlRHEyaHZHTVJ4Z1JObDJONXliaFFQUV9LNTZyQmd0ZjVnTTlEUm8zS3oweEY2VUVadmJ2dlBPZzk4UGtia2JJaVphZlh4SEVWc09NakhaeTI4LW9raHF5ekVwQllya0JPSC1UTVVJYTV3M3kwakt0ZW04aVRsRGRrNDFhVHNLZW5TUEJ3M0hR?oc=5",
-          "publication_date": "2026-10-19T18:35:36+00:00",
+          "group_id": "report-2443ccbe8615a2b9ab20",
+          "title": "Quebec moves to tackle deepfakes.. Expert committee studies fake sexual content and AI fraud - arabcanadanews.ca",
+          "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX3dVNFJNT0lqLXlXQTl2b01tTGlqN2hKbU54V051cmhYR3AzOFpOdGJUclQ4cTJ4NzI0NmZ5WVhSeVpIWHAzX3hYdFYtckFJU2l2UVRDMUJOWmM4QV9EamRwMnJMZ3NxNHdaemxGaUlQZ2RPMFZhakt6MnFkdnMyRTV0QW1PcnhFTU02Z1pFeUxFTmkydnVVZnVvX3pNeG44SWVJZGNPNFlxZno5R0lISnI0TDN4NXp3S0pMNmFWQ3ZLY0d6Z3c?oc=5",
+          "publication_date": "2026-12-10T14:10:45+00:00",
           "source_count": 1
         },
         {
-          "group_id": "report-90796be9b2dc244e6dd0",
-          "title": "Alleged Ontario romance fraud suspect faces new charges after more victims come forward - CityNews Toronto",
-          "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHpoTjNEb1kwM1NvU2xmVVI0WXFZcmxoZ2V2akZrdlhXVE5zWHA1YUZoMkxYZEpta1Z2VHJNcjlMczc1emJMbzMtdldsX25hNnJGbEZ4aDczczdKTnpjMW93Sm5YUWQ0RXc4SnB1eTBUUTF4bEVrbkkyU1RGWkJVYlQ2cmVrc3ZpU0E?oc=5",
-          "publication_date": "2026-10-19T07:00:00+00:00",
+          "group_id": "report-4b386cc2f80b03ec34d0",
+          "title": "Quebec forms an expert committee to tackle deepfakes and AI fraud - arabcanadanews.ca",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkI4OVQwZmxjVDBMSFo0N3hwbUVNbHEwbVNVMVR6dEM5NXFBNUNraHZVYWpOMGI2R2xoWGJLZnpTeGxfSTVLMWhnbDgtNW1uSEJ2RUl2dXBHd0lJS2poeTV5dkRTUUh0RzNwZ1VyMEVvWHRYX1dQMmtLTmtOTzFOQXBoaDBqbXFEbWZsRV9qaDI4RFliczN6c3pLdnRaSVJKdWVnMw?oc=5",
+          "publication_date": "2026-12-10T08:00:00+00:00",
           "source_count": 1
         }
       ],
       "reasons": [
-        "7 shared descriptive headline terms",
-        "Overlapping scam method: Romance & relationship scams",
+        "6 shared descriptive headline terms",
+        "Overlapping scam method: Digital fraud & cybercrime",
         "Published within ten days"
       ],
       "priority": 8,
@@ -4618,43 +4618,6 @@
       ]
     },
     {
-      "id": "candidate:report-2443ccbe8615a2b9ab20:report-4b386cc2f80b03ec34d0",
-      "group_ids": [
-        "report-2443ccbe8615a2b9ab20",
-        "report-4b386cc2f80b03ec34d0"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-2443ccbe8615a2b9ab20",
-          "title": "Quebec moves to tackle deepfakes.. Expert committee studies fake sexual content and AI fraud - arabcanadanews.ca",
-          "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX3dVNFJNT0lqLXlXQTl2b01tTGlqN2hKbU54V051cmhYR3AzOFpOdGJUclQ4cTJ4NzI0NmZ5WVhSeVpIWHAzX3hYdFYtckFJU2l2UVRDMUJOWmM4QV9EamRwMnJMZ3NxNHdaemxGaUlQZ2RPMFZhakt6MnFkdnMyRTV0QW1PcnhFTU02Z1pFeUxFTmkydnVVZnVvX3pNeG44SWVJZGNPNFlxZno5R0lISnI0TDN4NXp3S0pMNmFWQ3ZLY0d6Z3c?oc=5",
-          "publication_date": "2026-12-10T14:10:45+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-4b386cc2f80b03ec34d0",
-          "title": "Quebec forms an expert committee to tackle deepfakes and AI fraud - arabcanadanews.ca",
-          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkI4OVQwZmxjVDBMSFo0N3hwbUVNbHEwbVNVMVR6dEM5NXFBNUNraHZVYWpOMGI2R2xoWGJLZnpTeGxfSTVLMWhnbDgtNW1uSEJ2RUl2dXBHd0lJS2poeTV5dkRTUUh0RzNwZ1VyMEVvWHRYX1dQMmtLTmtOTzFOQXBoaDBqbXFEbWZsRV9qaDI4RFliczN6c3pLdnRaSVJKdWVnMw?oc=5",
-          "publication_date": "2026-12-10T08:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "6 shared descriptive headline terms",
-        "Overlapping scam method: Digital fraud & cybercrime",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
       "id": "candidate:report-08a32e2e2986b0403470:report-c34af3837568a319b32c",
       "group_ids": [
         "report-08a32e2e2986b0403470",
@@ -4692,43 +4655,6 @@
       ]
     },
     {
-      "id": "candidate:report-428fd9e3aabcfd90c710:report-7a717e9d4474e9cba638",
-      "group_ids": [
-        "report-428fd9e3aabcfd90c710",
-        "report-7a717e9d4474e9cba638"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-428fd9e3aabcfd90c710",
-          "title": "Ontario senior bilked out of $900K after falling victim to crypto scam that used AI deepfake of PM Carney - CTV News",
-          "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVks5QzR5ZnhvaEV3TzJFYkNHQzFZeXlRNThYT1dWVGwteGVKbVB6R3ZDeWdOVEJuRFhLYWUzd0pBeW1LbkIwWjRIWWxiU21rVll4WDY5WWpQTFRnd1FPWnNsa3FpMVlGWE9PanI4NEpHVFJTcUszcVYzLWgyN2RkUW5PVFB3cTVuZFlZT2RFek55bXNNN09nbFMzdWZQaWdlQndiVVNOZlRBd3ZUaEdPSHhVVGVDOGlqbFo5YWthTEQtODJ2U2FnbzlHMkV6OGJoeWhMYjdJMkI?oc=5",
-          "publication_date": "2026-06-26T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-7a717e9d4474e9cba638",
-          "title": "86-year-old Ontario woman loses $900K to an PM Mark Carney AI deepfake scam — and she's speaking out about it - Yahoo! Finance Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkVuZ0NjbFcyNzV1ZlZsZkdrLS0waXVLSjFLZ2NuQ1RERVdmV0FnUWJHeVMtZFM0RFdsQWpGTDA1amlTOWdlYmF4djROZFp4QXBpX1RmM19iUmNhLUswT3hrRi1sVVJvU05mWDJLVFZsaDl5aXZfeGRuc1ZTVDNiVg?oc=5",
-          "publication_date": "2026-07-03T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
-        "Overlapping scam method: Digital fraud & cybercrime",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
       "id": "candidate:report-0029f35724755361f2a2:report-d67111cf2ca6723ae2a6",
       "group_ids": [
         "report-0029f35724755361f2a2",
@@ -4752,43 +4678,6 @@
       ],
       "reasons": [
         "7 shared descriptive headline terms",
-        "Overlapping scam method: Investment & crypto scams",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-0029f35724755361f2a2:report-fb5b82e1f5408dd917cf",
-      "group_ids": [
-        "report-0029f35724755361f2a2",
-        "report-fb5b82e1f5408dd917cf"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-0029f35724755361f2a2",
-          "title": "'Crypto King' Aiden Pleterski will represent himself at his fraud trial next week - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObFB2RnFUYi1xbUJjRzYzSmhUX2N0U3g0MXRHRzJUTFdqTi15WXQ4dzB1TjNDa0FJdnpkVUF2TVgwd3BwWUJQM3R1MHg5V1gyREIyMEs1WEJzbUhueWllcjJ4c3JfMXBPMlVwTUJKVGRKZTBOSU11MWZOM3dPeDB3aFJZMEJDME95QVZsN3RUMTV3ZGVXMlhKaS1YWDdfeEVSbUdkOEZKcU1KOXpQaWw4T290SHNHbWZySmM3bVhaNE9EM2RKMmk0?oc=5",
-          "publication_date": "2026-09-28T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-fb5b82e1f5408dd917cf",
-          "title": "Investor who gave 'Crypto King' Aiden Pleterski $150K+ testifies at fraud trial — victims got back 7.5 cents per dollar - Yahoo! Finance Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWtpX2hMWUUyaHp5QVpWYkhrcFZZVnVHVTJrX3plN1ZXNkRmQTBLVVp2ZVhZZ0RyMXlLT1NENTJheGFKdkRBWW5McHpJUUtWTVFKQWdtOWRRX0o3OHZjc1pNZXRwQi1EOHdXNU0ybGxJVlhZeFBienBNbVEwQjVhek9sUW52elE?oc=5",
-          "publication_date": "2026-10-08T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
         "Overlapping scam method: Investment & crypto scams",
         "Published within ten days"
       ],
@@ -5506,6 +5395,80 @@
       ]
     },
     {
+      "id": "candidate:report-2f3c2282114c57d5e495:report-7da9fa3cc0d0d0169e1a",
+      "group_ids": [
+        "report-2f3c2282114c57d5e495",
+        "report-7da9fa3cc0d0d0169e1a"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-2f3c2282114c57d5e495",
+          "title": "Vancouver police officer arrested, charged with theft, fraud and breach of trust - Vancouver Sun",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmZFY2FtNzFnYXJDNHpDMnBIaTdzaVpUUGJ6NWxBVzhJOXFYOHN1S094eHpQS3M2YUhnRzB1bGxQTzd6cWphb3IyYUVIdU8tcjRFb0k5ZkY2LUhfZWVWaDNraThGSnJWU21jVVhmTUJzV2xLUFR4a0VZT3cybEZ4RmFfTkdMd1lITXFfczlGeVF0ZHRWeDFCX1hhbjBqMmtjQ2xDMFN5bXNTOHVrMmE5dkJ1MnVRUzN6Wklz?oc=5",
+          "publication_date": "2026-09-03T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-7da9fa3cc0d0d0169e1a",
+          "title": "Vancouver police officer charged with fraud, theft and breach of trust - Toronto Star",
+          "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0lJVG82aTRUNUtfRGNWNjNVM19rc3lDSzZqVzZwMWxoR3ZVQms3UDJnRjZvbTZsbUh4a0EyWHdjVkZQdnhObW90eHlNcURkZnRkbm8zc2dBRDc1MDk3Qnhjc29VZWlZek1YMmpMY0RIcWkzakNjeGNfWTBXb0tkMHh6VkFQSGZpdmY2VHIwRWdpaHlRUHU0Mm0waXRiZUdWVU5rdVhUNXhJNFVIS3ZZcm1iMmlGNURNRmMxUFpSVTQyTVBJb3U5dURzZ1RxSXFuanJNUk02UURQZW5fVmlYR0h2T0Fza0pySXIw?oc=5",
+          "publication_date": "2026-09-03T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "6 shared descriptive headline terms",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-7da9fa3cc0d0d0169e1a:report-cb0769fe6ed3b1efad02",
+      "group_ids": [
+        "report-7da9fa3cc0d0d0169e1a",
+        "report-cb0769fe6ed3b1efad02"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-7da9fa3cc0d0d0169e1a",
+          "title": "Vancouver police officer charged with fraud, theft and breach of trust - Toronto Star",
+          "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0lJVG82aTRUNUtfRGNWNjNVM19rc3lDSzZqVzZwMWxoR3ZVQms3UDJnRjZvbTZsbUh4a0EyWHdjVkZQdnhObW90eHlNcURkZnRkbm8zc2dBRDc1MDk3Qnhjc29VZWlZek1YMmpMY0RIcWkzakNjeGNfWTBXb0tkMHh6VkFQSGZpdmY2VHIwRWdpaHlRUHU0Mm0waXRiZUdWVU5rdVhUNXhJNFVIS3ZZcm1iMmlGNURNRmMxUFpSVTQyTVBJb3U5dURzZ1RxSXFuanJNUk02UURQZW5fVmlYR0h2T0Fza0pySXIw?oc=5",
+          "publication_date": "2026-09-03T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-cb0769fe6ed3b1efad02",
+          "title": "Vancouver police officer arrested, charged with theft, fraud and breach of trust - Yahoo News Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZTV2QTgwNU5ScFJHTXlDTXhheXZoYXV6cE45LWVkdURUQUtjNlZRMjV1UVFmZF91QktVMzdTc0xJaU5PNjhSLXVhQi1UalFXbGd5ZzBlXzBtU3ZsSkdhYUc1ZzZsVUNqNXA5bjF6RE1HZ3BwblVfZ3BaZmRGeG1jN0ZCZzNhOG85bUE?oc=5",
+          "publication_date": "2026-09-03T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "6 shared descriptive headline terms",
+        "Same source-mentioned place",
+        "Published within ten days"
+      ],
+      "priority": 8,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
       "id": "candidate:report-114dac84889eb9024014:report-cb0769fe6ed3b1efad02",
       "group_ids": [
         "report-114dac84889eb9024014",
@@ -5678,43 +5641,6 @@
       "reasons": [
         "6 shared descriptive headline terms",
         "Overlapping scam method: Fraud investigations & enforcement",
-        "Published within ten days"
-      ],
-      "priority": 8,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-d67111cf2ca6723ae2a6:report-fb5b82e1f5408dd917cf",
-      "group_ids": [
-        "report-d67111cf2ca6723ae2a6",
-        "report-fb5b82e1f5408dd917cf"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-d67111cf2ca6723ae2a6",
-          "title": "Canada's 'Crypto King' Aiden Pleterski to Represent Himself at Fraud Trial - Decrypt",
-          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0xzOXUyMFBFMmpZeHI5aGxESjB6dk5TLUZ3VkZGUk00akQzVXZ1YktMUmtxSHJQS2M3OUFzOFpRY3k2N2pKMFRzUUdQZjc0SGU1QVlwTHJYamNrMXBwMlBsQ3pVV0d5LTdPZnFTb1lGY0ZJVFNDZko3aXVvRTYyTDZJMnNySzBqMVlTQ3o3bEd6U0xMN2ZvWkl6ZTJwQQ?oc=5",
-          "publication_date": "2026-09-29T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-fb5b82e1f5408dd917cf",
-          "title": "Investor who gave 'Crypto King' Aiden Pleterski $150K+ testifies at fraud trial — victims got back 7.5 cents per dollar - Yahoo! Finance Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWtpX2hMWUUyaHp5QVpWYkhrcFZZVnVHVTJrX3plN1ZXNkRmQTBLVVp2ZVhZZ0RyMXlLT1NENTJheGFKdkRBWW5McHpJUUtWTVFKQWdtOWRRX0o3OHZjc1pNZXRwQi1EOHdXNU0ybGxJVlhZeFBienBNbVEwQjVhek9sUW52elE?oc=5",
-          "publication_date": "2026-10-08T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
-        "Overlapping scam method: Investment & crypto scams",
         "Published within ten days"
       ],
       "priority": 8,
@@ -6505,6 +6431,80 @@
       ]
     },
     {
+      "id": "candidate:report-4ed6c222cb0453ea4d67:report-fb5b82e1f5408dd917cf",
+      "group_ids": [
+        "report-4ed6c222cb0453ea4d67",
+        "report-fb5b82e1f5408dd917cf"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-4ed6c222cb0453ea4d67",
+          "title": "Canada 'Crypto King' Aiden Pleterski's Ponzi-Fraud Trial Goes to Jury - bloomingbit",
+          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CZ3EzN1c0aVhPdUltOEpicm9GQXBUUF9DeW5zaTdHZHpxR2xoNFRweW5MdmZRcWFuWkpLX01hZHJKMHJ0REREY2xYZ1ZKNV80QmRoYg?oc=5",
+          "publication_date": "2026-10-28T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-fb5b82e1f5408dd917cf",
+          "title": "Investor who gave 'Crypto King' Aiden Pleterski $150K+ testifies at fraud trial — victims got back 7.5 cents per dollar - Yahoo! Finance Canada",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWtpX2hMWUUyaHp5QVpWYkhrcFZZVnVHVTJrX3plN1ZXNkRmQTBLVVp2ZVhZZ0RyMXlLT1NENTJheGFKdkRBWW5McHpJUUtWTVFKQWdtOWRRX0o3OHZjc1pNZXRwQi1EOHdXNU0ybGxJVlhZeFBienBNbVEwQjVhek9sUW52elE?oc=5",
+          "publication_date": "2026-10-08T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Overlapping scam method: Investment & crypto scams",
+        "Published within 45 days"
+      ],
+      "priority": 7,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-15b4d83653e0cac021dd:report-f72cc2b534c040adf075",
+      "group_ids": [
+        "report-15b4d83653e0cac021dd",
+        "report-f72cc2b534c040adf075"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-15b4d83653e0cac021dd",
+          "title": "CNE Casino fined $199K for failing to comply with money laundering, terrorist financing risk assessment rules - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkFNRG1EUWIxLWZHQ2d0amF5MDFTaTVMa1UycTlSRW9GQVc4VzJBdTlaaGpFbjlnaWF4aG12U2J2NVZMSTk3MHZxLUt5bUFuUWp4MGE2VGh1OW5DeHYzbTR4ZUF0NHdkMzZ6UFlrcF90THFXaWNYN2VVLS1vX1hhYU0wb3NOaFR2Xzc3S1djY2dGS0V4cjNWNG9NUy0yeGlu?oc=5",
+          "publication_date": "2025-09-04T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-f72cc2b534c040adf075",
+          "title": "Charity casino at CNE fined $199K for violating federal anti-money laundering and terrorism finance law - National Post",
+          "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdTZPX1JVc0hVTmxtWTkyd1p4MndqWlhnNXhRQ1lHLWg0bHNQaFlFUERfemJhVEQ2NFlLWjd3NVNrdnNyemFCeXFUM0REX2Y1NWEtSEozV2p0cWQwSFU5b1RnSkdtLS1ubGZkamF2YnEza2oyNHFFRWtaZ24wd25Kd2F5Vm1wUmIyRHgxbkVXb2xMejZPMWw0MnJDT2VLQVBubVRWRUM0QzN6ZGFrMGYxa2trdmxtSU8ycTI4dF9hUlhaR2dENEZkbzgzWHNJY3N1RmplbGk1cw?oc=5",
+          "publication_date": "2025-08-19T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "5 shared descriptive headline terms",
+        "Overlapping scam method: Gambling, gaming & casino, Money mules & laundering",
+        "Published within 45 days"
+      ],
+      "priority": 7,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
       "id": "candidate:report-68ab3413c4c221c9119f:report-ee6b0473cd6cf16952bb",
       "group_ids": [
         "report-68ab3413c4c221c9119f",
@@ -6566,6 +6566,42 @@
       "reasons": [
         "5 shared descriptive headline terms",
         "Same source-mentioned place",
+        "Published within 45 days"
+      ],
+      "priority": 7,
+      "status": "unverified_suggested_connection",
+      "review_steps": [
+        "Read both original articles, not only titles",
+        "Determine whether accounts share a victim, transaction, or official case identifier",
+        "Check publication vs incident dates, geography and quoted amounts",
+        "Document conflicting evidence and individual institution roles",
+        "Only an editor can add a sourced relationship to a reviewed event"
+      ]
+    },
+    {
+      "id": "candidate:report-10f78dea8e7c2be5a809:report-b79bb7d551ac4baa5b8b",
+      "group_ids": [
+        "report-10f78dea8e7c2be5a809",
+        "report-b79bb7d551ac4baa5b8b"
+      ],
+      "headlines": [
+        {
+          "group_id": "report-10f78dea8e7c2be5a809",
+          "title": "RBC and CIBC allow 89-year-old to drain life savings, lose $1.7M to scammers - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13VFFVNG9IUi1GRVZHMmhzRkNqQ1JnM0g3Vl8tVVViQXdPcGx4SzBRbFBmZzlrVGJLNkV1SWg5QW01SHZ0YklqLWhPVS1QbVR6ZFNJSUFiTUFpZFFPVU9oSERYdmRsTlVCMVlzQUtTTGszclUtbFZrbmRvSQ?oc=5",
+          "publication_date": "2025-10-27T07:00:00+00:00",
+          "source_count": 1
+        },
+        {
+          "group_id": "report-b79bb7d551ac4baa5b8b",
+          "title": "RBC employee charged for allegedly accessing Carney's banking information - CBC",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeW5pWDBFYXdNOHBWQVlPakY2d2FaUHZOdlNkaHBFeEU5V2JNdF9pTERPckNXdlRIOEl1aXU3VkdLMVc2dFZ2NVJzVENIeGQ0eGdjZ0RfQ0tvWW9ORFVNRmtSYmoyV2wwcjlCTjY5T2VSc0RyT1I3cHAzalVrUXJzaQ?oc=5",
+          "publication_date": "2025-09-24T07:00:00+00:00",
+          "source_count": 1
+        }
+      ],
+      "reasons": [
+        "Same organization explicitly named: RBC",
         "Published within 45 days"
       ],
       "priority": 7,
@@ -6651,29 +6687,30 @@
       ]
     },
     {
-      "id": "candidate:report-10f78dea8e7c2be5a809:report-b79bb7d551ac4baa5b8b",
+      "id": "candidate:report-644605ed2dce216d86d1:report-6f90834d9e02d0065f91",
       "group_ids": [
-        "report-10f78dea8e7c2be5a809",
-        "report-b79bb7d551ac4baa5b8b"
+        "report-644605ed2dce216d86d1",
+        "report-6f90834d9e02d0065f91"
       ],
       "headlines": [
         {
-          "group_id": "report-10f78dea8e7c2be5a809",
-          "title": "RBC and CIBC allow 89-year-old to drain life savings, lose $1.7M to scammers - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13VFFVNG9IUi1GRVZHMmhzRkNqQ1JnM0g3Vl8tVVViQXdPcGx4SzBRbFBmZzlrVGJLNkV1SWg5QW01SHZ0YklqLWhPVS1QbVR6ZFNJSUFiTUFpZFFPVU9oSERYdmRsTlVCMVlzQUtTTGszclUtbFZrbmRvSQ?oc=5",
-          "publication_date": "2025-10-27T07:00:00+00:00",
+          "group_id": "report-644605ed2dce216d86d1",
+          "title": "OPP arrest 2 more suspects in ongoing door-to-door sales fraud investigation - CityNews Toronto",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN2xvMnpYOXdTVFZzd01IRXp5d2VpOFd4R2NaYURmVXRXUHZaTEpfNFI4aERoQUhTSFlrbEtmN1lHOHVjR2l0UHRhUWN0M3JXaG5jUzdxTWVLOGdwcjNiLVJKVXhIYkZFekdxRWlEdmgyelhTWlNEcS1qS1JNQzdpOGxSSUtHUGFqYXB6ODM0cjZ1MkFLYzRmZG1n?oc=5",
+          "publication_date": "2024-10-29T07:00:00+00:00",
           "source_count": 1
         },
         {
-          "group_id": "report-b79bb7d551ac4baa5b8b",
-          "title": "RBC employee charged for allegedly accessing Carney's banking information - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeW5pWDBFYXdNOHBWQVlPakY2d2FaUHZOdlNkaHBFeEU5V2JNdF9pTERPckNXdlRIOEl1aXU3VkdLMVc2dFZ2NVJzVENIeGQ0eGdjZ0RfQ0tvWW9ORFVNRmtSYmoyV2wwcjlCTjY5T2VSc0RyT1I3cHAzalVrUXJzaQ?oc=5",
-          "publication_date": "2025-09-24T07:00:00+00:00",
+          "group_id": "report-6f90834d9e02d0065f91",
+          "title": "More than 200 victimized in door-to-door fraud scheme: OPP - CityNews Toronto",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1BOZ09DbVJZeWdheE9iNVZpelJNd0hOZ0tUbUpZQjFQUW5kV0RxTUVaeG45QktCbU5oZF9LSHlIMG9nY3YydTVERktVRmk4cjlaSHJVemxycGFORTFMYVgzSlk0RHhPWW5JNWFMR0tNRU4zSEN2R0REWU1BSGVVTE5JbTMzZE52X1B4d1Z4c1lSejh0SllUSVprMFBadGFtMjMzT3hzQWREcTQzUXc?oc=5",
+          "publication_date": "2024-09-19T07:00:00+00:00",
           "source_count": 1
         }
       ],
       "reasons": [
-        "Same organization explicitly named: RBC",
+        "5 shared descriptive headline terms",
+        "Same source-mentioned place",
         "Published within 45 days"
       ],
       "priority": 7,
@@ -6711,43 +6748,6 @@
       "reasons": [
         "Same organization explicitly named: RBC",
         "Published within ten days"
-      ],
-      "priority": 7,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-644605ed2dce216d86d1:report-6f90834d9e02d0065f91",
-      "group_ids": [
-        "report-644605ed2dce216d86d1",
-        "report-6f90834d9e02d0065f91"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-644605ed2dce216d86d1",
-          "title": "OPP arrest 2 more suspects in ongoing door-to-door sales fraud investigation - CityNews Toronto",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN2xvMnpYOXdTVFZzd01IRXp5d2VpOFd4R2NaYURmVXRXUHZaTEpfNFI4aERoQUhTSFlrbEtmN1lHOHVjR2l0UHRhUWN0M3JXaG5jUzdxTWVLOGdwcjNiLVJKVXhIYkZFekdxRWlEdmgyelhTWlNEcS1qS1JNQzdpOGxSSUtHUGFqYXB6ODM0cjZ1MkFLYzRmZG1n?oc=5",
-          "publication_date": "2024-10-29T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-6f90834d9e02d0065f91",
-          "title": "More than 200 victimized in door-to-door fraud scheme: OPP - CityNews Toronto",
-          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1BOZ09DbVJZeWdheE9iNVZpelJNd0hOZ0tUbUpZQjFQUW5kV0RxTUVaeG45QktCbU5oZF9LSHlIMG9nY3YydTVERktVRmk4cjlaSHJVemxycGFORTFMYVgzSlk0RHhPWW5JNWFMR0tNRU4zSEN2R0REWU1BSGVVTE5JbTMzZE52X1B4d1Z4c1lSejh0SllUSVprMFBadGFtMjMzT3hzQWREcTQzUXc?oc=5",
-          "publication_date": "2024-09-19T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
-        "Same source-mentioned place",
-        "Published within 45 days"
       ],
       "priority": 7,
       "status": "unverified_suggested_connection",
@@ -6856,43 +6856,6 @@
       "reasons": [
         "6 shared descriptive headline terms",
         "Overlapping scam method: Digital fraud & cybercrime",
-        "Published within 45 days"
-      ],
-      "priority": 7,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-15b4d83653e0cac021dd:report-f72cc2b534c040adf075",
-      "group_ids": [
-        "report-15b4d83653e0cac021dd",
-        "report-f72cc2b534c040adf075"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-15b4d83653e0cac021dd",
-          "title": "CNE Casino fined $199K for failing to comply with money laundering, terrorist financing risk assessment rules - CBC",
-          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkFNRG1EUWIxLWZHQ2d0amF5MDFTaTVMa1UycTlSRW9GQVc4VzJBdTlaaGpFbjlnaWF4aG12U2J2NVZMSTk3MHZxLUt5bUFuUWp4MGE2VGh1OW5DeHYzbTR4ZUF0NHdkMzZ6UFlrcF90THFXaWNYN2VVLS1vX1hhYU0wb3NOaFR2Xzc3S1djY2dGS0V4cjNWNG9NUy0yeGlu?oc=5",
-          "publication_date": "2025-09-04T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-f72cc2b534c040adf075",
-          "title": "Charity casino at CNE fined $199K for violating federal anti-money laundering and terrorism finance law - National Post",
-          "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdTZPX1JVc0hVTmxtWTkyd1p4MndqWlhnNXhRQ1lHLWg0bHNQaFlFUERfemJhVEQ2NFlLWjd3NVNrdnNyemFCeXFUM0REX2Y1NWEtSEozV2p0cWQwSFU5b1RnSkdtLS1ubGZkamF2YnEza2oyNHFFRWtaZ24wd25Kd2F5Vm1wUmIyRHgxbkVXb2xMejZPMWw0MnJDT2VLQVBubVRWRUM0QzN6ZGFrMGYxa2trdmxtSU8ycTI4dF9hUlhaR2dENEZkbzgzWHNJY3N1RmplbGk1cw?oc=5",
-          "publication_date": "2025-08-19T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
-        "Overlapping scam method: Gambling, gaming & casino, Money mules & laundering",
         "Published within 45 days"
       ],
       "priority": 7,
@@ -7296,43 +7259,6 @@
       "reasons": [
         "Same organization explicitly named: TD",
         "Published within ten days"
-      ],
-      "priority": 7,
-      "status": "unverified_suggested_connection",
-      "review_steps": [
-        "Read both original articles, not only titles",
-        "Determine whether accounts share a victim, transaction, or official case identifier",
-        "Check publication vs incident dates, geography and quoted amounts",
-        "Document conflicting evidence and individual institution roles",
-        "Only an editor can add a sourced relationship to a reviewed event"
-      ]
-    },
-    {
-      "id": "candidate:report-4ed6c222cb0453ea4d67:report-fb5b82e1f5408dd917cf",
-      "group_ids": [
-        "report-4ed6c222cb0453ea4d67",
-        "report-fb5b82e1f5408dd917cf"
-      ],
-      "headlines": [
-        {
-          "group_id": "report-4ed6c222cb0453ea4d67",
-          "title": "Canada 'Crypto King' Aiden Pleterski's Ponzi-Fraud Trial Goes to Jury - bloomingbit",
-          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CZ3EzN1c0aVhPdUltOEpicm9GQXBUUF9DeW5zaTdHZHpxR2xoNFRweW5MdmZRcWFuWkpLX01hZHJKMHJ0REREY2xYZ1ZKNV80QmRoYg?oc=5",
-          "publication_date": "2026-10-28T07:00:00+00:00",
-          "source_count": 1
-        },
-        {
-          "group_id": "report-fb5b82e1f5408dd917cf",
-          "title": "Investor who gave 'Crypto King' Aiden Pleterski $150K+ testifies at fraud trial — victims got back 7.5 cents per dollar - Yahoo! Finance Canada",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWtpX2hMWUUyaHp5QVpWYkhrcFZZVnVHVTJrX3plN1ZXNkRmQTBLVVp2ZVhZZ0RyMXlLT1NENTJheGFKdkRBWW5McHpJUUtWTVFKQWdtOWRRX0o3OHZjc1pNZXRwQi1EOHdXNU0ybGxJVlhZeFBienBNbVEwQjVhek9sUW52elE?oc=5",
-          "publication_date": "2026-10-08T07:00:00+00:00",
-          "source_count": 1
-        }
-      ],
-      "reasons": [
-        "5 shared descriptive headline terms",
-        "Overlapping scam method: Investment & crypto scams",
-        "Published within 45 days"
       ],
       "priority": 7,
       "status": "unverified_suggested_connection",
