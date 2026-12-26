@@ -1,34 +1,33 @@
 {
-  "last_attempt_at": "2026-12-26T19:41:27+00:00",
+  "last_attempt_at": "2026-12-26T23:31:01+00:00",
   "sources": {
     "Bank and customer fraud": {
       "status": "ok",
-      "returned": 51,
-      "accepted": 24
+      "returned": 50,
+      "accepted": 25
     },
     "Scams and victims": {
       "status": "ok",
-      "returned": 41,
-      "accepted": 18
+      "returned": 42,
+      "accepted": 17
     },
     "Police investigations": {
       "status": "ok",
-      "returned": 51,
-      "accepted": 33
+      "returned": 50,
+      "accepted": 34
     },
     "Money laundering": {
-      "status": "ok",
-      "returned": 48,
-      "accepted": 6
+      "status": "failed",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22money+laundering%22+%22Canada%22+%22bank%22+when%3A14d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     "Investment schemes": {
       "status": "ok",
-      "returned": 11,
+      "returned": 12,
       "accepted": 4
     },
     "Qu\u00e9bec fraude": {
-      "status": "ok",
-      "returned": 1,
+      "status": "empty_feed",
+      "returned": 0,
       "accepted": 0
     },
     "Credit unions and fintech": {
@@ -38,7 +37,7 @@
     },
     "Fraud research and reports": {
       "status": "ok",
-      "returned": 53,
+      "returned": 51,
       "accepted": 29
     },
     "Digital banking and fintech": {
@@ -48,13 +47,12 @@
     },
     "Crypto investment and exchange": {
       "status": "ok",
-      "returned": 43,
+      "returned": 44,
       "accepted": 10
     },
     "Casino and iGaming AML": {
-      "status": "ok",
-      "returned": 27,
-      "accepted": 0
+      "status": "failed",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22casino%22+%22money+laundering%22+%22Canada%22+when%3A30d&hl=en-CA&gl=CA&ceid=CA%3Aen"
     },
     "Online gambling fraud": {
       "status": "ok",
@@ -69,9 +67,9 @@
     "Social media scam reports": {
       "status": "ok",
       "returned": 46,
-      "accepted": 21
+      "accepted": 22
     }
   },
   "stored_leads": 400,
-  "last_completed_at": "2026-12-26T19:41:32+00:00"
+  "last_completed_at": "2026-12-26T23:31:05+00:00"
 }
