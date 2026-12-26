@@ -1,9 +1,10 @@
 {
-  "completed_at": "2026-12-26T08:58:17+00:00",
+  "completed_at": "2026-12-26T15:39:09+00:00",
   "sources": {
     "Global News Canada": {
-      "status": "failed",
-      "error": "HTTPSConnectionPool(host='globalnews.ca', port=443): Max retries exceeded with url: /canada/feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='globalnews.ca', port=443): Failed to resolve 'globalnews.ca' ([Errno -5] No address associated wit",
+      "status": "ok",
+      "feed_items": 10,
+      "accepted": 0,
       "url": "https://globalnews.ca/canada/feed/"
     },
     "Financial Post": {
