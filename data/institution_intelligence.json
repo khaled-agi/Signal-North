@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T15:02:33+00:00",
+  "generated_at": "2026-12-30T21:11:54+00:00",
   "methodology": "Institution names are canonically grouped using explicit aliases. Headline entries are conservative reporting groups, not distinct or independently verified fraud incidents; multiple publisher headlines are retained under each group. An institution mention is not proof of wrongdoing.",
   "source_counts": {
     "enforcement": 100,
     "reviewed_incidents": 6,
-    "unverified_report_groups": 3707,
+    "unverified_report_groups": 3706,
     "osfi_institution_rows": 345,
     "fintrac_index_notices": 92,
     "bank_disclosure_records": 15,
@@ -87,7 +87,7 @@
       "counts": {
         "enforcement": 3,
         "incidents": 1,
-        "headlines": 21
+        "headlines": 20
       },
       "evidence": [
         {
@@ -167,35 +167,6 @@
             }
           ],
           "amount_text": [],
-          "location": null,
-          "evidence": "unverified_headline",
-          "role": "mentioned_in_headline_only"
-        },
-        {
-          "kind": "headline",
-          "id": "report-2713a75a39948f314f5f",
-          "date": "2026-12-02T11:54:22+00:00",
-          "title": "Credit card fraud worth $9740.. TD Bank refuses to compensate a Canadian woman and refers her to debt collection - arabcanadanews.ca",
-          "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORTBweDZRSmh5Qy1kbWhvN2ZJcDRCY2FaZmhNNk1xd1RjWW5VMEdXVFZSR0JsNnJ4SWNnbk5nRTRIMElXWkVaS29zR1lFS05VZnpNR1VCM1A3dFM1dU5oWVZXQUZyR0J6QzRtaHFrR3MtaVo1UUxEV1RzeHNkZDBRS0J0UlhMdHVJUnY2RzE2SlF4Sl82Qm9CUkJiZFprbHU4bldYcUdJZzlkS2l0V0FuRDhxZzdPM3hXdnV1ZjB3QXJyc0lnTkd1Q0JOMy1rU3BfN1ktQ3JwX1RfSDdpZnJv?oc=5",
-          "source": "arabcanadanews.ca",
-          "category": "Reported fraud",
-          "source_count": 1,
-          "source_channels": [
-            "recent"
-          ],
-          "variation_count": 1,
-          "headline_variations": [
-            {
-              "title": "Credit card fraud worth $9740.. TD Bank refuses to compensate a Canadian woman and refers her to debt collection - arabcanadanews.ca",
-              "publisher": "arabcanadanews.ca",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORTBweDZRSmh5Qy1kbWhvN2ZJcDRCY2FaZmhNNk1xd1RjWW5VMEdXVFZSR0JsNnJ4SWNnbk5nRTRIMElXWkVaS29zR1lFS05VZnpNR1VCM1A3dFM1dU5oWVZXQUZyR0J6QzRtaHFrR3MtaVo1UUxEV1RzeHNkZDBRS0J0UlhMdHVJUnY2RzE2SlF4Sl82Qm9CUkJiZFprbHU4bldYcUdJZzlkS2l0V0FuRDhxZzdPM3hXdnV1ZjB3QXJyc0lnTkd1Q0JOMy1rU3BfN1ktQ3JwX1RfSDdpZnJv?oc=5",
-              "published_at": "2026-12-02T11:54:22+00:00",
-              "discovery_channel": "recent"
-            }
-          ],
-          "amount_text": [
-            "$9740"
-          ],
           "location": null,
           "evidence": "unverified_headline",
           "role": "mentioned_in_headline_only"
@@ -767,11 +738,6 @@
           "interpretation": "shared keyword, not established causation"
         },
         {
-          "name": "Identity / account takeover",
-          "matching_records": 1,
-          "interpretation": "shared keyword, not established causation"
-        },
-        {
           "name": "Impersonation / social engineering",
           "matching_records": 1,
           "interpretation": "shared keyword, not established causation"
@@ -897,7 +863,7 @@
           "occ_individual_matters": 0
         }
       },
-      "evidence_count_shown": 25
+      "evidence_count_shown": 24
     },
     {
       "id": "rbc",
