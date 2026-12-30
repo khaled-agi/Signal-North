@@ -1,6 +1,6 @@
 {
-  "last_attempt_at": "2026-12-29T18:42:29+00:00",
-  "status": "ok",
+  "last_attempt_at": "2026-12-30T00:21:15+00:00",
+  "status": "error",
   "months_available": 180,
   "months_with_results": 180,
   "first_possible_month": "2011-12",
@@ -8,16 +8,23 @@
   "methodology": "Month totals only when API hits.total relation=eq; issue/product breakdown is capped first-page sample, NOT a total or representative sample",
   "monthly_request_cap": 100,
   "selected_months": [
-    "2020-09",
-    "2020-08",
-    "2020-07",
-    "2020-06",
-    "2020-05",
-    "2020-04"
+    "2020-03",
+    "2020-02",
+    "2020-01",
+    "2019-12",
+    "2019-11",
+    "2019-10"
   ],
-  "errors": {},
-  "months_fetched_this_run": 6,
-  "months_failed_this_run": 0,
+  "errors": {
+    "2020-03": "HTTPError",
+    "2020-02": "ReadTimeout",
+    "2020-01": "ReadTimeout",
+    "2019-12": "ReadTimeout",
+    "2019-11": "HTTPError",
+    "2019-10": "HTTPError"
+  },
+  "months_fetched_this_run": 0,
+  "months_failed_this_run": 6,
   "months_with_exact_totals": 0,
   "months_with_unverified_counts": 180,
   "earliest_fetched_month": "2011-12",
