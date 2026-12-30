@@ -1,5 +1,5 @@
 {
-  "last_completed_at": "2026-12-30T00:19:49+00:00",
+  "last_completed_at": "2026-12-30T07:04:25+00:00",
   "regulators_configured": 30,
   "regulators_attempted": 30,
   "countries_with_publication_leads": 0,
@@ -152,15 +152,15 @@
     "US:CFPB": {
       "status": "empty",
       "accepted": 0,
-      "checked_at": "2026-12-28T19:55:44+00:00",
+      "checked_at": "2026-12-30T07:04:09+00:00",
       "source_domain": "consumerfinance.gov",
       "country_code": "US",
       "regulator": "CFPB"
     },
     "US:Federal Reserve": {
-      "status": "error",
-      "error_type": "HTTPError",
-      "checked_at": "2026-12-28T19:55:45+00:00",
+      "status": "empty",
+      "accepted": 0,
+      "checked_at": "2026-12-30T07:04:05+00:00",
       "source_domain": "federalreserve.gov",
       "country_code": "US",
       "regulator": "Federal Reserve"
@@ -168,15 +168,15 @@
     "US:SEC": {
       "status": "empty",
       "accepted": 0,
-      "checked_at": "2026-12-28T19:55:45+00:00",
+      "checked_at": "2026-12-30T07:04:05+00:00",
       "source_domain": "sec.gov",
       "country_code": "US",
       "regulator": "SEC"
     },
     "US:OFAC": {
-      "status": "empty",
-      "accepted": 0,
-      "checked_at": "2026-12-28T19:56:08+00:00",
+      "status": "error",
+      "error_type": "HTTPError",
+      "checked_at": "2026-12-30T07:04:20+00:00",
       "source_domain": "ofac.treasury.gov",
       "country_code": "US",
       "regulator": "OFAC"
@@ -184,15 +184,15 @@
     "BR:Banco Central do Brasil": {
       "status": "empty",
       "accepted": 0,
-      "checked_at": "2026-12-28T19:56:09+00:00",
+      "checked_at": "2026-12-30T07:04:25+00:00",
       "source_domain": "bcb.gov.br",
       "country_code": "BR",
       "regulator": "Banco Central do Brasil"
     },
     "BR:CVM": {
-      "status": "empty",
-      "accepted": 0,
-      "checked_at": "2026-12-28T19:56:10+00:00",
+      "status": "error",
+      "error_type": "HTTPError",
+      "checked_at": "2026-12-30T07:04:25+00:00",
       "source_domain": "gov.br",
       "country_code": "BR",
       "regulator": "CVM"
