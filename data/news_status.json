@@ -1,20 +1,20 @@
 {
-  "last_attempt_at": "2026-12-30T21:11:28+00:00",
+  "last_attempt_at": "2026-12-31T01:54:02+00:00",
   "sources": {
     "Bank and customer fraud": {
       "status": "ok",
-      "returned": 48,
-      "accepted": 25
+      "returned": 46,
+      "accepted": 24
     },
     "Scams and victims": {
       "status": "ok",
-      "returned": 27,
+      "returned": 24,
       "accepted": 12
     },
     "Police investigations": {
       "status": "ok",
-      "returned": 55,
-      "accepted": 31
+      "returned": 56,
+      "accepted": 34
     },
     "Money laundering": {
       "status": "ok",
@@ -23,8 +23,8 @@
     },
     "Investment schemes": {
       "status": "ok",
-      "returned": 9,
-      "accepted": 6
+      "returned": 7,
+      "accepted": 5
     },
     "Qu\u00e9bec fraude": {
       "status": "ok",
@@ -33,22 +33,23 @@
     },
     "Credit unions and fintech": {
       "status": "ok",
-      "returned": 6,
-      "accepted": 4
+      "returned": 7,
+      "accepted": 6
     },
     "Fraud research and reports": {
       "status": "ok",
-      "returned": 52,
-      "accepted": 29
+      "returned": 57,
+      "accepted": 28
     },
     "Digital banking and fintech": {
-      "status": "failed",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Wealthsimple%22+%22fraud%22+OR+%22scam%22+when%3A30d&hl=en-CA&gl=CA&ceid=CA%3Aen"
+      "status": "ok",
+      "returned": 8,
+      "accepted": 3
     },
     "Crypto investment and exchange": {
       "status": "ok",
-      "returned": 39,
-      "accepted": 8
+      "returned": 40,
+      "accepted": 9
     },
     "Casino and iGaming AML": {
       "status": "ok",
@@ -57,20 +58,20 @@
     },
     "Online gambling fraud": {
       "status": "ok",
-      "returned": 45,
-      "accepted": 8
+      "returned": 44,
+      "accepted": 11
     },
     "Securities investigations": {
       "status": "ok",
-      "returned": 5,
+      "returned": 6,
       "accepted": 0
     },
     "Social media scam reports": {
       "status": "ok",
-      "returned": 60,
-      "accepted": 21
+      "returned": 49,
+      "accepted": 24
     }
   },
   "stored_leads": 400,
-  "last_completed_at": "2026-12-30T21:11:33+00:00"
+  "last_completed_at": "2026-12-31T01:54:06+00:00"
 }
