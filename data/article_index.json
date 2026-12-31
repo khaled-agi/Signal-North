@@ -1,9 +1,93 @@
 {
-  "generated_at": "2026-12-31T09:10:40+00:00",
+  "generated_at": "2026-12-31T17:29:02+00:00",
   "coverage_note": "Metadata from Google News, RCMP and GDELT. Some reports may be missed; duplicated stories may remain.",
-  "raw_discoveries": 3779,
-  "unique_headlines": 3754,
+  "raw_discoveries": 3780,
+  "unique_headlines": 3755,
   "articles": [
+    {
+      "id": "5c6af49258c54d4cd511",
+      "title": "Wood Buffalo RCMP investigate fraud, suspect charged – update",
+      "url": "https://rcmp.ca/en/alberta/news/2026/12/4360111",
+      "publisher": "Royal Canadian Mounted Police",
+      "published_at": "2026-12-31T16:06:25+00:00",
+      "date_basis": "official_feed_publication",
+      "topics": [
+        "Police-reported financial crime"
+      ],
+      "category": "Reported fraud",
+      "evidence_status": "unverified_news_lead",
+      "discovery_source": "rcmp_official_rss",
+      "institution": null,
+      "reported_loss": null,
+      "content_kind": "news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "first_seen_at": "2026-12-31T17:28:57+00:00",
+      "last_observed_at": "2026-12-31T17:28:57+00:00",
+      "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
+      "article_links": [
+        {
+          "url": "https://rcmp.ca/en/alberta/news/2026/12/4360111",
+          "title": "Wood Buffalo RCMP investigate fraud, suspect charged – update",
+          "published_at": "2026-12-31T16:06:25+00:00",
+          "publisher": "Royal Canadian Mounted Police",
+          "discovery_channel": "rcmp_official_rss",
+          "date_basis": "official_feed_publication"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "rcmp_official_rss"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
+      "id": "e647e26d0c40eb5923a6",
+      "title": "Canadians lost nearly $50M to fake bank calls in 2026 — here's the one step that stops the scam - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSjNWNGdtVnFnUW9OQ1o5VEVUZ3Z0U2hON0NaeWpJQkl4Z1NJNzkzeG84Z2wta2dHRkpRUnQzaWM3enRxVkF3NHpKZG1tLVVUdXE0dTh6RHdQZUZrNnAzXzczVEVtYkdNTDJBbzVkMU84RjBac3J0d05OeDhpa21pTEcyQVBCdw?oc=5",
+      "publisher": "Yahoo! Finance Canada",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "first_seen_at": "2026-12-31T17:28:51+00:00",
+      "last_observed_at": "2026-12-31T17:28:51+00:00",
+      "topics": [
+        "Bank and customer fraud"
+      ],
+      "category": "Scam and victim reports",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [
+        "$50M"
+      ],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSjNWNGdtVnFnUW9OQ1o5VEVUZ3Z0U2hON0NaeWpJQkl4Z1NJNzkzeG84Z2wta2dHRkpRUnQzaWM3enRxVkF3NHpKZG1tLVVUdXE0dTh6RHdQZUZrNnAzXzczVEVtYkdNTDJBbzVkMU84RjBac3J0d05OeDhpa21pTEcyQVBCdw?oc=5",
+          "title": "Canadians lost nearly $50M to fake bank calls in 2026 — here's the one step that stops the scam - Yahoo! Finance Canada",
+          "published_at": "2026-12-31T11:00:00+00:00",
+          "publisher": "Yahoo! Finance Canada",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
     {
       "id": "8a6d80a5e4ee246c49c0",
       "title": "Retired Winnipeg couple to be reimbursed after fraudsters took $26K from savings account before Christmas - CBC",
@@ -11,7 +95,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-31T00:44:27+00:00",
       "first_seen_at": "2026-12-31T01:54:04+00:00",
-      "last_observed_at": "2026-12-31T09:10:32+00:00",
+      "last_observed_at": "2026-12-31T17:28:53+00:00",
       "topics": [
         "Bank and customer fraud",
         "Credit unions and fintech"
@@ -59,7 +143,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-30T22:40:47+00:00",
       "first_seen_at": "2026-12-31T01:54:03+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -106,7 +190,7 @@
       "publisher": "Yahoo News Canada",
       "published_at": "2026-12-30T21:59:59+00:00",
       "first_seen_at": "2026-12-31T01:54:04+00:00",
-      "last_observed_at": "2026-12-31T09:10:32+00:00",
+      "last_observed_at": "2026-12-31T17:28:53+00:00",
       "topics": [
         "Credit unions and fintech"
       ],
@@ -146,7 +230,7 @@
       "publisher": "620 CKRM",
       "published_at": "2026-12-30T21:09:00+00:00",
       "first_seen_at": "2026-12-31T01:54:02+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -193,7 +277,7 @@
       "publisher": "RED FM Canada",
       "published_at": "2026-12-30T20:45:01+00:00",
       "first_seen_at": "2026-12-30T21:11:29+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -274,13 +358,53 @@
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
     },
     {
+      "id": "61a942bb1a5a32b2b7e4",
+      "title": "Transport driver charged in Hwy. 11 collision - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGtBRnM2TGxQMFFFaEtBQXJsbmxLNmpNZGdRMkhmNGpyelFCWTI0ZC1xalBnNFhDMGpjUFdxRVV1MG5IMjJMZUl2VEFnTnlPS3ZYN2pBRHN0THRPdGhpUHVtekpGaDNGMlBLWHVKOUFTRzhMVFdkV2VucFF6RWx1c2gtRk52WTdJNmZMR3lxZWNaWmF1cVNjVg?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-30T20:06:00+00:00",
+      "first_seen_at": "2026-12-30T21:11:29+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
+      "topics": [
+        "Police investigations"
+      ],
+      "category": "Financial crime watch",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGtBRnM2TGxQMFFFaEtBQXJsbmxLNmpNZGdRMkhmNGpyelFCWTI0ZC1xalBnNFhDMGpjUFdxRVV1MG5IMjJMZUl2VEFnTnlPS3ZYN2pBRHN0THRPdGhpUHVtekpGaDNGMlBLWHVKOUFTRzhMVFdkV2VucFF6RWx1c2gtRk52WTdJNmZMR3lxZWNaWmF1cVNjVg?oc=5",
+          "title": "Transport driver charged in Hwy. 11 collision - CTV News",
+          "published_at": "2026-12-30T20:06:00+00:00",
+          "publisher": "CTV News",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
       "id": "97ad5afe53e0daae855a",
       "title": "7 people charged in alleged $1M tire fraud scheme across southern Ontario - CBC",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZkk3b2huTHFwdW5GRlMya1R6dHdGWGNDUUhqa3hoX3FTdHFXTDhkRGx3d0Z6dElmMTBObV9QRTB4Mi1haVhLejNZY1Bqa2FCdmNIbTg5aG9tMkwxdUtZSDQ1SDY4Z2pZb0JaWllEemc4RWFBZ2FPcFN0LWs2Q3hTbXh5Y3dWWi1xN29pS3dSUUhZYXdvN2RzVXhvd2Z1SHhBQ2dSZTNUdlZsdVpKU0xEWmZ0UW9yclE?oc=5",
       "publisher": "CBC",
       "published_at": "2026-12-30T19:59:03+00:00",
       "first_seen_at": "2026-12-30T21:11:29+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -344,6 +468,46 @@
           "title": "Seven men charged for high-end tire scheme in southern Ontario - CTV News",
           "published_at": "2026-12-30T19:22:01+00:00",
           "publisher": "CTV News",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
+      "id": "6410d21f757aa2014dd3",
+      "title": "Seven men charged for high-end tire scheme in southern Ontario - CP24",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDhoa2ZFcmdweXBvLWJuTU1LWXRDTTdjZTJ1TjZLWHdkdVJudHhqcnJOYnZuTHlObkRIRE43MDlXdGZFZUxOTWF4NmtHMHlWMlhBd09zeFRPZXFlTWFxWHFTVnVJQ0ZycFlGRW0tYzltWXJsaG9QV0Z5M1V1WTY0bDZNa2JTeERVbkRMZkFFSE8xT01fVW1KaXEtVGhoS2x1a3REbi1JLW4wNEozZ2c?oc=5",
+      "publisher": "CP24",
+      "published_at": "2026-12-30T19:22:01+00:00",
+      "first_seen_at": "2026-12-31T17:28:52+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
+      "topics": [
+        "Police investigations"
+      ],
+      "category": "Financial crime watch",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDhoa2ZFcmdweXBvLWJuTU1LWXRDTTdjZTJ1TjZLWHdkdVJudHhqcnJOYnZuTHlObkRIRE43MDlXdGZFZUxOTWF4NmtHMHlWMlhBd09zeFRPZXFlTWFxWHFTVnVJQ0ZycFlGRW0tYzltWXJsaG9QV0Z5M1V1WTY0bDZNa2JTeERVbkRMZkFFSE8xT01fVW1KaXEtVGhoS2x1a3REbi1JLW4wNEozZ2c?oc=5",
+          "title": "Seven men charged for high-end tire scheme in southern Ontario - CP24",
+          "published_at": "2026-12-30T19:22:01+00:00",
+          "publisher": "CP24",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
         }
@@ -442,7 +606,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-30T17:40:44+00:00",
       "first_seen_at": "2026-12-31T01:54:03+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -482,7 +646,7 @@
       "publisher": "CityNews Kitchener",
       "published_at": "2026-12-30T17:39:51+00:00",
       "first_seen_at": "2026-12-30T21:11:29+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -645,53 +809,13 @@
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
     },
     {
-      "id": "61a942bb1a5a32b2b7e4",
-      "title": "Transport driver charged in Hwy. 11 collision - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGtBRnM2TGxQMFFFaEtBQXJsbmxLNmpNZGdRMkhmNGpyelFCWTI0ZC1xalBnNFhDMGpjUFdxRVV1MG5IMjJMZUl2VEFnTnlPS3ZYN2pBRHN0THRPdGhpUHVtekpGaDNGMlBLWHVKOUFTRzhMVFdkV2VucFF6RWx1c2gtRk52WTdJNmZMR3lxZWNaWmF1cVNjVg?oc=5",
-      "publisher": "CTV News",
-      "published_at": "2026-12-30T14:26:29+00:00",
-      "first_seen_at": "2026-12-30T21:11:29+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
-      "topics": [
-        "Police investigations"
-      ],
-      "category": "Financial crime watch",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGtBRnM2TGxQMFFFaEtBQXJsbmxLNmpNZGdRMkhmNGpyelFCWTI0ZC1xalBnNFhDMGpjUFdxRVV1MG5IMjJMZUl2VEFnTnlPS3ZYN2pBRHN0THRPdGhpUHVtekpGaDNGMlBLWHVKOUFTRzhMVFdkV2VucFF6RWx1c2gtRk52WTdJNmZMR3lxZWNaWmF1cVNjVg?oc=5",
-          "title": "Transport driver charged in Hwy. 11 collision - CTV News",
-          "published_at": "2026-12-30T14:26:29+00:00",
-          "publisher": "CTV News",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
       "id": "6c81ca04dfc2256b53ce",
       "title": "Fake investigators target homeowners already hit by roofing scam, Waterloo regional police warn - CBC",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObXQyYmtmRldhbWNEMkxwR0lLUmhUZXFEMElOVHJudUlvb1BINVNLd1FDOER6VnM2U09FbDd5NVBRWFZsMlBLTndtckhhVEtRdFd0cXRmYzJ5OXBxT2VMa1gtaW5QTlNmYnJtbDRabWY2Ty1MLVdUeXZSdjFmR1VRTXNmN2gxN1p1UFpzYWo1YzdzVEp2MlpERW13Z2RKcVlxbUJmWXU3RlVPWHc?oc=5",
       "publisher": "CBC",
       "published_at": "2026-12-30T12:08:56+00:00",
       "first_seen_at": "2026-12-30T15:01:53+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -731,7 +855,7 @@
       "publisher": "Money.ca",
       "published_at": "2026-12-30T11:25:05+00:00",
       "first_seen_at": "2026-12-30T15:01:53+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports"
@@ -859,7 +983,7 @@
       "publisher": "Toronto Sun",
       "published_at": "2026-12-29T23:31:21+00:00",
       "first_seen_at": "2026-12-30T00:23:54+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Social media scam reports"
       ],
@@ -1029,7 +1153,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-29T17:36:54+00:00",
       "first_seen_at": "2026-12-30T00:23:51+00:00",
-      "last_observed_at": "2026-12-31T01:54:03+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -1398,7 +1522,7 @@
       "publisher": "Money.ca",
       "published_at": "2026-12-27T09:35:05+00:00",
       "first_seen_at": "2026-12-27T16:54:11+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Bank and customer fraud",
         "Scams and victims"
@@ -1441,7 +1565,7 @@
       "publisher": "Computer Crime Research Center",
       "published_at": "2026-12-26T21:15:57+00:00",
       "first_seen_at": "2026-12-26T23:31:01+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports"
@@ -1562,7 +1686,7 @@
       "publisher": "Yahoo News Canada",
       "published_at": "2026-12-26T15:27:13+00:00",
       "first_seen_at": "2026-12-26T19:41:32+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Social media scam reports"
       ],
@@ -1602,7 +1726,7 @@
       "publisher": "3News",
       "published_at": "2026-12-25T05:52:17+00:00",
       "first_seen_at": "2026-12-27T21:21:30+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -1682,7 +1806,7 @@
       "publisher": "Milesopedia",
       "published_at": "2026-12-24T15:30:00+00:00",
       "first_seen_at": "2026-12-28T08:45:27+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Bank and customer fraud",
         "Credit unions and fintech",
@@ -1764,7 +1888,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-24T13:55:36+00:00",
       "first_seen_at": "2026-12-24T17:13:03+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -1846,7 +1970,7 @@
       "publisher": "VOCM",
       "published_at": "2026-12-24T11:58:00+00:00",
       "first_seen_at": "2026-12-24T17:13:03+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -1888,7 +2012,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-24T11:24:07+00:00",
       "first_seen_at": "2026-12-24T22:10:46+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -1975,7 +2099,7 @@
       "publisher": "Philippine Canadian Inquirer",
       "published_at": "2026-12-24T09:47:15+00:00",
       "first_seen_at": "2026-12-24T10:10:04+00:00",
-      "last_observed_at": "2026-12-31T09:10:32+00:00",
+      "last_observed_at": "2026-12-31T17:28:53+00:00",
       "topics": [
         "Credit unions and fintech"
       ],
@@ -2022,7 +2146,7 @@
       "publisher": "Reddit",
       "published_at": "2026-12-24T05:00:35+00:00",
       "first_seen_at": "2026-12-27T16:54:12+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -2151,7 +2275,7 @@
       "publisher": "BigGo Finance",
       "published_at": "2026-12-24T02:05:00+00:00",
       "first_seen_at": "2026-12-24T17:13:06+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -2266,59 +2390,13 @@
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
     },
     {
-      "id": "7a5998ccff15fd4995fc",
-      "title": "Retired Winnipeg couple 'cried all night' after fraudsters drained savings account - CBC",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmM3a21lU3VTeHYtb1lYNHBvRG9vZ011SEZ2N0htWVZhM2QzTldMczlMWjZYODBWN2VNVDZhaG1kSjZ6THZMZ2lNXzRwQWt2X09iSjFPTXlzZGZ6NXltc0haUk03OU1CeVMxX0xwYVR6RWwzOTJ3U1VJOURBUkpHLU9wZl9VUE12Ti1aU0xWNURjOEJJb3VhU0RpVm1QX09xeGVJSQ?oc=5",
-      "publisher": "CBC",
-      "published_at": "2026-12-23T22:09:23+00:00",
-      "first_seen_at": "2026-12-23T22:47:22+00:00",
-      "last_observed_at": "2026-12-31T09:10:32+00:00",
-      "topics": [
-        "Bank and customer fraud",
-        "Credit unions and fintech"
-      ],
-      "category": "Reported fraud",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "headline_only",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "map_location": "Winnipeg, Manitoba",
-      "map_latitude": 49.8951,
-      "map_longitude": -97.1384,
-      "map_province": "MB",
-      "map_role": "headline city mention only; incident location unverified",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmM3a21lU3VTeHYtb1lYNHBvRG9vZ011SEZ2N0htWVZhM2QzTldMczlMWjZYODBWN2VNVDZhaG1kSjZ6THZMZ2lNXzRwQWt2X09iSjFPTXlzZGZ6NXltc0haUk03OU1CeVMxX0xwYVR6RWwzOTJ3U1VJOURBUkpHLU9wZl9VUE12Ti1aU0xWNURjOEJJb3VhU0RpVm1QX09xeGVJSQ?oc=5",
-          "title": "Retired Winnipeg couple 'cried all night' after fraudsters drained savings account - CBC",
-          "published_at": "2026-12-23T22:09:23+00:00",
-          "publisher": "CBC",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
       "id": "7686cb732a0ad16c9ff2",
       "title": "Two people charged, over 13,000 gift cards seized in Durham fraud investigation - CTV News",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTA3QUlOLV8xWEc3UENZdFVSYVU4VERSQ1BuRTd5YkhjbHNpMWN2Ni1uT2JYeHZJZFEwRGVSX2tJbjFWY0tRUGpUbWRRYWRuWlN1R0tLQ0YxUEVUNy1xRlkwQ0ZaZFFOSXRfLW5MX2psUlowTkQtakYtVUtQa09vWmJqekpkdDNjb0pKTDRCZXB4RW5MSFFDbWExWHlnSjNvSkZ1SWg5RVJNVHNCanNEdUVMMnFkbTR2cGhTT29EVEpKR3NE?oc=5",
       "publisher": "CTV News",
       "published_at": "2026-12-23T21:39:49+00:00",
       "first_seen_at": "2026-12-24T03:09:00+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -2403,7 +2481,7 @@
       "publisher": "CFWE",
       "published_at": "2026-12-23T20:46:38+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -2557,46 +2635,6 @@
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
     },
     {
-      "id": "0f05cc470938b0fdac36",
-      "title": "2 arrested in fraud probe involving over 13,000 gift cards, police say - CBC",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTRXNhbUMtOFpfdTdFY3d1SS1XbVpqeEtVeVZnR3F2VlRQVnNSQ0o1Y0tuVUJqcVhtZnhWeC14Vm9SQ3JZd0NNYTJqZkp5WWRrb0F3NjN5WTZzeEdHLVZ3R1oxWmJBMzlyOGpscDZ3WEZ2WVZmQkJz?oc=5",
-      "publisher": "CBC",
-      "published_at": "2026-12-23T19:50:59+00:00",
-      "first_seen_at": "2026-12-24T10:10:03+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
-      "topics": [
-        "Police investigations"
-      ],
-      "category": "Reported fraud",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTRXNhbUMtOFpfdTdFY3d1SS1XbVpqeEtVeVZnR3F2VlRQVnNSQ0o1Y0tuVUJqcVhtZnhWeC14Vm9SQ3JZd0NNYTJqZkp5WWRrb0F3NjN5WTZzeEdHLVZ3R1oxWmJBMzlyOGpscDZ3WEZ2WVZmQkJz?oc=5",
-          "title": "2 arrested in fraud probe involving over 13,000 gift cards, police say - CBC",
-          "published_at": "2026-12-23T19:50:59+00:00",
-          "publisher": "CBC",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
       "id": "e3828dd377b36571fefe",
       "title": "Guelph man loses C$12,000 in Bitcoin scam as Canada weighs crypto ATM restrictions - Cryptonews.net",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Mk9TeGlNN0U2YVNCRUh0bkY0ZzZWVDNFeFhmUVF2TUlMYXdBajloeVZOMWF5ZF9YSlJkVnNzT2dXc19CWHJUZE1IV2gwN3JhaEU1VzRJcE45Zw?oc=5",
@@ -2647,7 +2685,7 @@
       "publisher": "RED FM Canada",
       "published_at": "2026-12-23T19:26:36+00:00",
       "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -2821,7 +2859,7 @@
       "publisher": "CityNews Toronto",
       "published_at": "2026-12-23T17:16:00+00:00",
       "first_seen_at": "2026-12-23T17:50:18+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -2868,7 +2906,7 @@
       "publisher": "insauga.com",
       "published_at": "2026-12-23T16:33:26+00:00",
       "first_seen_at": "2026-12-23T17:50:18+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -2948,7 +2986,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-23T15:40:49+00:00",
       "first_seen_at": "2026-12-23T17:50:18+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations",
         "Scams and victims"
@@ -3109,7 +3147,7 @@
       "publisher": "CityNews Toronto",
       "published_at": "2026-12-23T13:46:00+00:00",
       "first_seen_at": "2026-12-23T17:50:17+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:51+00:00",
       "topics": [
         "Bank and customer fraud",
         "Scams and victims"
@@ -3137,47 +3175,6 @@
           "title": "Will 2027 bring better protections for bank fraud victims? - CityNews Toronto",
           "published_at": "2026-12-23T13:46:00+00:00",
           "publisher": "CityNews Toronto",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
-      "id": "b6d937868f8b03f82371",
-      "title": "As cyberattacks rise in Canada, government tells bank consumers to hold cash - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUEpQT0Rvc2VPSi1zTFQxU25pem41bXVHajZjcmFaVjBQZDU1V1huTnA5NU1IUzAwc0RLWFQwVWZ6TDhSbjk2dzhaajNJRE5fcmpFZWxManNncmhaaEZ1UjlmSVhYdXJnVHAzRDYxNmFncE01Zk1lRURyeWh4d1ZIQmRQLVVHa1RQSVN3Zi0wUnF1MlZ3eXJ5U2wwUkFKdkozNlRZZV9hRFJRS011WUlmTTlWQmpHdnRwRmlGTXpwLWVZZkg4VWI2RGZQM1ZwaTZj0gHQAUFVX3lxTE5WX1lwSTZqaVNYQkZGYVMzYjZoVzg5b3VCMzFjbFIwa2ViOG44azZwZmxGdm5aanFvM2MweHpyaFVROUE3X0VHODlwNzlZUUNNcEQ0UVNPekRyRXNJZ1dqR0ZPVVI1dHpackJwV0hreVlobzh5ZXFUdFI3SjNvbFl3NlZGUl96WXQzNEJfNE1PbGJkRThzSWtjQ2ZBazFBcFYzTTFCNl91ZlNleFlXLVdnZ0d1WG9aaXRTS01JMU1vR1l2NXlDT2Y4VElRRkRFbjY?oc=5",
-      "publisher": "South China Morning Post",
-      "published_at": "2026-12-23T13:19:28+00:00",
-      "first_seen_at": "2026-12-23T17:50:21+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
-      "topics": [
-        "Bank and customer fraud",
-        "Social media scam reports"
-      ],
-      "category": "Cyber and account compromise",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUEpQT0Rvc2VPSi1zTFQxU25pem41bXVHajZjcmFaVjBQZDU1V1huTnA5NU1IUzAwc0RLWFQwVWZ6TDhSbjk2dzhaajNJRE5fcmpFZWxManNncmhaaEZ1UjlmSVhYdXJnVHAzRDYxNmFncE01Zk1lRURyeWh4d1ZIQmRQLVVHa1RQSVN3Zi0wUnF1MlZ3eXJ5U2wwUkFKdkozNlRZZV9hRFJRS011WUlmTTlWQmpHdnRwRmlGTXpwLWVZZkg4VWI2RGZQM1ZwaTZj0gHQAUFVX3lxTE5WX1lwSTZqaVNYQkZGYVMzYjZoVzg5b3VCMzFjbFIwa2ViOG44azZwZmxGdm5aanFvM2MweHpyaFVROUE3X0VHODlwNzlZUUNNcEQ0UVNPekRyRXNJZ1dqR0ZPVVI1dHpackJwV0hreVlobzh5ZXFUdFI3SjNvbFl3NlZGUl96WXQzNEJfNE1PbGJkRThzSWtjQ2ZBazFBcFYzTTFCNl91ZlNleFlXLVdnZ0d1WG9aaXRTS01JMU1vR1l2NXlDT2Y4VElRRkRFbjY?oc=5",
-          "title": "As cyberattacks rise in Canada, government tells bank consumers to hold cash - South China Morning Post",
-          "published_at": "2026-12-23T13:19:28+00:00",
-          "publisher": "South China Morning Post",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
         }
@@ -3236,7 +3233,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-23T10:12:35+00:00",
       "first_seen_at": "2026-12-28T19:57:22+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:51+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -3353,6 +3350,133 @@
           "title": "'Fraudulent' account was opened in Ottawa woman's name, Fido admits - CBC",
           "published_at": "2026-12-23T09:04:43+00:00",
           "publisher": "CBC",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
+      "id": "7a5998ccff15fd4995fc",
+      "title": "Retired Winnipeg couple 'cried all night' after fraudsters drained savings account - CBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmM3a21lU3VTeHYtb1lYNHBvRG9vZ011SEZ2N0htWVZhM2QzTldMczlMWjZYODBWN2VNVDZhaG1kSjZ6THZMZ2lNXzRwQWt2X09iSjFPTXlzZGZ6NXltc0haUk03OU1CeVMxX0xwYVR6RWwzOTJ3U1VJOURBUkpHLU9wZl9VUE12Ti1aU0xWNURjOEJJb3VhU0RpVm1QX09xeGVJSQ?oc=5",
+      "publisher": "CBC",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "first_seen_at": "2026-12-23T22:47:22+00:00",
+      "last_observed_at": "2026-12-31T17:28:53+00:00",
+      "topics": [
+        "Bank and customer fraud",
+        "Credit unions and fintech"
+      ],
+      "category": "Reported fraud",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "headline_only",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "map_location": "Winnipeg, Manitoba",
+      "map_latitude": 49.8951,
+      "map_longitude": -97.1384,
+      "map_province": "MB",
+      "map_role": "headline city mention only; incident location unverified",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmM3a21lU3VTeHYtb1lYNHBvRG9vZ011SEZ2N0htWVZhM2QzTldMczlMWjZYODBWN2VNVDZhaG1kSjZ6THZMZ2lNXzRwQWt2X09iSjFPTXlzZGZ6NXltc0haUk03OU1CeVMxX0xwYVR6RWwzOTJ3U1VJOURBUkpHLU9wZl9VUE12Ti1aU0xWNURjOEJJb3VhU0RpVm1QX09xeGVJSQ?oc=5",
+          "title": "Retired Winnipeg couple 'cried all night' after fraudsters drained savings account - CBC",
+          "published_at": "2026-12-23T08:00:00+00:00",
+          "publisher": "CBC",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
+      "id": "0f05cc470938b0fdac36",
+      "title": "2 arrested in fraud probe involving over 13,000 gift cards, police say - CBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTRXNhbUMtOFpfdTdFY3d1SS1XbVpqeEtVeVZnR3F2VlRQVnNSQ0o1Y0tuVUJqcVhtZnhWeC14Vm9SQ3JZd0NNYTJqZkp5WWRrb0F3NjN5WTZzeEdHLVZ3R1oxWmJBMzlyOGpscDZ3WEZ2WVZmQkJz?oc=5",
+      "publisher": "CBC",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "first_seen_at": "2026-12-24T10:10:03+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
+      "topics": [
+        "Police investigations"
+      ],
+      "category": "Reported fraud",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTRXNhbUMtOFpfdTdFY3d1SS1XbVpqeEtVeVZnR3F2VlRQVnNSQ0o1Y0tuVUJqcVhtZnhWeC14Vm9SQ3JZd0NNYTJqZkp5WWRrb0F3NjN5WTZzeEdHLVZ3R1oxWmJBMzlyOGpscDZ3WEZ2WVZmQkJz?oc=5",
+          "title": "2 arrested in fraud probe involving over 13,000 gift cards, police say - CBC",
+          "published_at": "2026-12-23T08:00:00+00:00",
+          "publisher": "CBC",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
+      "id": "b6d937868f8b03f82371",
+      "title": "As cyberattacks rise in Canada, government tells bank consumers to hold cash - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUEpQT0Rvc2VPSi1zTFQxU25pem41bXVHajZjcmFaVjBQZDU1V1huTnA5NU1IUzAwc0RLWFQwVWZ6TDhSbjk2dzhaajNJRE5fcmpFZWxManNncmhaaEZ1UjlmSVhYdXJnVHAzRDYxNmFncE01Zk1lRURyeWh4d1ZIQmRQLVVHa1RQSVN3Zi0wUnF1MlZ3eXJ5U2wwUkFKdkozNlRZZV9hRFJRS011WUlmTTlWQmpHdnRwRmlGTXpwLWVZZkg4VWI2RGZQM1ZwaTZj0gHQAUFVX3lxTE5WX1lwSTZqaVNYQkZGYVMzYjZoVzg5b3VCMzFjbFIwa2ViOG44azZwZmxGdm5aanFvM2MweHpyaFVROUE3X0VHODlwNzlZUUNNcEQ0UVNPekRyRXNJZ1dqR0ZPVVI1dHpackJwV0hreVlobzh5ZXFUdFI3SjNvbFl3NlZGUl96WXQzNEJfNE1PbGJkRThzSWtjQ2ZBazFBcFYzTTFCNl91ZlNleFlXLVdnZ0d1WG9aaXRTS01JMU1vR1l2NXlDT2Y4VElRRkRFbjY?oc=5",
+      "publisher": "South China Morning Post",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "first_seen_at": "2026-12-23T17:50:21+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
+      "topics": [
+        "Bank and customer fraud",
+        "Social media scam reports"
+      ],
+      "category": "Cyber and account compromise",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUEpQT0Rvc2VPSi1zTFQxU25pem41bXVHajZjcmFaVjBQZDU1V1huTnA5NU1IUzAwc0RLWFQwVWZ6TDhSbjk2dzhaajNJRE5fcmpFZWxManNncmhaaEZ1UjlmSVhYdXJnVHAzRDYxNmFncE01Zk1lRURyeWh4d1ZIQmRQLVVHa1RQSVN3Zi0wUnF1MlZ3eXJ5U2wwUkFKdkozNlRZZV9hRFJRS011WUlmTTlWQmpHdnRwRmlGTXpwLWVZZkg4VWI2RGZQM1ZwaTZj0gHQAUFVX3lxTE5WX1lwSTZqaVNYQkZGYVMzYjZoVzg5b3VCMzFjbFIwa2ViOG44azZwZmxGdm5aanFvM2MweHpyaFVROUE3X0VHODlwNzlZUUNNcEQ0UVNPekRyRXNJZ1dqR0ZPVVI1dHpackJwV0hreVlobzh5ZXFUdFI3SjNvbFl3NlZGUl96WXQzNEJfNE1PbGJkRThzSWtjQ2ZBazFBcFYzTTFCNl91ZlNleFlXLVdnZ0d1WG9aaXRTS01JMU1vR1l2NXlDT2Y4VElRRkRFbjY?oc=5",
+          "title": "As cyberattacks rise in Canada, government tells bank consumers to hold cash - South China Morning Post",
+          "published_at": "2026-12-23T08:00:00+00:00",
+          "publisher": "South China Morning Post",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
         }
@@ -3633,48 +3757,6 @@
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
     },
     {
-      "id": "40f22ea144513c30b4fe",
-      "title": "Guelph man loses $12K in Bitcoin scam after callers pose as police - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1JldExGNUo0T3lnUUlQS3BfSk1IYUp4cWZjbXg2TXVGckZBcnh1c2IzaUctLUtrazVCOFczQlVya3dYUFRaS2U4VEhHVUtfaUdkY05yY3NTQ3JXUmplREY3OHY3WENmY3o1cjhwbU9uYjcwYXFUdWw2QkhHaW1SWmNCQnJYVWRlZUVWWTVhcl9uSkdzZlNyX1FfQ09zNWZYTHY4d3dlZDRtVXFmZk1FSld6Uk0zczlDWXZaX2V3?oc=5",
-      "publisher": "CTV News",
-      "published_at": "2026-12-22T17:57:19+00:00",
-      "first_seen_at": "2026-12-24T10:10:03+00:00",
-      "last_observed_at": "2026-12-24T22:10:45+00:00",
-      "topics": [
-        "Scams and victims"
-      ],
-      "category": "Scam and victim reports",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [
-        "$12K"
-      ],
-      "headline_case_candidate": true,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1JldExGNUo0T3lnUUlQS3BfSk1IYUp4cWZjbXg2TXVGckZBcnh1c2IzaUctLUtrazVCOFczQlVya3dYUFRaS2U4VEhHVUtfaUdkY05yY3NTQ3JXUmplREY3OHY3WENmY3o1cjhwbU9uYjcwYXFUdWw2QkhHaW1SWmNCQnJYVWRlZUVWWTVhcl9uSkdzZlNyX1FfQ09zNWZYTHY4d3dlZDRtVXFmZk1FSld6Uk0zczlDWXZaX2V3?oc=5",
-          "title": "Guelph man loses $12K in Bitcoin scam after callers pose as police - CTV News",
-          "published_at": "2026-12-22T17:57:19+00:00",
-          "publisher": "CTV News",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
       "id": "e15da4c95e15581be2e0",
       "title": "Novice driver charged with impaired driving in Leamington - CTV News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLU9mdWN3dE1pR09EdDdLSXYwYnFiUGVoWW5pUDVHTUc0RkhOZGdrMlJDMmtKaUpUdENxUU5FcGRtRl9nSDh4czVkZnhkYk5Ra3FpT0tSQlBEZHlTTk5RZlNjWmdqb3g0M3pCSDhZOWhNeHZvME5DWjhjTTVwZW5CYTJ5UWkyQy1NSENTZTFYMEdmUlE5S2phUG0zTWhjUQ?oc=5",
@@ -3808,7 +3890,7 @@
       "publisher": "Forex Quebec",
       "published_at": "2026-12-22T16:09:55+00:00",
       "first_seen_at": "2026-12-22T23:29:56+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Digital banking and fintech"
       ],
@@ -3980,7 +4062,7 @@
       "publisher": "Turkville",
       "published_at": "2026-12-22T15:13:46+00:00",
       "first_seen_at": "2026-12-22T18:13:17+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -4189,7 +4271,7 @@
       "publisher": "Yahoo News Canada",
       "published_at": "2026-12-22T10:00:00+00:00",
       "first_seen_at": "2026-12-22T11:22:34+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -4269,7 +4351,7 @@
       "publisher": "Dosya Haber",
       "published_at": "2026-12-22T09:49:49+00:00",
       "first_seen_at": "2026-12-22T18:13:17+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:51+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -4392,6 +4474,49 @@
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
     },
     {
+      "id": "40f22ea144513c30b4fe",
+      "title": "Guelph man loses $12K in Bitcoin scam after callers pose as police - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1JldExGNUo0T3lnUUlQS3BfSk1IYUp4cWZjbXg2TXVGckZBcnh1c2IzaUctLUtrazVCOFczQlVya3dYUFRaS2U4VEhHVUtfaUdkY05yY3NTQ3JXUmplREY3OHY3WENmY3o1cjhwbU9uYjcwYXFUdWw2QkhHaW1SWmNCQnJYVWRlZUVWWTVhcl9uSkdzZlNyX1FfQ09zNWZYTHY4d3dlZDRtVXFmZk1FSld6Uk0zczlDWXZaX2V3?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "first_seen_at": "2026-12-24T10:10:03+00:00",
+      "last_observed_at": "2026-12-31T17:28:55+00:00",
+      "topics": [
+        "Online gambling fraud",
+        "Scams and victims"
+      ],
+      "category": "Scam and victim reports",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [
+        "$12K"
+      ],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1JldExGNUo0T3lnUUlQS3BfSk1IYUp4cWZjbXg2TXVGckZBcnh1c2IzaUctLUtrazVCOFczQlVya3dYUFRaS2U4VEhHVUtfaUdkY05yY3NTQ3JXUmplREY3OHY3WENmY3o1cjhwbU9uYjcwYXFUdWw2QkhHaW1SWmNCQnJYVWRlZUVWWTVhcl9uSkdzZlNyX1FfQ09zNWZYTHY4d3dlZDRtVXFmZk1FSld6Uk0zczlDWXZaX2V3?oc=5",
+          "title": "Guelph man loses $12K in Bitcoin scam after callers pose as police - CTV News",
+          "published_at": "2026-12-22T08:00:00+00:00",
+          "publisher": "CTV News",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
       "id": "d096989c5986e82f690d",
       "title": "If a bank in Canada collapses due to a cyberattack, deposits of up to 100 thousand dollars will be secured. - Turkville",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUk5uUzFBX0g2OVp4SGMyaWRhemF5cjNLRlBGeVFYTEQ0WHBGbFBhaG8wdmdzMVdfdXloOFQwbHJWczRTNE5ETVM1OHNvZ2p2TGcxT2hQWTd4ZDNudF9vRTZONTJFRTExNTN1eVBxWTB3Qk1Lejh4MFQwSFlVd0xkRV9nOUxsNDhjM3N6cXFuYjBiN1NFYUptZzJEZDFRb2NYbTJ5RTFoMF9LQ08yRWhYb2tMVWk5LXhEMS12OFdpMG16Ymp5Tm5qV1JtRFFWUlk?oc=5",
@@ -4438,7 +4563,7 @@
       "publisher": "The Globe and Mail",
       "published_at": "2026-12-22T08:00:00+00:00",
       "first_seen_at": "2026-12-28T19:57:22+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:51+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -4518,7 +4643,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-22T08:00:00+00:00",
       "first_seen_at": "2026-12-22T23:29:55+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -4558,7 +4683,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-22T08:00:00+00:00",
       "first_seen_at": "2026-12-22T23:29:55+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports",
@@ -4602,7 +4727,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-22T08:00:00+00:00",
       "first_seen_at": "2026-12-22T23:29:54+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:55+00:00",
       "topics": [
         "Online gambling fraud",
         "Scams and victims"
@@ -4628,6 +4753,46 @@
         {
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDlrR3VPNndCWmhhTjJoa3NMcTFpTElWM016bXI0TDYwVmxSX2FkYlRSWEYyRnVPUGlkXzc1eWdaejF4TFNyOVhOVUUzQnVxN2Ywekhka3hId0NySENDRFptMng3bktLMGNzVGNUVkFjWXdmM25sUWk5MzZ0M0xWNGxKMGM1c2dGVUtVeHV2MGlvWVFwNy1iSzhkNDN6dDNFd1VYei1rZUxGeHN6Q1VGVg?oc=5",
           "title": "Calgary police warn of AI scam using officers’ voices to defraud victims - CTV News",
+          "published_at": "2026-12-22T08:00:00+00:00",
+          "publisher": "CTV News",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
+      "id": "94e83ef6cc1fb3bbb4e0",
+      "title": "Man charged with pointing gun at ATV-riding youths in West Nipissing - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2hPSVdsWFp0TW4zT1pQTE9paldHTGF0ZG5kXzIzUFk0QVU4NlItS3BhOXJGWHpoWTdMbzlvbVVYenFvYXlEREJXMTlONWJwaWRHRW5EcVhQSE45Q3pTaGE4dnFUNzdabUhLTktjUHhUSkFwZXgzWXRfVFJSMVhKV3JrbDFWdzlXTTROeGJ1WkRVOWpCOUVXdGlzR1pCbE5GX1MwTUlVWXhjejhTdDhFTnY3RTNYWm5M?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "first_seen_at": "2026-12-31T17:28:52+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
+      "topics": [
+        "Police investigations"
+      ],
+      "category": "Financial crime watch",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2hPSVdsWFp0TW4zT1pQTE9paldHTGF0ZG5kXzIzUFk0QVU4NlItS3BhOXJGWHpoWTdMbzlvbVVYenFvYXlEREJXMTlONWJwaWRHRW5EcVhQSE45Q3pTaGE4dnFUNzdabUhLTktjUHhUSkFwZXgzWXRfVFJSMVhKV3JrbDFWdzlXTTROeGJ1WkRVOWpCOUVXdGlzR1pCbE5GX1MwTUlVWXhjejhTdDhFTnY3RTNYWm5M?oc=5",
+          "title": "Man charged with pointing gun at ATV-riding youths in West Nipissing - CTV News",
           "published_at": "2026-12-22T08:00:00+00:00",
           "publisher": "CTV News",
           "discovery_channel": "recent",
@@ -4857,7 +5022,7 @@
       "publisher": "Startup Fortune",
       "published_at": "2026-12-21T20:21:12+00:00",
       "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:51+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -4879,47 +5044,6 @@
           "title": "CDIC apologizes after saying hacked Canadian bank deposits aren't covered - Startup Fortune",
           "published_at": "2026-12-21T20:21:12+00:00",
           "publisher": "Startup Fortune",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
-      "id": "d901fcbbcbc788eff879",
-      "title": "As AI bank fears surge, is your retirement fund protected from cyberattack? - Global News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MaDFLUlAyVDROSC1rUzBmSEowQjRnd2lvaFVRaUc0RDlVOTNQMXJoRm81TkJ5czAxX1NvMUdaclhRZjJsUEZraDBRbDhuZWFqN3lGb0pOUHJxQXowX0JhajJ4X0JPVjFRRGpYaXBUX0VDcTQ?oc=5",
-      "publisher": "Global News",
-      "published_at": "2026-12-21T20:05:42+00:00",
-      "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-23T10:45:57+00:00",
-      "topics": [
-        "Bank and customer fraud",
-        "Digital banking and fintech"
-      ],
-      "category": "Cyber and account compromise",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MaDFLUlAyVDROSC1rUzBmSEowQjRnd2lvaFVRaUc0RDlVOTNQMXJoRm81TkJ5czAxX1NvMUdaclhRZjJsUEZraDBRbDhuZWFqN3lGb0pOUHJxQXowX0JhajJ4X0JPVjFRRGpYaXBUX0VDcTQ?oc=5",
-          "title": "As AI bank fears surge, is your retirement fund protected from cyberattack? - Global News",
-          "published_at": "2026-12-21T20:05:42+00:00",
-          "publisher": "Global News",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
         }
@@ -5149,7 +5273,7 @@
       "publisher": "CityNews Calgary",
       "published_at": "2026-12-21T19:15:05+00:00",
       "first_seen_at": "2026-12-27T16:54:12+00:00",
-      "last_observed_at": "2026-12-31T09:10:32+00:00",
+      "last_observed_at": "2026-12-31T17:28:53+00:00",
       "topics": [
         "Investment schemes"
       ],
@@ -5178,53 +5302,6 @@
           "title": "Alberta fugitive in $10M investment scam arrested in Vancouver - CityNews Calgary",
           "published_at": "2026-12-21T19:15:05+00:00",
           "publisher": "CityNews Calgary",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
-      "id": "b5b83b145ab5c969bbfb",
-      "title": "Alberta fugitive in $10M investment scam arrested in Vancouver - CityNews Edmonton",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjlaaDRlY0ZxZlJmNG1UM1RUWDQ1YVhpRXdQM1BVNDNqTDM1aVZYZm9qWkNFbWNGRWtWWEU0RlEyTXFQbnlLYW04bHhxMVFRZGltUzIzcThhX001cWFKV2dsaUExRkpjUEN5a1lUSF81ZndXd3NoMlJ6cFp6ME05RzNFRFZaSlVDNDFXcDZnWnRSVmdIMG1kWTJRRVdxOFk?oc=5",
-      "publisher": "CityNews Edmonton",
-      "published_at": "2026-12-21T19:12:19+00:00",
-      "first_seen_at": "2026-12-21T23:32:52+00:00",
-      "last_observed_at": "2026-12-31T09:10:32+00:00",
-      "topics": [
-        "Investment schemes"
-      ],
-      "category": "Investment fraud",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "headline_only",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [
-        "$10M"
-      ],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "map_location": "Vancouver, British Columbia",
-      "map_latitude": 49.2827,
-      "map_longitude": -123.1207,
-      "map_province": "BC",
-      "map_role": "headline city mention only; incident location unverified",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjlaaDRlY0ZxZlJmNG1UM1RUWDQ1YVhpRXdQM1BVNDNqTDM1aVZYZm9qWkNFbWNGRWtWWEU0RlEyTXFQbnlLYW04bHhxMVFRZGltUzIzcThhX001cWFKV2dsaUExRkpjUEN5a1lUSF81ZndXd3NoMlJ6cFp6ME05RzNFRFZaSlVDNDFXcDZnWnRSVmdIMG1kWTJRRVdxOFk?oc=5",
-          "title": "Alberta fugitive in $10M investment scam arrested in Vancouver - CityNews Edmonton",
-          "published_at": "2026-12-21T19:12:19+00:00",
-          "publisher": "CityNews Edmonton",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
         }
@@ -5375,7 +5452,7 @@
       "publisher": "insauga.com",
       "published_at": "2026-12-21T16:30:20+00:00",
       "first_seen_at": "2026-12-21T16:48:14+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations",
         "Scams and victims"
@@ -5437,46 +5514,6 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcWZyX0FNOXhGcEVYWHMwdWhNYjVmRU1XQ2htWDlERVFaWTYzWHlzWjFGeU1MU2paVkMwVnlyR1hSMnRZTUlLR3pxTVhVLVIta2xGWHk5MmhFTkJVYjdqYVBnX0N3QjgxSmgzY0xvX2VDNzU3cW1MWGhIY2FuMXdidU9tZ3hwMExULXZUSTA2TTl6WGxqOU5jYUx4UlRxRHE2c0FTeDRR?oc=5",
           "title": "Pickup truck driver charged in collision with transport truck - CTV News",
           "published_at": "2026-12-21T16:01:57+00:00",
-          "publisher": "CTV News",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
-      "id": "910d1d8ad7b0c250bfd5",
-      "title": "Meaford resident charged after three-vehicle collision: OPP - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmh4dV8wYlZaWTRGeXZ5U0I4UlFnQ05LMThpaEdlM1ZuVWJPbHN2Mlhib01JUW9BWXgwa0lWSE5uUnJJM3ZOQ05rZXZmRWI2dmZFZWRObWhhUFBQQWoyajJvUC1zUEQ5VnhkVGJUd3dFRFQ0WGpMUDQySFVFRTZ3MHh4c2JWWWE4WnUtZ25HNFlQYUREMWcwM003bFlRcFItRGc?oc=5",
-      "publisher": "CTV News",
-      "published_at": "2026-12-21T15:53:36+00:00",
-      "first_seen_at": "2026-12-23T22:47:21+00:00",
-      "last_observed_at": "2026-12-24T10:10:03+00:00",
-      "topics": [
-        "Police investigations"
-      ],
-      "category": "Financial crime watch",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": true,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmh4dV8wYlZaWTRGeXZ5U0I4UlFnQ05LMThpaEdlM1ZuVWJPbHN2Mlhib01JUW9BWXgwa0lWSE5uUnJJM3ZOQ05rZXZmRWI2dmZFZWRObWhhUFBQQWoyajJvUC1zUEQ5VnhkVGJUd3dFRFQ0WGpMUDQySFVFRTZ3MHh4c2JWWWE4WnUtZ25HNFlQYUREMWcwM003bFlRcFItRGc?oc=5",
-          "title": "Meaford resident charged after three-vehicle collision: OPP - CTV News",
-          "published_at": "2026-12-21T15:53:36+00:00",
           "publisher": "CTV News",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
@@ -5617,7 +5654,7 @@
       "publisher": "Galaxy Television",
       "published_at": "2026-12-21T11:58:48+00:00",
       "first_seen_at": "2026-12-21T16:48:14+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Crypto investment and exchange",
         "Scams and victims"
@@ -5695,6 +5732,134 @@
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
     },
     {
+      "id": "d901fcbbcbc788eff879",
+      "title": "As AI bank fears surge, is your retirement fund protected from cyberattack? - Global News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MaDFLUlAyVDROSC1rUzBmSEowQjRnd2lvaFVRaUc0RDlVOTNQMXJoRm81TkJ5czAxX1NvMUdaclhRZjJsUEZraDBRbDhuZWFqN3lGb0pOUHJxQXowX0JhajJ4X0JPVjFRRGpYaXBUX0VDcTQ?oc=5",
+      "publisher": "Global News",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "first_seen_at": "2026-12-21T23:32:51+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
+      "topics": [
+        "Bank and customer fraud",
+        "Digital banking and fintech"
+      ],
+      "category": "Cyber and account compromise",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MaDFLUlAyVDROSC1rUzBmSEowQjRnd2lvaFVRaUc0RDlVOTNQMXJoRm81TkJ5czAxX1NvMUdaclhRZjJsUEZraDBRbDhuZWFqN3lGb0pOUHJxQXowX0JhajJ4X0JPVjFRRGpYaXBUX0VDcTQ?oc=5",
+          "title": "As AI bank fears surge, is your retirement fund protected from cyberattack? - Global News",
+          "published_at": "2026-12-21T08:00:00+00:00",
+          "publisher": "Global News",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
+      "id": "b5b83b145ab5c969bbfb",
+      "title": "Alberta fugitive in $10M investment scam arrested in Vancouver - CityNews Edmonton",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjlaaDRlY0ZxZlJmNG1UM1RUWDQ1YVhpRXdQM1BVNDNqTDM1aVZYZm9qWkNFbWNGRWtWWEU0RlEyTXFQbnlLYW04bHhxMVFRZGltUzIzcThhX001cWFKV2dsaUExRkpjUEN5a1lUSF81ZndXd3NoMlJ6cFp6ME05RzNFRFZaSlVDNDFXcDZnWnRSVmdIMG1kWTJRRVdxOFk?oc=5",
+      "publisher": "CityNews Edmonton",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "first_seen_at": "2026-12-21T23:32:52+00:00",
+      "last_observed_at": "2026-12-31T17:28:53+00:00",
+      "topics": [
+        "Investment schemes"
+      ],
+      "category": "Investment fraud",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "headline_only",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [
+        "$10M"
+      ],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "map_location": "Vancouver, British Columbia",
+      "map_latitude": 49.2827,
+      "map_longitude": -123.1207,
+      "map_province": "BC",
+      "map_role": "headline city mention only; incident location unverified",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjlaaDRlY0ZxZlJmNG1UM1RUWDQ1YVhpRXdQM1BVNDNqTDM1aVZYZm9qWkNFbWNGRWtWWEU0RlEyTXFQbnlLYW04bHhxMVFRZGltUzIzcThhX001cWFKV2dsaUExRkpjUEN5a1lUSF81ZndXd3NoMlJ6cFp6ME05RzNFRFZaSlVDNDFXcDZnWnRSVmdIMG1kWTJRRVdxOFk?oc=5",
+          "title": "Alberta fugitive in $10M investment scam arrested in Vancouver - CityNews Edmonton",
+          "published_at": "2026-12-21T08:00:00+00:00",
+          "publisher": "CityNews Edmonton",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
+      "id": "910d1d8ad7b0c250bfd5",
+      "title": "Meaford resident charged after three-vehicle collision: OPP - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmh4dV8wYlZaWTRGeXZ5U0I4UlFnQ05LMThpaEdlM1ZuVWJPbHN2Mlhib01JUW9BWXgwa0lWSE5uUnJJM3ZOQ05rZXZmRWI2dmZFZWRObWhhUFBQQWoyajJvUC1zUEQ5VnhkVGJUd3dFRFQ0WGpMUDQySFVFRTZ3MHh4c2JWWWE4WnUtZ25HNFlQYUREMWcwM003bFlRcFItRGc?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "first_seen_at": "2026-12-23T22:47:21+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
+      "topics": [
+        "Police investigations"
+      ],
+      "category": "Financial crime watch",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmh4dV8wYlZaWTRGeXZ5U0I4UlFnQ05LMThpaEdlM1ZuVWJPbHN2Mlhib01JUW9BWXgwa0lWSE5uUnJJM3ZOQ05rZXZmRWI2dmZFZWRObWhhUFBQQWoyajJvUC1zUEQ5VnhkVGJUd3dFRFQ0WGpMUDQySFVFRTZ3MHh4c2JWWWE4WnUtZ25HNFlQYUREMWcwM003bFlRcFItRGc?oc=5",
+          "title": "Meaford resident charged after three-vehicle collision: OPP - CTV News",
+          "published_at": "2026-12-21T08:00:00+00:00",
+          "publisher": "CTV News",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
       "id": "7e8cf4d28b46b4b9dbda",
       "title": "Montreal teens charged after crashing stolen car in East Hawkesbury - CTV News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1gxcU9FckhzRVpFRlBfSVZVMnp2cGY5dHpyd0N3VTZGSkdDRG5Cd1djYzU4WVJXZjZmaWgyMFgtX2g5cUR3QXZ2OVVkZGZsZktsR01CYkJ4NEZhZ0dXLTA1MTJLQW4taDZUdHJqQUNDbjBJdVlBaEFkZERJQTc1UzE5RHpfYkI4TXZYZnJTWElvX3ZUaWMxSlhxNVJxZFJBdHA0SFlQTzh1UQ?oc=5",
@@ -5746,7 +5911,7 @@
       "publisher": "Toronto Sun",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-26T23:31:02+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -5842,7 +6007,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-21T23:32:52+00:00",
-      "last_observed_at": "2026-12-31T09:10:34+00:00",
+      "last_observed_at": "2026-12-31T17:28:53+00:00",
       "topics": [
         "Investment schemes",
         "Online gambling fraud",
@@ -5931,7 +6096,7 @@
       "publisher": "Financial Post",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-22T23:29:58+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -5972,7 +6137,7 @@
       "publisher": "Yahoo! Finance Canada",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-22T04:06:49+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -6013,7 +6178,7 @@
       "publisher": "Yahoo! Finance Canada",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-22T18:13:17+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -6054,7 +6219,7 @@
       "publisher": "CityNews Toronto",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-21T16:48:14+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Scams and victims",
         "Social media scam reports"
@@ -6100,7 +6265,7 @@
       "publisher": "Yahoo News Canada",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-24T17:13:06+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -6141,7 +6306,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-22T04:06:50+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -6181,7 +6346,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-22T23:29:55+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -6221,7 +6386,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-21T23:32:55+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -6303,7 +6468,7 @@
       "publisher": "iPhone in Canada",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -6344,7 +6509,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-21T23:32:53+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -6384,7 +6549,7 @@
       "publisher": "Bloomberg.com",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-21T07:08:21+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -6465,7 +6630,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-25T22:08:34+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:51+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -6512,7 +6677,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-21T23:32:51+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Bank and customer fraud",
         "Social media scam reports"
@@ -6553,7 +6718,7 @@
       "publisher": "Around Prague",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-21T07:08:25+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Social media scam reports"
       ],
@@ -6638,7 +6803,7 @@
       "publisher": "CityNews Vancouver",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-30T21:11:30+00:00",
-      "last_observed_at": "2026-12-31T09:10:32+00:00",
+      "last_observed_at": "2026-12-31T17:28:53+00:00",
       "topics": [
         "Investment schemes"
       ],
@@ -6685,7 +6850,7 @@
       "publisher": "TechPana",
       "published_at": "2026-12-21T08:00:00+00:00",
       "first_seen_at": "2026-12-25T10:07:42+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Social media scam reports"
       ],
@@ -6829,46 +6994,6 @@
           "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings - CTV News",
           "published_at": "2026-12-21T01:02:00+00:00",
           "publisher": "CTV News",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
-      "id": "9c4d4fb0a600273a7f53",
-      "title": "Fort Frances OPP Lay 42 Criminal Charges Against Two Men in Credit Card Fraud Investigation - NetNewsLedger",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFJoMlZnTUxOUU1CZnZRWmxhSmpXdDdMaUMwVW54SlJfSjdCVG85QmFlMHBGaHJjR0JVeEh5S3dta2Vpa1d3RndEYUIxd0U0S25Tam15TTFJR1FVMkQtRjVldkY1LS1kaXNXSVR6eUJEU2w4dWV1R0lYT0lpY1VWeWpsWFNYQlc0Y2lhcFg0T0JYZjNHdUFWdHd3Qno2MFdLSExEV2F5ak5BaGVDTmtZX0RsVmlibFRQb2l6MlRUSFFRV01IUkUxUkpmQk5Ndw?oc=5",
-      "publisher": "NetNewsLedger",
-      "published_at": "2026-12-20T22:09:11+00:00",
-      "first_seen_at": "2026-12-22T04:06:50+00:00",
-      "last_observed_at": "2026-12-30T07:07:58+00:00",
-      "topics": [
-        "Police investigations"
-      ],
-      "category": "Reported fraud",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFJoMlZnTUxOUU1CZnZRWmxhSmpXdDdMaUMwVW54SlJfSjdCVG85QmFlMHBGaHJjR0JVeEh5S3dta2Vpa1d3RndEYUIxd0U0S25Tam15TTFJR1FVMkQtRjVldkY1LS1kaXNXSVR6eUJEU2w4dWV1R0lYT0lpY1VWeWpsWFNYQlc0Y2lhcFg0T0JYZjNHdUFWdHd3Qno2MFdLSExEV2F5ak5BaGVDTmtZX0RsVmlibFRQb2l6MlRUSFFRV01IUkUxUkpmQk5Ndw?oc=5",
-          "title": "Fort Frances OPP Lay 42 Criminal Charges Against Two Men in Credit Card Fraud Investigation - NetNewsLedger",
-          "published_at": "2026-12-20T22:09:11+00:00",
-          "publisher": "NetNewsLedger",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
         }
@@ -7181,7 +7306,7 @@
       "publisher": "NWONewsWatch.com",
       "published_at": "2026-12-20T15:00:00+00:00",
       "first_seen_at": "2026-12-20T17:58:41+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -7221,7 +7346,7 @@
       "publisher": "Radio-Canada",
       "published_at": "2026-12-20T08:00:00+00:00",
       "first_seen_at": "2026-12-30T21:11:28+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:51+00:00",
       "topics": [
         "Bank and customer fraud"
       ],
@@ -7263,13 +7388,53 @@
       "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
     },
     {
+      "id": "9c4d4fb0a600273a7f53",
+      "title": "Fort Frances OPP Lay 42 Criminal Charges Against Two Men in Credit Card Fraud Investigation - NetNewsLedger",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFJoMlZnTUxOUU1CZnZRWmxhSmpXdDdMaUMwVW54SlJfSjdCVG85QmFlMHBGaHJjR0JVeEh5S3dta2Vpa1d3RndEYUIxd0U0S25Tam15TTFJR1FVMkQtRjVldkY1LS1kaXNXSVR6eUJEU2w4dWV1R0lYT0lpY1VWeWpsWFNYQlc0Y2lhcFg0T0JYZjNHdUFWdHd3Qno2MFdLSExEV2F5ak5BaGVDTmtZX0RsVmlibFRQb2l6MlRUSFFRV01IUkUxUkpmQk5Ndw?oc=5",
+      "publisher": "NetNewsLedger",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "first_seen_at": "2026-12-22T04:06:50+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
+      "topics": [
+        "Police investigations"
+      ],
+      "category": "Reported fraud",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [],
+      "headline_case_candidate": false,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFJoMlZnTUxOUU1CZnZRWmxhSmpXdDdMaUMwVW54SlJfSjdCVG85QmFlMHBGaHJjR0JVeEh5S3dta2Vpa1d3RndEYUIxd0U0S25Tam15TTFJR1FVMkQtRjVldkY1LS1kaXNXSVR6eUJEU2w4dWV1R0lYT0lpY1VWeWpsWFNYQlc0Y2lhcFg0T0JYZjNHdUFWdHd3Qno2MFdLSExEV2F5ak5BaGVDTmtZX0RsVmlibFRQb2l6MlRUSFFRV01IUkUxUkpmQk5Ndw?oc=5",
+          "title": "Fort Frances OPP Lay 42 Criminal Charges Against Two Men in Credit Card Fraud Investigation - NetNewsLedger",
+          "published_at": "2026-12-20T08:00:00+00:00",
+          "publisher": "NetNewsLedger",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
       "id": "fc3d68cc262f17fd064e",
       "title": "Bank insurer apologizes after statement about cyberattacks sparks confusion - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTFYtNkNqdVRGejNFdVhycnA1ZEJROEhSZ1M0V2hkU1VQVFhkQnZLdFhHQVphNVRlLU5MeW5EMGFCRF8wQjAzYXJ4aUhPT011Nlp4aVc0MTA5bDJyS0kwTWRpeWlTQlhCMzFudGJMQlVBdXk4Z01MdlhKOXNxOVVObU5XVnRRN0tfZjBtTksyeXpQcGpzbDNZbVgwNjhpdEpBUEZIeVBIcE1NdGhzaDUyTGNR?oc=5",
       "publisher": "The Globe and Mail",
       "published_at": "2026-12-20T08:00:00+00:00",
       "first_seen_at": "2026-12-21T07:08:21+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:51+00:00",
       "topics": [
         "Bank and customer fraud",
         "Digital banking and fintech",
@@ -7312,7 +7477,7 @@
       "publisher": "Livemint",
       "published_at": "2026-12-20T08:00:00+00:00",
       "first_seen_at": "2026-12-20T17:58:40+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Scams and victims"
       ],
@@ -7553,7 +7718,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-18T12:46:03+00:00",
       "first_seen_at": "2026-12-18T15:58:21+00:00",
-      "last_observed_at": "2026-12-31T09:10:32+00:00",
+      "last_observed_at": "2026-12-31T17:28:53+00:00",
       "topics": [
         "Investment schemes",
         "Scams and victims"
@@ -7635,7 +7800,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-18T08:00:00+00:00",
       "first_seen_at": "2026-12-22T23:29:55+00:00",
-      "last_observed_at": "2026-12-31T09:10:31+00:00",
+      "last_observed_at": "2026-12-31T17:28:52+00:00",
       "topics": [
         "Police investigations"
       ],
@@ -7675,7 +7840,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-18T08:00:00+00:00",
       "first_seen_at": "2026-12-18T20:28:15+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Crypto investment and exchange",
         "Scams and victims"
@@ -7716,7 +7881,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-18T08:00:00+00:00",
       "first_seen_at": "2026-12-19T22:29:57+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Crypto investment and exchange"
       ],
@@ -8222,7 +8387,7 @@
       "publisher": "Yahoo News Canada",
       "published_at": "2026-12-17T08:00:00+00:00",
       "first_seen_at": "2026-12-17T19:39:27+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Scams and victims",
         "Social media scam reports"
@@ -8268,7 +8433,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-17T08:00:00+00:00",
       "first_seen_at": "2026-12-28T01:35:00+00:00",
-      "last_observed_at": "2026-12-31T09:10:34+00:00",
+      "last_observed_at": "2026-12-31T17:28:55+00:00",
       "topics": [
         "Crypto investment and exchange",
         "Online gambling fraud"
@@ -10406,7 +10571,7 @@
       "publisher": "The Department of Financial Protection and Innovation (.gov)",
       "published_at": "2026-12-14T21:16:42+00:00",
       "first_seen_at": "2026-12-15T02:26:46+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Crypto investment and exchange"
       ],
@@ -10858,7 +11023,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-14T11:08:22+00:00",
       "first_seen_at": "2026-12-15T00:57:49+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports"
@@ -10899,9 +11064,9 @@
       "title": "Canada’s big six banks report record $75 billion profits amid calls for stronger fraud protections - https://unpublished.ca/",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGxZaGU5ZGJ6eUFwal80ckNvOEtTd0hnMzl0cE16RC1nLWRsM0JxODhUXzFHNkxSUjRJdGRxbEh4dU4yeU1lSzlwckotalc5OWtOUFFNcWNTM3B4M2dWNUV1b2tvd09wYnlXNXc0TEtSZkRheW9NUGh6aTBtUEItcUptZUtTWExoWldDSDRaOTVySTVnTnMzZlJVWXhVNHd4UHN0REZjUFlMUWlzS0MtSklRR0NHLTg0TTRXLVAxNUNvTWJEY0E?oc=5",
       "publisher": "https://unpublished.ca/",
-      "published_at": "2026-12-14T10:33:23+00:00",
+      "published_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T00:57:52+00:00",
-      "last_observed_at": "2026-12-21T07:08:23+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -10923,7 +11088,7 @@
         {
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGxZaGU5ZGJ6eUFwal80ckNvOEtTd0hnMzl0cE16RC1nLWRsM0JxODhUXzFHNkxSUjRJdGRxbEh4dU4yeU1lSzlwckotalc5OWtOUFFNcWNTM3B4M2dWNUV1b2tvd09wYnlXNXc0TEtSZkRheW9NUGh6aTBtUEItcUptZUtTWExoWldDSDRaOTVySTVnTnMzZlJVWXhVNHd4UHN0REZjUFlMUWlzS0MtSklRR0NHLTg0TTRXLVAxNUNvTWJEY0E?oc=5",
           "title": "Canada’s big six banks report record $75 billion profits amid calls for stronger fraud protections - https://unpublished.ca/",
-          "published_at": "2026-12-14T10:33:23+00:00",
+          "published_at": "2026-12-14T08:00:00+00:00",
           "publisher": "https://unpublished.ca/",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
@@ -10989,7 +11154,7 @@
       "publisher": "FinanceFeeds",
       "published_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T00:57:53+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Crypto investment and exchange"
       ],
@@ -11031,7 +11196,7 @@
       "publisher": "620 CKRM",
       "published_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T00:57:50+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Scams and victims",
         "Social media scam reports"
@@ -11112,7 +11277,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T00:57:50+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Fraud research and reports",
         "Police investigations",
@@ -11154,7 +11319,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T00:57:50+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Scams and victims",
         "Social media scam reports"
@@ -11246,7 +11411,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T00:57:49+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports",
@@ -11618,7 +11783,7 @@
       "publisher": "CBC",
       "published_at": "2026-12-12T08:00:00+00:00",
       "first_seen_at": "2026-12-12T10:30:03+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Social media scam reports"
       ],
@@ -12198,7 +12363,7 @@
       "publisher": "Money.ca",
       "published_at": "2026-12-11T08:00:00+00:00",
       "first_seen_at": "2026-12-11T20:01:48+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -12278,7 +12443,7 @@
       "publisher": "Insurance Business",
       "published_at": "2026-12-11T08:00:00+00:00",
       "first_seen_at": "2026-12-12T10:29:58+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports"
@@ -13114,7 +13279,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-10T08:00:00+00:00",
       "first_seen_at": "2026-12-11T03:13:29+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports",
@@ -13159,7 +13324,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-10T08:00:00+00:00",
       "first_seen_at": "2026-12-11T03:13:29+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports"
@@ -13657,7 +13822,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-09T08:00:00+00:00",
       "first_seen_at": "2026-12-11T20:01:46+00:00",
-      "last_observed_at": "2026-12-31T09:10:34+00:00",
+      "last_observed_at": "2026-12-31T17:28:55+00:00",
       "topics": [
         "Online gambling fraud",
         "Scams and victims"
@@ -13950,7 +14115,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-09T08:00:00+00:00",
       "first_seen_at": "2026-12-30T21:11:32+00:00",
-      "last_observed_at": "2026-12-31T09:10:34+00:00",
+      "last_observed_at": "2026-12-31T17:28:55+00:00",
       "topics": [
         "Online gambling fraud"
       ],
@@ -13973,48 +14138,6 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUVFnOHlISG5GV21GbnRNOGtzYjFqUGE0MGxPY25XSUZBVXN1QVhMNlZ0SXN4TWpMT2tPcTdMcnlMLTNXWk1IRFg4elFyYzdHOU1SMGZ4RVZSUVVqaWJ0bmd5M0txXzRISUZJSm56VWh3R0Jaa2ItWFJEVjhvMHhKbVRtMUxRZkxPZEhRSDB1cnRpb1pIVWpUeDdiS2x0VDBEWkF2dU9wODd2Z1pWNWNTazA3T2FtbU43YjRoNzI2cHVLdFJlOEh5SXFB?oc=5",
           "title": "B.C. vendor scammed out of $850 in Christmas Market scheme gets unexpected holiday surprise - CTV News",
           "published_at": "2026-12-09T08:00:00+00:00",
-          "publisher": "CTV News",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
-      "id": "1a59134d294238755946",
-      "title": "Local toy seller scammed out of $150 by fake holiday market application - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM0VNNjN4b2RZdkNjM09sb2MwSUxSeFNBUU1US2NxX3B3eGkwTlRBLVVjS2JXUnc2SnVrem5GeUFiWGZpcUNXT3c2aVU0V09YaUR0Y00ySnFCV1VzMVFVWU5xX1BDTzROWFQ3UjZCbk5EYXFPWWFueEU0STVmVkQ4ZVF1SWxMd0xDYjJaYzVEXzhSWk9YX2ROUjA3blhxOFBQNzJQSGVCZUVzbndSaHc?oc=5",
-      "publisher": "CTV News",
-      "published_at": "2026-12-09T02:36:00+00:00",
-      "first_seen_at": "2026-12-09T21:38:51+00:00",
-      "last_observed_at": "2026-12-10T09:57:52+00:00",
-      "topics": [
-        "Online gambling fraud"
-      ],
-      "category": "Scam and victim reports",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [
-        "$150 "
-      ],
-      "headline_case_candidate": true,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM0VNNjN4b2RZdkNjM09sb2MwSUxSeFNBUU1US2NxX3B3eGkwTlRBLVVjS2JXUnc2SnVrem5GeUFiWGZpcUNXT3c2aVU0V09YaUR0Y00ySnFCV1VzMVFVWU5xX1BDTzROWFQ3UjZCbk5EYXFPWWFueEU0STVmVkQ4ZVF1SWxMd0xDYjJaYzVEXzhSWk9YX2ROUjA3blhxOFBQNzJQSGVCZUVzbndSaHc?oc=5",
-          "title": "Local toy seller scammed out of $150 by fake holiday market application - CTV News",
-          "published_at": "2026-12-09T02:36:00+00:00",
           "publisher": "CTV News",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
@@ -14166,7 +14289,7 @@
       "publisher": "Retail Insider",
       "published_at": "2026-12-08T14:08:28+00:00",
       "first_seen_at": "2026-12-08T22:06:18+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -14188,6 +14311,48 @@
           "title": "Canadian Retailers Face Rising Digital Fraud Risks during Holiday Shopping Season: TransUnion - Retail Insider",
           "published_at": "2026-12-08T14:08:28+00:00",
           "publisher": "Retail Insider",
+          "discovery_channel": "recent",
+          "date_basis": "reported_source_date"
+        }
+      ],
+      "number_of_article_links": 1,
+      "source_channels": [
+        "recent"
+      ],
+      "review_status": "requires_source_review",
+      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
+    },
+    {
+      "id": "1a59134d294238755946",
+      "title": "Local toy seller scammed out of $150 by fake holiday market application - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM0VNNjN4b2RZdkNjM09sb2MwSUxSeFNBUU1US2NxX3B3eGkwTlRBLVVjS2JXUnc2SnVrem5GeUFiWGZpcUNXT3c2aVU0V09YaUR0Y00ySnFCV1VzMVFVWU5xX1BDTzROWFQ3UjZCbk5EYXFPWWFueEU0STVmVkQ4ZVF1SWxMd0xDYjJaYzVEXzhSWk9YX2ROUjA3blhxOFBQNzJQSGVCZUVzbndSaHc?oc=5",
+      "publisher": "CTV News",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "first_seen_at": "2026-12-09T21:38:51+00:00",
+      "last_observed_at": "2026-12-31T17:28:55+00:00",
+      "topics": [
+        "Online gambling fraud"
+      ],
+      "category": "Scam and victim reports",
+      "evidence_status": "unverified_news_lead",
+      "geographic_accuracy": "not_geocoded",
+      "banks_mentioned_in_headline": [],
+      "organizations_mentioned_in_headline": [],
+      "amount_strings_in_headline": [
+        "$150 "
+      ],
+      "headline_case_candidate": true,
+      "content_kind": "news_lead",
+      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
+      "institution": null,
+      "reported_loss": null,
+      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
+      "article_links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM0VNNjN4b2RZdkNjM09sb2MwSUxSeFNBUU1US2NxX3B3eGkwTlRBLVVjS2JXUnc2SnVrem5GeUFiWGZpcUNXT3c2aVU0V09YaUR0Y00ySnFCV1VzMVFVWU5xX1BDTzROWFQ3UjZCbk5EYXFPWWFueEU0STVmVkQ4ZVF1SWxMd0xDYjJaYzVEXzhSWk9YX2ROUjA3blhxOFBQNzJQSGVCZUVzbndSaHc?oc=5",
+          "title": "Local toy seller scammed out of $150 by fake holiday market application - CTV News",
+          "published_at": "2026-12-08T08:00:00+00:00",
+          "publisher": "CTV News",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
         }
@@ -14289,7 +14454,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-08T08:00:00+00:00",
       "first_seen_at": "2026-12-08T22:06:17+00:00",
-      "last_observed_at": "2026-12-31T09:10:34+00:00",
+      "last_observed_at": "2026-12-31T17:28:55+00:00",
       "topics": [
         "Online gambling fraud",
         "Police investigations"
@@ -14696,7 +14861,7 @@
       "publisher": "TravelPulse Canada",
       "published_at": "2026-12-07T08:00:00+00:00",
       "first_seen_at": "2026-12-07T23:45:15+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Fraud research and reports",
         "Social media scam reports"
@@ -14820,7 +14985,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-07T08:00:00+00:00",
       "first_seen_at": "2026-12-07T23:45:11+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports",
@@ -15104,7 +15269,7 @@
       "publisher": "Global Advisory Experts",
       "published_at": "2026-12-07T08:00:00+00:00",
       "first_seen_at": "2026-12-29T10:43:07+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -15144,7 +15309,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-07T08:00:00+00:00",
       "first_seen_at": "2026-12-31T01:54:06+00:00",
-      "last_observed_at": "2026-12-31T09:10:34+00:00",
+      "last_observed_at": "2026-12-31T17:28:55+00:00",
       "topics": [
         "Online gambling fraud"
       ],
@@ -15305,7 +15470,7 @@
       "publisher": "arabcanadanews.ca",
       "published_at": "2026-12-06T08:00:00+00:00",
       "first_seen_at": "2026-12-06T18:52:27+00:00",
-      "last_observed_at": "2026-12-31T09:10:35+00:00",
+      "last_observed_at": "2026-12-31T17:28:56+00:00",
       "topics": [
         "Bank and customer fraud",
         "Fraud research and reports",
@@ -15392,7 +15557,7 @@
       "publisher": "Inside Halton",
       "published_at": "2026-12-06T08:00:00+00:00",
       "first_seen_at": "2026-12-30T21:11:31+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -16583,7 +16748,7 @@
       "publisher": "CTV News",
       "published_at": "2026-12-03T08:00:00+00:00",
       "first_seen_at": "2026-12-09T21:38:51+00:00",
-      "last_observed_at": "2026-12-31T09:10:34+00:00",
+      "last_observed_at": "2026-12-31T17:28:55+00:00",
       "topics": [
         "Online gambling fraud"
       ],
@@ -16628,7 +16793,7 @@
       "publisher": "Wealth Professional",
       "published_at": "2026-12-03T08:00:00+00:00",
       "first_seen_at": "2026-12-05T20:15:03+00:00",
-      "last_observed_at": "2026-12-31T09:10:33+00:00",
+      "last_observed_at": "2026-12-31T17:28:54+00:00",
       "topics": [
         "Fraud research and reports"
       ],
@@ -16650,138 +16815,6 @@
           "title": "Fraud fears reshape how three in four Canadians shop: survey - Wealth Professional",
           "published_at": "2026-12-03T08:00:00+00:00",
           "publisher": "Wealth Professional",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
-      "id": "15b9b09a24f6efe1e224",
-      "title": "Toronto police warn of bank card scam targeting seniors - Yahoo News Canada",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oSHVta2tsZXJwZkFYalhLM25pNVlTeHU0b2lPN0lNUjZLbG5XUUhscTRqbmgwLWJqR0s2WEJ1ckdtYWd0VGJOZTFqN0pEZFZMeUd4QUE5LVdPQUFyODNDYWUwOEduTmUwbXNFa25BeVVzTnlvb2s2bldR?oc=5",
-      "publisher": "Yahoo News Canada",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "first_seen_at": "2026-12-04T01:25:21+00:00",
-      "last_observed_at": "2026-12-17T07:45:00+00:00",
-      "topics": [
-        "Scams and victims"
-      ],
-      "category": "Scam and victim reports",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "headline_only",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "map_location": "Toronto, Ontario",
-      "map_latitude": 43.6532,
-      "map_longitude": -79.3832,
-      "map_province": "ON",
-      "map_role": "headline city mention only; incident location unverified",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oSHVta2tsZXJwZkFYalhLM25pNVlTeHU0b2lPN0lNUjZLbG5XUUhscTRqbmgwLWJqR0s2WEJ1ckdtYWd0VGJOZTFqN0pEZFZMeUd4QUE5LVdPQUFyODNDYWUwOEduTmUwbXNFa25BeVVzTnlvb2s2bldR?oc=5",
-          "title": "Toronto police warn of bank card scam targeting seniors - Yahoo News Canada",
-          "published_at": "2026-12-03T08:00:00+00:00",
-          "publisher": "Yahoo News Canada",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
-      "id": "9a4eeaa762f1b1d921ec",
-      "title": "Toronto police warn of bank card scam targeting seniors - CP24",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXpNSlVCRTBRRFY4OVRqSVdzQ2EzOFZJVE5RMWwzSGFjRlZGcEZUN01LMkY3TWw0Y1FaR3pVd1hlRThYelF1eFVqVHdrMkNjcGdMajJWS0REbzVJWUZQVVRobHh3UjJObS12QzhQcjcyYy1BbXFXemlkZlBIT3hqSjVRSXlvZTVpTjAtM3BkSG9ra3NGOFkwYWxYek5sZ0p3aExPbw?oc=5",
-      "publisher": "CP24",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "first_seen_at": "2026-12-11T03:13:29+00:00",
-      "last_observed_at": "2026-12-16T11:33:28+00:00",
-      "topics": [
-        "Scams and victims"
-      ],
-      "category": "Scam and victim reports",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "headline_only",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "map_location": "Toronto, Ontario",
-      "map_latitude": 43.6532,
-      "map_longitude": -79.3832,
-      "map_province": "ON",
-      "map_role": "headline city mention only; incident location unverified",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXpNSlVCRTBRRFY4OVRqSVdzQ2EzOFZJVE5RMWwzSGFjRlZGcEZUN01LMkY3TWw0Y1FaR3pVd1hlRThYelF1eFVqVHdrMkNjcGdMajJWS0REbzVJWUZQVVRobHh3UjJObS12QzhQcjcyYy1BbXFXemlkZlBIT3hqSjVRSXlvZTVpTjAtM3BkSG9ra3NGOFkwYWxYek5sZ0p3aExPbw?oc=5",
-          "title": "Toronto police warn of bank card scam targeting seniors - CP24",
-          "published_at": "2026-12-03T08:00:00+00:00",
-          "publisher": "CP24",
-          "discovery_channel": "recent",
-          "date_basis": "reported_source_date"
-        }
-      ],
-      "number_of_article_links": 1,
-      "source_channels": [
-        "recent"
-      ],
-      "review_status": "requires_source_review",
-      "index_note": "Article discovery record, not a confirmed individual incident or bank loss."
-    },
-    {
-      "id": "18abae184280f60a2098",
-      "title": "Windsor group making national push against fraud and scams - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT3piUUZHMThPSEtrNVBaNEttd3hKR2ZrTWNHcHJ2ZHJoWkVoNGVoUTlLT3hkNlhTSnkxd3FjbC1UcnVhdHhBN1hHQzh6Y05ERjl2dWRCc245WHFhYjFGS2x2ck9rMTZQV1c1MHJlVXd1UDNPZnl5ek0zSi1fSTd5TjBzTG0zaUI0ZV9VMG5lUFRQUm1UQWJGaGc1MHY3Z3M?oc=5",
-      "publisher": "CTV News",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "first_seen_at": "2026-12-05T20:15:01+00:00",
-      "last_observed_at": "2026-12-21T16:48:16+00:00",
-      "topics": [
-        "Fraud research and reports",
-        "Police investigations",
-        "Scams and victims"
-      ],
-      "category": "Scam and victim reports",
-      "evidence_status": "unverified_news_lead",
-      "geographic_accuracy": "not_geocoded",
-      "banks_mentioned_in_headline": [],
-      "organizations_mentioned_in_headline": [],
-      "amount_strings_in_headline": [],
-      "headline_case_candidate": false,
-      "content_kind": "news_lead",
-      "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "institution": null,
-      "reported_loss": null,
-      "notice": "Headline discovery only. Open and assess the original publication before attributing loss, guilt or operational weakness.",
-      "article_links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT3piUUZHMThPSEtrNVBaNEttd3hKR2ZrTWNHcHJ2ZHJoWkVoNGVoUTlLT3hkNlhTSnkxd3FjbC1UcnVhdHhBN1hHQzh6Y05ERjl2dWRCc245WHFhYjFGS2x2ck9rMTZQV1c1MHJlVXd1UDNPZnl5ek0zSi1fSTd5TjBzTG0zaUI0ZV9VMG5lUFRQUm1UQWJGaGc1MHY3Z3M?oc=5",
-          "title": "Windsor group making national push against fraud and scams - CTV News",
-          "published_at": "2026-12-03T08:00:00+00:00",
-          "publisher": "CTV News",
           "discovery_channel": "recent",
           "date_basis": "reported_source_date"
         }
@@ -19613,8 +19646,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-31T09:10:38+00:00",
-      "last_observed_at": "2026-12-31T09:10:38+00:00",
+      "first_seen_at": "2026-12-31T17:29:00+00:00",
+      "last_observed_at": "2026-12-31T17:29:00+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
@@ -39128,8 +39161,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-31T09:10:38+00:00",
-      "last_observed_at": "2026-12-31T09:10:38+00:00",
+      "first_seen_at": "2026-12-31T17:29:00+00:00",
+      "last_observed_at": "2026-12-31T17:29:00+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
@@ -42175,8 +42208,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-31T09:10:38+00:00",
-      "last_observed_at": "2026-12-31T09:10:38+00:00",
+      "first_seen_at": "2026-12-31T17:29:00+00:00",
+      "last_observed_at": "2026-12-31T17:29:00+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
@@ -43442,8 +43475,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-31T09:10:38+00:00",
-      "last_observed_at": "2026-12-31T09:10:38+00:00",
+      "first_seen_at": "2026-12-31T17:29:00+00:00",
+      "last_observed_at": "2026-12-31T17:29:00+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
@@ -44844,8 +44877,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-31T09:10:38+00:00",
-      "last_observed_at": "2026-12-31T09:10:38+00:00",
+      "first_seen_at": "2026-12-31T17:29:00+00:00",
+      "last_observed_at": "2026-12-31T17:29:00+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
@@ -45097,8 +45130,8 @@
       "amount_strings_in_headline": [],
       "headline_case_candidate": false,
       "extraction_provenance": "headline only; bank role, incident date, amount type and currency not verified",
-      "first_seen_at": "2026-12-31T09:10:38+00:00",
-      "last_observed_at": "2026-12-31T09:10:38+00:00",
+      "first_seen_at": "2026-12-31T17:29:00+00:00",
+      "last_observed_at": "2026-12-31T17:29:00+00:00",
       "notice": "Article metadata / headline discovery only. Any mentioned bank, sum or location is not independently corroborated.",
       "article_links": [
         {
